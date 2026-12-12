@@ -11,6 +11,19 @@
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
     {
+      "slug": "religious-excess-ghuluw",
+      "title": "الغلو في الدين: معناه وأسبابه وأنواعه والفرق بين الغلو والالتزام",
+      "summary": "دراسة دينية وفقهية ونفسية في معنى الغلو وأسبابه وأنواعه، والفرق بين الالتزام المشروع والتشدد والورع، مع قراءة فكرية في رواية جهيمان.",
+      "type": "قراءة دينية وفقهية وفكرية",
+      "version": "2.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "author_review_complete_external_review_pending",
+      "book": "juhayman",
+      "url": "https://ahmedalhafiz.com/articles/religious-excess-ghuluw/"
+    },
+    {
       "slug": "who-is-the-awaited-mahdi",
       "title": "من هو المهدي المنتظر؟ صفاته وعلامات ظهوره وصحة الأحاديث الواردة فيه",
       "summary": "بحث في حقيقة المهدي المنتظر وصفاته وعلامات ظهوره، وتحقيق الأحاديث والخلاف في ثبوتها، والمقارنة بين الاعتقاد السني والإمامي وحدود تطبيق أخبار الغيب.",
