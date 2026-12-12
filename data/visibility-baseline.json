@@ -13,12 +13,12 @@
     "author_profile_id": "https://ahmedalhafiz.com/id/about/"
   },
   "technical_baseline": {
-    "public_html_pages": 225,
-    "canonical_urls": 225,
-    "sitemap_urls": 225,
-    "research_items": 60,
+    "public_html_pages": 226,
+    "canonical_urls": 226,
+    "sitemap_urls": 226,
+    "research_items": 61,
     "complete_bilingual_pillars": 4,
-    "arabic_feed_items": 60,
+    "arabic_feed_items": 61,
     "english_feed_items": 58,
     "oai_searchbot": "explicitly_allowed",
     "gptbot": "explicitly_allowed",
