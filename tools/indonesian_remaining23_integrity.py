@@ -71,6 +71,9 @@ def check():
     ns={'a':'http://www.w3.org/2005/Atom','s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
     assert {e.text for e in ET.parse(ROOT/'id/articles/feed.xml').findall('a:entry/a:id',ns)}==set(urls)
     sitemap={e.text for e in ET.parse(ROOT/'sitemap.xml').findall('s:url/s:loc',ns)}
-    assert len(sitemap)==a['expected_sitemap_urls']==224 and set(urls)<=sitemap
-    print(f'Remaining23 gate passed:23 reviewed texts and table-cell inventories;{len(a["unchanged_original_mains"])} original mains and36 prior ID pages preserved;59 feed items and224 sitemap URLs.')
+    # Preserve every URL in the approved release baseline while permitting new, audited public pages.
+    baseline=json.loads((ROOT/'audit-reports/sitemap-baseline-224-urls.json').read_text())['urls']
+    assert len(baseline)==len(set(baseline))==a['expected_sitemap_urls']==224
+    assert set(baseline)<=sitemap and set(urls)<=sitemap
+    print(f'Remaining23 gate passed:23 reviewed texts and table-cell inventories;{len(a["unchanged_original_mains"])} original mains and36 prior ID pages preserved;59 Indonesian feed items and all224 historical sitemap URLs preserved; current sitemap has {len(sitemap)} URLs.')
 if __name__=='__main__':check()
