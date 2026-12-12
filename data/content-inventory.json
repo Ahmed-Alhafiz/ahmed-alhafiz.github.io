@@ -29,6 +29,23 @@
   },
   "items": [
     {
+      "slug": "religious-excess-ghuluw",
+      "url": "https://ahmedalhafiz.com/articles/religious-excess-ghuluw/",
+      "class": "supporting_brief",
+      "book_cluster": "juhayman",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "معنى الغلو في الدين وأسبابه وأنواعه والفرق بين الغلو والالتزام والورع",
+      "does_not_target": [
+        "تاريخ الخوارج وعقائدهم",
+        "حقيقة المهدي المنتظر",
+        "التاريخ التفصيلي لحادثة الحرم"
+      ],
+      "next_action": "hold_scope_measure_and_seek_independent_review",
+      "reason": "Distinct religious and jurisprudential reader question; approved Arabic article with references and manuscript connection."
+    },
+    {
       "slug": "who-is-the-awaited-mahdi",
       "url": "https://ahmedalhafiz.com/articles/who-is-the-awaited-mahdi/",
       "class": "supporting_brief",
@@ -1375,7 +1392,7 @@
   "current_counts": {
     "pillar": 4,
     "pillar_candidate": 0,
-    "supporting_brief": 55,
+    "supporting_brief": 56,
     "literary_guide": 2,
     "hold_for_review": 0
   }
