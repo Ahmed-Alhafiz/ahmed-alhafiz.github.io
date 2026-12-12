@@ -29,6 +29,23 @@
   },
   "items": [
     {
+      "slug": "nasir-al-din-al-tusi-maragha-hulagu",
+      "url": "https://ahmedalhafiz.com/articles/nasir-al-din-al-tusi-maragha-hulagu/",
+      "class": "supporting_brief",
+      "book_cluster": "kitab-al-kutub",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "نصير الدين الطوسي وعلاقته بهولاكو وإنجازاته الفلكية والأخلاقية",
+      "does_not_target": [
+        "أسباب سقوط بغداد وخيانة ابن العلقمي",
+        "نشأة بيت الحكمة وحرق المكتبات",
+        "معركة شقحب وفتوى الإفطار"
+      ],
+      "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
+      "reason": "Approved expanded Arabic historical, ethical and astronomical article with original mathematical demonstration and explicit source boundaries."
+    },
+    {
       "slug": "battle-of-shaqhab-ibn-taymiyya-ramadan",
       "url": "https://ahmedalhafiz.com/articles/battle-of-shaqhab-ibn-taymiyya-ramadan/",
       "class": "supporting_brief",
@@ -1375,7 +1392,7 @@
   "current_counts": {
     "pillar": 4,
     "pillar_candidate": 0,
-    "supporting_brief": 55,
+    "supporting_brief": 56,
     "literary_guide": 2,
     "hold_for_review": 0
   }
