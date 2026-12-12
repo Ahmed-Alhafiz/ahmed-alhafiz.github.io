@@ -29,6 +29,23 @@
   },
   "items": [
     {
+      "slug": "battle-of-shaqhab-ibn-taymiyya-ramadan",
+      "url": "https://ahmedalhafiz.com/articles/battle-of-shaqhab-ibn-taymiyya-ramadan/",
+      "class": "supporting_brief",
+      "book_cluster": "kitab-al-kutub",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "معركة شقحب ودور ابن تيمية وفتوى الإفطار في رمضان",
+      "does_not_target": [
+        "أسباب سقوط بغداد وخيانة ابن العلقمي",
+        "نشأة بيت الحكمة وحرق المكتبات",
+        "فتاوى شخصية أو نصائح صحية"
+      ],
+      "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
+      "reason": "Approved extended Arabic historical and jurisprudential article with physiology research, explicit source boundaries and literary link."
+    },
+    {
       "slug": "house-of-wisdom-baghdad-tigris-ink",
       "url": "https://ahmedalhafiz.com/articles/house-of-wisdom-baghdad-tigris-ink/",
       "class": "supporting_brief",
@@ -1358,7 +1375,7 @@
   "current_counts": {
     "pillar": 4,
     "pillar_candidate": 0,
-    "supporting_brief": 54,
+    "supporting_brief": 55,
     "literary_guide": 2,
     "hold_for_review": 0
   }
