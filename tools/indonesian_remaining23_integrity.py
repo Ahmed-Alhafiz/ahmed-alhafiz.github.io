@@ -71,6 +71,9 @@ def check():
     ns={'a':'http://www.w3.org/2005/Atom','s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
     assert {e.text for e in ET.parse(ROOT/'id/articles/feed.xml').findall('a:entry/a:id',ns)}==set(urls)
     sitemap={e.text for e in ET.parse(ROOT/'sitemap.xml').findall('s:url/s:loc',ns)}
-    assert len(sitemap)==a['expected_sitemap_urls']==224 and set(urls)<=sitemap
-    print(f'Remaining23 gate passed:23 reviewed texts and table-cell inventories;{len(a["unchanged_original_mains"])} original mains and36 prior ID pages preserved;59 feed items and224 sitemap URLs.')
+    # Preserve the 224-URL November release snapshot, plus the explicitly approved later Arabic article.
+    later_release_urls = {'https://ahmedalhafiz.com/articles/who-are-the-kharijites/'}
+    assert later_release_urls <= sitemap
+    assert len(sitemap - later_release_urls)==a['expected_sitemap_urls']==224 and set(urls)<=sitemap
+    print(f'Remaining23 gate passed:23 reviewed texts and table-cell inventories;{len(a["unchanged_original_mains"])} original mains and36 prior ID pages preserved;59 Indonesian feed items and the 224-URL November sitemap plus the approved later article.')
 if __name__=='__main__':check()
