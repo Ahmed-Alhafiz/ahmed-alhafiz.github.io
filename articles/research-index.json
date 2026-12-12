@@ -7,9 +7,22 @@
     "profile": "https://ahmedalhafiz.com/about/"
   },
   "review_register": "https://ahmedalhafiz.com/research-status/",
-  "generated": "2026-11-02",
+  "generated": "2026-12-12",
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
+    {
+      "slug": "who-are-the-kharijites",
+      "title": "من هم الخوارج؟ نشأتهم وعقائدهم وصفاتهم في السنة النبوية",
+      "summary": "دراسة تاريخية ودينية في نشأة الخوارج وعقائدهم وصفاتهم في الأحاديث الصحيحة، والخلاف في تكفيرهم، وحدود المقارنة مع ظاهرة الغلو المعاصر.",
+      "type": "قراءة تاريخية ودينية وفكرية",
+      "version": "2.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "author_review_complete_external_review_pending",
+      "book": "juhayman",
+      "url": "https://ahmedalhafiz.com/articles/who-are-the-kharijites/"
+    },
     {
       "slug": "found-talisman-paper-what-to-do",
       "title": "وجدت ورقة فيها طلاسم: كيف تتصرف؟",
