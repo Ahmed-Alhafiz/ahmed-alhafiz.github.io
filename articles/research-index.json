@@ -11,6 +11,19 @@
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
     {
+      "slug": "battle-of-shaqhab-ibn-taymiyya-ramadan",
+      "title": "معركة شقحب: لماذا أفتى ابن تيمية بالإفطار في رمضان؟",
+      "summary": "تحقيق في معركة شقحب سنة 1303، وفتوى ابن تيمية بالإفطار في رمضان، والخلاف الفقهي وفسيولوجيا الصيام والمشقة البدنية.",
+      "type": "تحقيق تاريخي وفقهي وعلمي",
+      "version": "2.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "author_review_complete_external_review_pending",
+      "book": "kitab-al-kutub",
+      "url": "https://ahmedalhafiz.com/articles/battle-of-shaqhab-ibn-taymiyya-ramadan/"
+    },
+    {
       "slug": "house-of-wisdom-baghdad-tigris-ink",
       "title": "بيت الحكمة في بغداد: من أسسه وما حقيقة اسوداد دجلة بحبر الكتب؟",
       "summary": "تحقيق تاريخي وعلمي وقراءة إسلامية في مصير المعرفة بعد سقوط بغداد: نشأة بيت الحكمة، مصير المكتبات، وكيمياء الحبر وحدود الأدلة.",
