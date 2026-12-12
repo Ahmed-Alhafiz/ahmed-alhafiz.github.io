@@ -120,7 +120,7 @@ try:
 
     # Local search must filter, clear, restore the full catalogue and announce zero results.
     for route, field, clear, results, count in [
-        ('/articles/', '.library-search input', '.library-clear', '.library-results', '61'),
+        ('/articles/', '.library-search input', '.library-clear', '.library-results', '62'),
         ('/id/articles/', '#id-article-search', '.id-catalogue-search button', '.id-catalogue-results', '59')]:
         open_page(route)
         box = driver.find_element(By.CSS_SELECTOR, field)
@@ -153,7 +153,7 @@ try:
             ''')
             assert info['title'] == ('المقالات' if language == 'ar' else 'Artikel')
             assert not info['overflow'] and len(info['groups']) == 5
-            assert [g['count'] for g in info['groups']] == ([11, 9, 15, 24, 2] if language == 'ar' else [11, 9, 13, 24, 2])
+            assert [g['count'] for g in info['groups']] == ([11, 9, 16, 24, 2] if language == 'ar' else [11, 9, 13, 24, 2])
             assert all(g['count'] == len(g['slugs']) for g in info['groups'])
             assert len(info['articles']) == len(expected) == info['schema']['numberOfItems']
             by_route = {e['url'].split('ahmedalhafiz.com', 1)[1]: e for e in expected}
@@ -178,7 +178,7 @@ try:
                 assert not driver.find_element(By.CSS_SELECTOR, '.library-search').is_displayed()
             finally:
                 driver.execute_cdp_cmd('Emulation.setScriptExecutionDisabled', {'value': False})
-        later_arabic = {'who-are-the-kharijites', 'who-is-the-awaited-mahdi'}
+        later_arabic = {'who-are-the-kharijites', 'who-is-the-awaited-mahdi', 'religious-excess-ghuluw'}
         assert all(sum(slug == added for _, slugs in catalogue_orders['ar'] for slug in slugs) == 1 for added in later_arabic)
         assert [(group, [slug for slug in slugs if slug not in later_arabic]) for group, slugs in catalogue_orders['ar']] == catalogue_orders['id']
 
