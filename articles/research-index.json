@@ -7,9 +7,22 @@
     "profile": "https://ahmedalhafiz.com/about/"
   },
   "review_register": "https://ahmedalhafiz.com/research-status/",
-  "generated": "2026-11-02",
+  "generated": "2026-12-12",
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
+    {
+      "slug": "house-of-wisdom-baghdad-tigris-ink",
+      "title": "بيت الحكمة في بغداد: من أسسه وما حقيقة اسوداد دجلة بحبر الكتب؟",
+      "summary": "تحقيق تاريخي وعلمي وقراءة إسلامية في مصير المعرفة بعد سقوط بغداد: نشأة بيت الحكمة، مصير المكتبات، وكيمياء الحبر وحدود الأدلة.",
+      "type": "تحقيق تاريخي وعلمي وقراءة إسلامية",
+      "version": "2.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "author_review_complete_external_review_pending",
+      "book": "kitab-al-kutub",
+      "url": "https://ahmedalhafiz.com/articles/house-of-wisdom-baghdad-tigris-ink/"
+    },
     {
       "slug": "found-talisman-paper-what-to-do",
       "title": "وجدت ورقة فيها طلاسم: كيف تتصرف؟",
