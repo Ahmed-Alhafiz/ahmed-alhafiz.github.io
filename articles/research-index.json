@@ -7,9 +7,48 @@
     "profile": "https://ahmedalhafiz.com/about/"
   },
   "review_register": "https://ahmedalhafiz.com/research-status/",
-  "generated": "2026-11-02",
+  "generated": "2026-12-12",
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
+    {
+      "slug": "religious-excess-ghuluw",
+      "title": "الغلو في الدين: معناه وأسبابه وأنواعه والفرق بين الغلو والالتزام",
+      "summary": "دراسة دينية وفقهية ونفسية في معنى الغلو وأسبابه وأنواعه، والفرق بين الالتزام المشروع والتشدد والورع، مع قراءة فكرية في رواية جهيمان.",
+      "type": "قراءة دينية وفقهية وفكرية",
+      "version": "2.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "author_review_complete_external_review_pending",
+      "book": "juhayman",
+      "url": "https://ahmedalhafiz.com/articles/religious-excess-ghuluw/"
+    },
+    {
+      "slug": "who-is-the-awaited-mahdi",
+      "title": "من هو المهدي المنتظر؟ صفاته وعلامات ظهوره وصحة الأحاديث الواردة فيه",
+      "summary": "بحث في حقيقة المهدي المنتظر وصفاته وعلامات ظهوره، وتحقيق الأحاديث والخلاف في ثبوتها، والمقارنة بين الاعتقاد السني والإمامي وحدود تطبيق أخبار الغيب.",
+      "type": "قراءة دينية وحديثية وفكرية",
+      "version": "2.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "author_review_complete_external_review_pending",
+      "book": "juhayman",
+      "url": "https://ahmedalhafiz.com/articles/who-is-the-awaited-mahdi/"
+    },
+    {
+      "slug": "who-are-the-kharijites",
+      "title": "من هم الخوارج؟ نشأتهم وعقائدهم وصفاتهم في السنة النبوية",
+      "summary": "دراسة تاريخية ودينية في نشأة الخوارج وعقائدهم وصفاتهم في الأحاديث الصحيحة، والخلاف في تكفيرهم، وحدود المقارنة مع ظاهرة الغلو المعاصر.",
+      "type": "قراءة تاريخية ودينية وفكرية",
+      "version": "2.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "author_review_complete_external_review_pending",
+      "book": "juhayman",
+      "url": "https://ahmedalhafiz.com/articles/who-are-the-kharijites/"
+    },
     {
       "slug": "found-talisman-paper-what-to-do",
       "title": "وجدت ورقة فيها طلاسم: كيف تتصرف؟",
