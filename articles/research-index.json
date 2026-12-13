@@ -11,6 +11,19 @@
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
     {
+      "slug": "al-zahir-baybars",
+      "title": "من هو الظاهر بيبرس؟ كيف انتقل من الرق إلى عرش السلطنة المملوكية؟",
+      "summary": "تحقيق تاريخي وشرعي واقتصادي في حياة الظاهر بيبرس ومقتل قطز وشرعية الحكم، ومؤسسات السلطنة المملوكية والقضاء والوقف والمكتبة الظاهرية.",
+      "type": "تحقيق تاريخي وشرعي واقتصادي",
+      "version": "2.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "author_review_complete_external_review_pending",
+      "book": "kitab-al-kutub",
+      "url": "https://ahmedalhafiz.com/articles/al-zahir-baybars/"
+    },
+    {
       "slug": "wala-bara-in-islam",
       "title": "الولاء والبراء في الإسلام: معناه وضوابطه وحكم التعامل مع غير المسلمين",
       "summary": "بحث في معنى الولاء والبراء وضوابط المعاملة والعدل، والتحليل التاريخي والنفسي للانتماء، وصلته برواية جهيمان.",
