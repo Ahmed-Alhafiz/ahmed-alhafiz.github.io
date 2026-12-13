@@ -29,6 +29,24 @@
   },
   "items": [
     {
+      "slug": "takfir-in-islam",
+      "url": "https://ahmedalhafiz.com/articles/takfir-in-islam/",
+      "class": "supporting_brief",
+      "book_cluster": "juhayman",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "حكم تكفير المسلم وشروط التكفير وموانعه",
+      "does_not_target": [
+        "تاريخ الخوارج وعقائدهم",
+        "حقيقة المهدي المنتظر",
+        "الغلو في الدين",
+        "البيعة وحدود الطاعة"
+      ],
+      "next_action": "hold_scope_measure_and_seek_independent_review",
+      "reason": "Distinct reader question; approved full Arabic article with references, published as searchable HTML."
+    },
+    {
       "slug": "battle-of-ayn-jalut",
       "url": "https://ahmedalhafiz.com/articles/battle-of-ayn-jalut/",
       "class": "supporting_brief",
@@ -1496,7 +1514,7 @@
   "current_counts": {
     "pillar": 4,
     "pillar_candidate": 0,
-    "supporting_brief": 62,
+    "supporting_brief": 63,
     "literary_guide": 2,
     "hold_for_review": 0
   }
