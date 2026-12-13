@@ -11,6 +11,19 @@
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
     {
+      "slug": "battle-of-ayn-jalut",
+      "title": "معركة عين جالوت: كيف انتصر المسلمون على المغول وما علاقة البركان بالانتصار؟",
+      "summary": "تحقيق تاريخي وعلمي وقراءة إسلامية في أسباب انتصار المماليك في عين جالوت، وفرضية أثر بركان سامالاس، وفتوى العز بن عبد السلام وعدالة مؤسسات الدولة.",
+      "type": "تحقيق تاريخي وعلمي وفقهي",
+      "version": "2.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "author_review_complete_external_review_pending",
+      "book": "kitab-al-kutub",
+      "url": "https://ahmedalhafiz.com/articles/battle-of-ayn-jalut/"
+    },
+    {
       "slug": "bayah-in-islam",
       "title": "ما هي البيعة في الإسلام؟ معناها وشروطها وحكمها وحدود الطاعة",
       "summary": "دراسة دينية وتاريخية وفلسفية في معنى البيعة وشروطها وحكمها، وحديث من مات وليس في عنقه بيعة، وحدود الطاعة والوفاء بالعهد، وقراءة في رواية جهيمان.",

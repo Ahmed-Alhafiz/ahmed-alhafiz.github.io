@@ -6,6 +6,26 @@
   "language": "ar",
   "items": [
     {
+      "id": "https://ahmedalhafiz.com/articles/battle-of-ayn-jalut/",
+      "url": "https://ahmedalhafiz.com/articles/battle-of-ayn-jalut/",
+      "title": "معركة عين جالوت: كيف انتصر المسلمون على المغول وما علاقة البركان بالانتصار؟",
+      "summary": "تحقيق تاريخي وعلمي وقراءة إسلامية في أسباب انتصار المماليك في عين جالوت، وفرضية أثر بركان سامالاس، وفتوى العز بن عبد السلام وعدالة مؤسسات الدولة.",
+      "content_text": "تحقيق تاريخي وعلمي وقراءة إسلامية في أسباب انتصار المماليك في عين جالوت، وفرضية أثر بركان سامالاس، وفتوى العز بن عبد السلام وعدالة مؤسسات الدولة.",
+      "date_published": "2026-12-13T16:25:00+01:00",
+      "date_modified": "2026-12-13T16:25:00+01:00",
+      "tags": [
+        "author_review_complete_external_review_pending",
+        "kitab-al-kutub"
+      ],
+      "attachments": [
+        {
+          "url": "https://ahmedalhafiz.com/articles/battle-of-ayn-jalut/article.pdf",
+          "mime_type": "application/pdf",
+          "size_in_bytes": 251540
+        }
+      ]
+    },
+    {
       "id": "https://ahmedalhafiz.com/articles/bayah-in-islam/",
       "url": "https://ahmedalhafiz.com/articles/bayah-in-islam/",
       "title": "ما هي البيعة في الإسلام؟ معناها وشروطها وحكمها وحدود الطاعة",
