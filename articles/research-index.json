@@ -11,6 +11,19 @@
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
     {
+      "slug": "wala-bara-in-islam",
+      "title": "الولاء والبراء في الإسلام: معناه وضوابطه وحكم التعامل مع غير المسلمين",
+      "summary": "بحث في معنى الولاء والبراء وضوابط المعاملة والعدل، والتحليل التاريخي والنفسي للانتماء، وصلته برواية جهيمان.",
+      "type": "قراءة دينية وفقهية وتاريخية ونفسية",
+      "version": "2.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "author_review_complete_external_review_pending",
+      "book": "juhayman",
+      "url": "https://ahmedalhafiz.com/articles/wala-bara-in-islam/"
+    },
+    {
       "slug": "hassan-sabbah-alamut-assassins",
       "title": "من هم الحشاشون؟ حقيقة حسن الصباح وقلعة ألموت وأسطورة الحشيش",
       "summary": "تحقيق تاريخي وعلمي وعقدي في حسن الصباح وقلعة ألموت، بين أسطورة الحشيش وحقيقة الدولة النزارية ومصير مكتبتها.",

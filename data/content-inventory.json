@@ -29,6 +29,24 @@
   },
   "items": [
     {
+      "slug": "wala-bara-in-islam",
+      "url": "https://ahmedalhafiz.com/articles/wala-bara-in-islam/",
+      "class": "supporting_brief",
+      "book_cluster": "juhayman",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "معنى الولاء والبراء وضوابطه وحكم التعامل مع غير المسلمين",
+      "does_not_target": [
+        "حكم التكفير",
+        "الغلو في الدين",
+        "البيعة وحدود الطاعة",
+        "تاريخ الخوارج"
+      ],
+      "next_action": "hold_scope_measure_and_seek_independent_review",
+      "reason": "Distinct reader question; approved full Arabic article with references, published as searchable HTML."
+    },
+    {
       "slug": "hassan-sabbah-alamut-assassins",
       "url": "https://ahmedalhafiz.com/articles/hassan-sabbah-alamut-assassins/",
       "class": "supporting_brief",
@@ -1551,7 +1569,7 @@
   "current_counts": {
     "pillar": 4,
     "pillar_candidate": 0,
-    "supporting_brief": 65,
+    "supporting_brief": 66,
     "literary_guide": 2,
     "hold_for_review": 0
   }
