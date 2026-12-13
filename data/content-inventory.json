@@ -98,6 +98,57 @@
       "reason": "Approved Arabic extended article; historical source comparison, illustrative ink chemistry and mass-balance model with explicit limitations, Islamic discussion, literary link; no independent specialist review."
     },
     {
+      "slug": "religious-excess-ghuluw",
+      "url": "https://ahmedalhafiz.com/articles/religious-excess-ghuluw/",
+      "class": "supporting_brief",
+      "book_cluster": "juhayman",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "معنى الغلو في الدين وأسبابه وأنواعه والفرق بين الغلو والالتزام والورع",
+      "does_not_target": [
+        "تاريخ الخوارج وعقائدهم",
+        "حقيقة المهدي المنتظر",
+        "التاريخ التفصيلي لحادثة الحرم"
+      ],
+      "next_action": "hold_scope_measure_and_seek_independent_review",
+      "reason": "Distinct religious and jurisprudential reader question; approved Arabic article with references and manuscript connection."
+    },
+    {
+      "slug": "who-is-the-awaited-mahdi",
+      "url": "https://ahmedalhafiz.com/articles/who-is-the-awaited-mahdi/",
+      "class": "supporting_brief",
+      "book_cluster": "juhayman",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "تعريف المهدي المنتظر وأصل الاعتقاد وصفاته وعلامات ظهوره وصحة أحاديثه",
+      "does_not_target": [
+        "تعيين أشخاص معاصرين باعتبارهم المهدي",
+        "تاريخ حادثة الحرم المكي",
+        "تعريف الخوارج وعقائدهم"
+      ],
+      "next_action": "hold_scope_measure_and_seek_independent_review",
+      "reason": "Distinct religious and hadith reader question; approved Arabic article with references and manuscript connection."
+    },
+    {
+      "slug": "who-are-the-kharijites",
+      "url": "https://ahmedalhafiz.com/articles/who-are-the-kharijites/",
+      "class": "supporting_brief",
+      "book_cluster": "juhayman",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "تعريف الخوارج ونشأتهم وعقائد فرقهم وصفاتهم في السنة النبوية",
+      "does_not_target": [
+        "تفاصيل اقتحام الحرم المكي",
+        "الآليات النفسية العامة للعنف الجماعي",
+        "الحكم على أفراد أو جماعات معاصرة"
+      ],
+      "next_action": "hold_scope_measure_and_seek_independent_review",
+      "reason": "Distinct historical and religious reader question; approved Arabic article with references and manuscript connection."
+    },
+    {
       "slug": "found-talisman-paper-what-to-do",
       "url": "https://ahmedalhafiz.com/articles/found-talisman-paper-what-to-do/",
       "class": "supporting_brief",
@@ -1410,7 +1461,7 @@
   "current_counts": {
     "pillar": 4,
     "pillar_candidate": 0,
-    "supporting_brief": 57,
+    "supporting_brief": 60,
     "literary_guide": 2,
     "hold_for_review": 0
   }
