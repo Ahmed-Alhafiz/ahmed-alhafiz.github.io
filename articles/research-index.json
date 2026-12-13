@@ -7,9 +7,22 @@
     "profile": "https://ahmedalhafiz.com/about/"
   },
   "review_register": "https://ahmedalhafiz.com/research-status/",
-  "generated": "2026-12-12",
+  "generated": "2026-12-13",
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
+    {
+      "slug": "bayah-in-islam",
+      "title": "ما هي البيعة في الإسلام؟ معناها وشروطها وحكمها وحدود الطاعة",
+      "summary": "دراسة دينية وتاريخية وفلسفية في معنى البيعة وشروطها وحكمها، وحديث من مات وليس في عنقه بيعة، وحدود الطاعة والوفاء بالعهد، وقراءة في رواية جهيمان.",
+      "type": "قراءة دينية وفقهية وتاريخية وفكرية",
+      "version": "2.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "author_review_complete_external_review_pending",
+      "book": "juhayman",
+      "url": "https://ahmedalhafiz.com/articles/bayah-in-islam/"
+    },
     {
       "slug": "religious-excess-ghuluw",
       "title": "الغلو في الدين: معناه وأسبابه وأنواعه والفرق بين الغلو والالتزام",

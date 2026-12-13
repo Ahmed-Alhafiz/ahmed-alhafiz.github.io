@@ -72,8 +72,8 @@ def check():
     assert {e.text for e in ET.parse(ROOT/'id/articles/feed.xml').findall('a:entry/a:id',ns)}==set(urls)
     sitemap={e.text for e in ET.parse(ROOT/'sitemap.xml').findall('s:url/s:loc',ns)}
     # Preserve the 224-URL November release snapshot, plus the explicitly approved later Arabic article.
-    later_release_urls = {'https://ahmedalhafiz.com/articles/who-are-the-kharijites/', 'https://ahmedalhafiz.com/articles/who-is-the-awaited-mahdi/', 'https://ahmedalhafiz.com/articles/religious-excess-ghuluw/'}
+    later_release_urls = {'https://ahmedalhafiz.com/articles/who-are-the-kharijites/', 'https://ahmedalhafiz.com/articles/who-is-the-awaited-mahdi/', 'https://ahmedalhafiz.com/articles/religious-excess-ghuluw/', 'https://ahmedalhafiz.com/articles/bayah-in-islam/'}
     assert later_release_urls <= sitemap
     assert len(sitemap - later_release_urls)==a['expected_sitemap_urls']==224 and set(urls)<=sitemap
-    print(f'Remaining23 gate passed:23 reviewed texts and table-cell inventories;{len(a["unchanged_original_mains"])} original mains and36 prior ID pages preserved;59 Indonesian feed items and the 224-URL November sitemap plus the three approved later Arabic articles.')
+    print(f'Remaining23 gate passed:23 reviewed texts and table-cell inventories;{len(a["unchanged_original_mains"])} original mains and36 prior ID pages preserved;59 Indonesian feed items and the 224-URL November sitemap plus the four approved later Arabic articles.')
 if __name__=='__main__':check()
