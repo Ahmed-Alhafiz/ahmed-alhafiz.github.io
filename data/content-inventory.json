@@ -29,6 +29,25 @@
   },
   "items": [
     {
+      "slug": "difference-between-ruya-and-dreams",
+      "url": "https://ahmedalhafiz.com/articles/difference-between-ruya-and-dreams/",
+      "class": "supporting_brief",
+      "book_cluster": "juhayman",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "الفرق بين الرؤيا والحلم وحديث النفس وحجية الرؤى",
+      "does_not_target": [
+        "حقيقة المهدي المنتظر",
+        "الغلو في الدين",
+        "رؤية الجن في المنام",
+        "شلل النوم والجاثوم",
+        "حكم التكفير"
+      ],
+      "next_action": "hold_scope_measure_and_seek_independent_review",
+      "reason": "Distinct reader question; approved full Arabic article with references, published as searchable HTML."
+    },
+    {
       "slug": "takfir-in-islam",
       "url": "https://ahmedalhafiz.com/articles/takfir-in-islam/",
       "class": "supporting_brief",
@@ -1514,7 +1533,7 @@
   "current_counts": {
     "pillar": 4,
     "pillar_candidate": 0,
-    "supporting_brief": 63,
+    "supporting_brief": 64,
     "literary_guide": 2,
     "hold_for_review": 0
   }
