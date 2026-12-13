@@ -119,9 +119,10 @@ try:
         assert driver.execute_script('return !document.querySelector(".reading-tools").open&&document.activeElement===document.querySelector(".reading-tools summary")')
 
     # Local search must filter, clear, restore the full catalogue and announce zero results.
-    for route, field, clear, results, count in [
-        ('/articles/', '.library-search input', '.library-clear', '.library-results', '62'),
-        ('/id/articles/', '#id-article-search', '.id-catalogue-search button', '.id-catalogue-results', '59')]:
+    for route, field, clear, results in [
+        ('/articles/', '.library-search input', '.library-clear', '.library-results'),
+        ('/id/articles/', '#id-article-search', '.id-catalogue-search button', '.id-catalogue-results')]:
+        count = str(len(json.loads(Path(route.strip('/'), 'feed.json').read_text())['items']))
         open_page(route)
         box = driver.find_element(By.CSS_SELECTOR, field)
         box.send_keys('zzzxxyy-no-match')
@@ -134,6 +135,9 @@ try:
     # The two complete catalogues share topic membership and reading order.
     # Verify real anchor jumps, all source entries/schema, and no-script access.
     catalogue_orders = {}
+    registered = json.loads(Path('articles/research-index.json').read_text())['items']
+    translated = {item['slug'] for item in registered if 'id' in item['languages']}
+    arabic = {item['slug'] for item in registered if 'ar' in item['languages']}
     for width, height in [(320, 800), (390, 844), (1440, 1000)]:
         viewport(width, height)
         for route, language in [('/articles/', 'ar'), ('/id/articles/', 'id')]:
@@ -153,7 +157,10 @@ try:
             ''')
             assert info['title'] == ('المقالات' if language == 'ar' else 'Artikel')
             assert not info['overflow'] and len(info['groups']) == 5
-            assert [g['count'] for g in info['groups']] == ([11, 9, 16, 24, 2] if language == 'ar' else [11, 9, 13, 24, 2])
+            expected_slugs = arabic if language == 'ar' else translated
+            actual_slugs = [slug for g in info['groups'] for slug in g['slugs']]
+            assert len(actual_slugs) == len(expected_slugs) and set(actual_slugs) == expected_slugs
+            assert [sum(slug in translated for slug in g['slugs']) for g in info['groups']] == [11, 9, 13, 24, 2]
             assert all(g['count'] == len(g['slugs']) for g in info['groups'])
             assert len(info['articles']) == len(expected) == info['schema']['numberOfItems']
             by_route = {e['url'].split('ahmedalhafiz.com', 1)[1]: e for e in expected}
@@ -178,9 +185,7 @@ try:
                 assert not driver.find_element(By.CSS_SELECTOR, '.library-search').is_displayed()
             finally:
                 driver.execute_cdp_cmd('Emulation.setScriptExecutionDisabled', {'value': False})
-        later_arabic = {'who-are-the-kharijites', 'who-is-the-awaited-mahdi', 'religious-excess-ghuluw'}
-        assert all(sum(slug == added for _, slugs in catalogue_orders['ar'] for slug in slugs) == 1 for added in later_arabic)
-        assert [(group, [slug for slug in slugs if slug not in later_arabic]) for group, slugs in catalogue_orders['ar']] == catalogue_orders['id']
+        assert [(group, [slug for slug in slugs if slug in translated]) for group, slugs in catalogue_orders['ar']] == catalogue_orders['id']
 
     viewport(360, 800)
     # A wrapped inline headline can have an unclickable centre between its
