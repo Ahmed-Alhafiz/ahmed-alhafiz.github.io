@@ -29,6 +29,24 @@
   },
   "items": [
     {
+      "slug": "al-zahir-baybars",
+      "url": "https://ahmedalhafiz.com/articles/al-zahir-baybars/",
+      "class": "supporting_brief",
+      "book_cluster": "kitab-al-kutub",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "من هو الظاهر بيبرس وكيف وصل إلى السلطنة المملوكية وشرعية حكمه",
+      "does_not_target": [
+        "أسباب انتصار المماليك في عين جالوت",
+        "حرب بركة خان وهولاكو",
+        "معركة شقحب",
+        "حسن الصباح وألموت"
+      ],
+      "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
+      "reason": "Distinct reader question; approved original full-text Arabic article and matching PDF."
+    },
+    {
       "slug": "hassan-sabbah-alamut-assassins",
       "url": "https://ahmedalhafiz.com/articles/hassan-sabbah-alamut-assassins/",
       "class": "supporting_brief",
@@ -1551,7 +1569,7 @@
   "current_counts": {
     "pillar": 4,
     "pillar_candidate": 0,
-    "supporting_brief": 65,
+    "supporting_brief": 66,
     "literary_guide": 2,
     "hold_for_review": 0
   }
