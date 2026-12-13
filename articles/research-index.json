@@ -11,6 +11,19 @@
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
     {
+      "slug": "difference-between-ruya-and-dreams",
+      "title": "الفرق بين الرؤيا والحلم وحديث النفس: كيف تميّز الرؤيا الصادقة؟",
+      "summary": "الفرق بين الرؤيا والحلم وحديث النفس في الإسلام، وعلامات الرؤيا الصادقة، وعلم النوم والذاكرة، وحدود الاستدلال بالرؤى، وقراءة في رواية جهيمان.",
+      "type": "قراءة دينية وعلمية وفلسفية",
+      "version": "2.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "author_review_complete_external_review_pending",
+      "book": "juhayman",
+      "url": "https://ahmedalhafiz.com/articles/difference-between-ruya-and-dreams/"
+    },
+    {
       "slug": "takfir-in-islam",
       "title": "التكفير في الإسلام: حكم تكفير المسلم وشروطه وموانعه",
       "summary": "دراسة دينية وفقهية ونفسية في معنى التكفير وحكمه وشروطه وموانعه، والفرق بين تكفير القول وتكفير الشخص، مع قراءة فكرية في رواية جهيمان.",
