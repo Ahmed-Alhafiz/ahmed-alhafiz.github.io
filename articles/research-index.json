@@ -7,9 +7,22 @@
     "profile": "https://ahmedalhafiz.com/about/"
   },
   "review_register": "https://ahmedalhafiz.com/research-status/",
-  "generated": "2026-12-13",
+  "generated": "2026-12-14",
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
+    {
+      "slug": "how-mongols-converted-to-islam",
+      "title": "كيف أسلم المغول؟ من سقوط بغداد إلى إسلام غازان خان",
+      "summary": "متى وكيف أسلم المغول؟ قصة بركة وتكودار وغازان، وأثر الدعوة والسياسة، وشهادة النقود، وسبب استمرار الحرب مع المماليك.",
+      "type": "تحقيق تاريخي وشرعي واجتماعي",
+      "version": "2.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "author_review_complete_external_review_pending",
+      "book": "kitab-al-kutub",
+      "url": "https://ahmedalhafiz.com/articles/how-mongols-converted-to-islam/"
+    },
     {
       "slug": "genghis-khan",
       "title": "من هو جنكيز خان؟ كيف أسس إمبراطورية المغول وما حقيقة موته ونسله؟",
