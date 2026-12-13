@@ -11,6 +11,19 @@
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
     {
+      "slug": "hassan-sabbah-alamut-assassins",
+      "title": "من هم الحشاشون؟ حقيقة حسن الصباح وقلعة ألموت وأسطورة الحشيش",
+      "summary": "تحقيق تاريخي وعلمي وعقدي في حسن الصباح وقلعة ألموت، بين أسطورة الحشيش وحقيقة الدولة النزارية ومصير مكتبتها.",
+      "type": "تحقيق تاريخي وعلمي وعقدي",
+      "version": "2.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "author_review_complete_external_review_pending",
+      "book": "kitab-al-kutub",
+      "url": "https://ahmedalhafiz.com/articles/hassan-sabbah-alamut-assassins/"
+    },
+    {
       "slug": "takfir-in-islam",
       "title": "التكفير في الإسلام: حكم تكفير المسلم وشروطه وموانعه",
       "summary": "دراسة دينية وفقهية ونفسية في معنى التكفير وحكمه وشروطه وموانعه، والفرق بين تكفير القول وتكفير الشخص، مع قراءة فكرية في رواية جهيمان.",
