@@ -11,6 +11,19 @@
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
     {
+      "slug": "takfir-in-islam",
+      "title": "التكفير في الإسلام: حكم تكفير المسلم وشروطه وموانعه",
+      "summary": "دراسة دينية وفقهية ونفسية في معنى التكفير وحكمه وشروطه وموانعه، والفرق بين تكفير القول وتكفير الشخص، مع قراءة فكرية في رواية جهيمان.",
+      "type": "قراءة دينية وفقهية ونفسية وفكرية",
+      "version": "2.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "author_review_complete_external_review_pending",
+      "book": "juhayman",
+      "url": "https://ahmedalhafiz.com/articles/takfir-in-islam/"
+    },
+    {
       "slug": "battle-of-ayn-jalut",
       "title": "معركة عين جالوت: كيف انتصر المسلمون على المغول وما علاقة البركان بالانتصار؟",
       "summary": "تحقيق تاريخي وعلمي وقراءة إسلامية في أسباب انتصار المماليك في عين جالوت، وفرضية أثر بركان سامالاس، وفتوى العز بن عبد السلام وعدالة مؤسسات الدولة.",
