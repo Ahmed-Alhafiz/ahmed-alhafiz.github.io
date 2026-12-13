@@ -7,9 +7,22 @@
     "profile": "https://ahmedalhafiz.com/about/"
   },
   "review_register": "https://ahmedalhafiz.com/research-status/",
-  "generated": "2026-12-13",
+  "generated": "2026-12-14",
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
+    {
+      "slug": "major-signs-of-the-hour-in-order",
+      "title": "علامات الساعة الكبرى بالترتيب: العلامات العشر، وما ظهر منها، وصحة الأحاديث",
+      "summary": "ما علامات الساعة الكبرى العشر؟ تعرف على ما ثبت من ترتيبها في الأحاديث الصحيحة، وما ظهر منها، وحقيقة انقلاب المجال المغناطيسي، وصلتها برواية جهيمان.",
+      "type": "تحقيق ديني وعلمي وفلسفي",
+      "version": "2.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "author_review_complete_external_review_pending",
+      "book": "juhayman",
+      "url": "https://ahmedalhafiz.com/articles/major-signs-of-the-hour-in-order/"
+    },
     {
       "slug": "genghis-khan",
       "title": "من هو جنكيز خان؟ كيف أسس إمبراطورية المغول وما حقيقة موته ونسله؟",
