@@ -6,6 +6,26 @@
   "language": "ar",
   "items": [
     {
+      "id": "https://ahmedalhafiz.com/articles/genghis-khan/",
+      "url": "https://ahmedalhafiz.com/articles/genghis-khan/",
+      "title": "من هو جنكيز خان؟ كيف أسس إمبراطورية المغول وما حقيقة موته ونسله؟",
+      "summary": "تحقيق تاريخي وشرعي وعلمي في نشأة إمبراطورية المغول وقانون الياسا وموت جنكيز خان وأدلة المناخ والوراثة حتى أبريل 2026.",
+      "content_text": "تحقيق تاريخي وشرعي وعلمي في نشأة إمبراطورية المغول وقانون الياسا وموت جنكيز خان وأدلة المناخ والوراثة حتى أبريل 2026.",
+      "date_published": "2026-12-13T23:22:19+01:00",
+      "date_modified": "2026-12-13T23:22:19+01:00",
+      "tags": [
+        "author_review_complete_external_review_pending",
+        "kitab-al-kutub"
+      ],
+      "attachments": [
+        {
+          "url": "https://ahmedalhafiz.com/articles/genghis-khan/article.pdf",
+          "mime_type": "application/pdf",
+          "size_in_bytes": 218801
+        }
+      ]
+    },
+    {
       "id": "https://ahmedalhafiz.com/articles/al-zahir-baybars/",
       "url": "https://ahmedalhafiz.com/articles/al-zahir-baybars/",
       "title": "من هو الظاهر بيبرس؟ كيف انتقل من الرق إلى عرش السلطنة المملوكية؟",
