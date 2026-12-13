@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated": "2026-12-13",
+  "generated": "2026-12-14",
   "site": "https://ahmedalhafiz.com/",
   "policy": {
     "primary_rule": "Do not publish a new URL merely to increase page count. Every indexed page must answer a distinct question, provide unique value, and disclose its evidence and review status.",
@@ -28,6 +28,24 @@
     "hold_for_review": "Retained while overlap, traffic, external links, and consolidation risk are measured."
   },
   "items": [
+    {
+      "slug": "how-mongols-converted-to-islam",
+      "url": "https://ahmedalhafiz.com/articles/how-mongols-converted-to-islam/",
+      "class": "supporting_brief",
+      "book_cluster": "kitab-al-kutub",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "كيف ومتى أسلم المغول ولماذا اعتنق غازان خان الإسلام",
+      "does_not_target": [
+        "حرب بركة خان وهولاكو",
+        "أسباب سقوط بغداد",
+        "معركة شقحب",
+        "حياة جنكيز خان"
+      ],
+      "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
+      "reason": "Distinct reader question; approved original full-text Arabic article with 20 references."
+    },
     {
       "slug": "genghis-khan",
       "url": "https://ahmedalhafiz.com/articles/genghis-khan/",
