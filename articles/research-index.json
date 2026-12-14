@@ -11,6 +11,32 @@
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
     {
+      "slug": "who-is-the-sufyani",
+      "title": "من هو السفياني؟ صفاته وصحة أحاديثه عند السنة والشيعة",
+      "summary": "من هو السفياني؟ بحث في اسمه وصفاته وخروجه في رجب، وصحة حديثه عند السنة والشيعة، والفرق بينه وبين أحاديث الخسف الصحيحة.",
+      "type": "تحقيق ديني وتاريخي ونفسي",
+      "version": "2.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "author_review_complete_external_review_pending",
+      "book": "juhayman",
+      "url": "https://ahmedalhafiz.com/articles/who-is-the-sufyani/"
+    },
+    {
+      "slug": "minor-signs-of-the-hour-in-order",
+      "title": "علامات الساعة الصغرى: ما ظهر منها وما لم يظهر، وهل لها ترتيب ثابت؟",
+      "summary": "تحقيق في علامات الساعة الصغرى التي ظهرت وما لم يثبت ظهورها، وصحة الأحاديث، وجفاف الفرات وعودة أرض العرب مروجًا وأنهارًا، وحدود ترتيب الأشراط.",
+      "type": "تحقيق ديني وعلمي وفلسفي",
+      "version": "2.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "author_review_complete_external_review_pending",
+      "book": "juhayman",
+      "url": "https://ahmedalhafiz.com/articles/minor-signs-of-the-hour-in-order/"
+    },
+    {
       "slug": "ibn-taymiyya-biography-prison",
       "title": "من هو ابن تيمية ولماذا سُجن؟ سيرة شيخ الإسلام من حرّان إلى قلعة دمشق",
       "summary": "سيرة ابن تيمية من حرّان إلى دمشق: أسباب سجنه، ومحن العقيدة والطلاق وزيارة القبور، ومنهجه في العقل والوحي والسياسة الشرعية.",
