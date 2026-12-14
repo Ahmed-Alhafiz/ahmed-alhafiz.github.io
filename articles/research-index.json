@@ -11,6 +11,19 @@
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
     {
+      "slug": "ibn-kathir-al-bidaya-wal-nihaya",
+      "title": "كتاب البداية والنهاية لابن كثير: هل كل ما فيه صحيح؟",
+      "summary": "من هو ابن كثير؟ قراءة في كتاب البداية والنهاية، ومنهج نقد الأخبار والإسرائيليات، واختلاف الطبعات، وكيف نميز بين الرواية التاريخية والحقيقة المثبتة.",
+      "type": "تحقيق تاريخي وديني ومنهجي",
+      "version": "2.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "author_review_complete_external_review_pending",
+      "book": "kitab-al-kutub",
+      "url": "https://ahmedalhafiz.com/articles/ibn-kathir-al-bidaya-wal-nihaya/"
+    },
+    {
       "slug": "who-is-the-sufyani",
       "title": "من هو السفياني؟ صفاته وصحة أحاديثه عند السنة والشيعة",
       "summary": "من هو السفياني؟ بحث في اسمه وصفاته وخروجه في رجب، وصحة حديثه عند السنة والشيعة، والفرق بينه وبين أحاديث الخسف الصحيحة.",
