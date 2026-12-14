@@ -16,6 +16,9 @@ MULTILINGUAL_OVERLAY = json.loads(
 SIROU_PILOT_OVERLAY = json.loads(
     (ROOT / "audit-reports/sirou-german-pilot-overlay-2026-12-14.json").read_text()
 )["pages"]
+SIROU_COMPLETE_OVERLAY = json.loads(
+    (ROOT / "audit-reports/sirou-german-complete-overlay-2026-12-14.json").read_text()
+)["pages"]
 LOCALE_URL_FIELDS = {
     "ar": "url", "en": "english_url", "de": "german_url", "id": "indonesian_url"
 }
@@ -30,7 +33,7 @@ def historical_text(path):
     text = path.read_text()
     # Undo the newer technical release before applying November's character
     # offsets. Validate both the current bytes and the recovered preimage.
-    for overlays in (SIROU_PILOT_OVERLAY, MULTILINGUAL_OVERLAY):
+    for overlays in (SIROU_COMPLETE_OVERLAY, SIROU_PILOT_OVERLAY, MULTILINGUAL_OVERLAY):
         overlay = overlays.get(rel)
         if overlay is None:
             continue

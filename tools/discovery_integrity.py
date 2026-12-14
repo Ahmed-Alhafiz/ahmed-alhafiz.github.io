@@ -13,6 +13,7 @@ this avoids false mismatches around local midnight.
 """
 from __future__ import annotations
 
+from html import unescape
 import json
 import re
 import sys
@@ -225,9 +226,21 @@ def index_data():
                         die(f"{s}: literary reading lacks manuscript notes: {lang_url}")
             else:
                 expected_citations = x.get("primary_sources", [])
-                if len(expected_citations) < 3: die(f"{s}: multilingual guide lacks primary-source inventory")
-                for lang_url in (x["url"], x["english_url"], x["german_url"]):
-                    citation_graph(lang_url, expected_citations)
+                if x["book"] == "sirou-fi-alard":
+                    # This series predates the shared source register. The reviewed
+                    # editions preserve their own evidence/links; do not make a local
+                    # source register look like citations that the author did not make.
+                    citation_graph(x["german_url"], [])
+                    german = page_path(x["german_url"]).read_text(encoding="utf-8")
+                    visible_body = german.split('<article class="article-body">', 1)[1].split('</article>', 1)[0]
+                    links = set(unescape(v) for v in re.findall(r'href="([^"]+)"', visible_body))
+                    german_citations = article(german, x["german_url"])["citation"]
+                    if not set(german_citations).issubset(links):
+                        die(f"{s}: German structured citations not visible in article body")
+                else:
+                    if len(expected_citations) < 3: die(f"{s}: multilingual guide lacks primary-source inventory")
+                    for lang_url in (x["url"], x["english_url"], x["german_url"]):
+                        citation_graph(lang_url, expected_citations)
         urls[u] = x; slugs[s] = x
     missing = SLUGS - set(slugs)
     if missing: die(f"research-index missing surfaces: {sorted(missing)}")
@@ -288,7 +301,14 @@ def surfaces(indexed):
             gu = x["german_url"]; gr = route(gu)
             gh = (ROOT/"de/index.html").read_text(encoding="utf-8")
             gdh = (ROOT/"de/articles/index.html").read_text(encoding="utf-8")
-            if gu not in urls or gr not in gh or gr not in gdh:
+            if x["book"] == "sirou-fi-alard":
+                german_book = "/de/books/sirou-fi-alard/"
+                book_html = (ROOT / german_book.strip("/") / "index.html").read_text(encoding="utf-8")
+                german_html = page_path(gu).read_text(encoding="utf-8")
+                if (gu not in urls or gr not in gdh or gr not in book_html
+                        or german_book not in german_html or german_book not in gh):
+                    die(f"{x['slug']}: German catalogue, book, reciprocal link or sitemap omission")
+            elif gu not in urls or gr not in gh or gr not in gdh:
                 die(f"{x['slug']}: German homepage/hub/sitemap omission")
         if x.get("indonesian_url"):
             iu=x["indonesian_url"]; ir=route(iu)
