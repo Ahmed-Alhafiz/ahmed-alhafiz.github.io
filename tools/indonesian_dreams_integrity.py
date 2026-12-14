@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Protect all approved dream-article units, references, dates and language editions."""
 from pathlib import Path
-from publication_snapshot import historical_text
+from publication_snapshot import historical_text, validate_live_alternates
 import hashlib,json,re,xml.etree.ElementTree as ET
 from indonesian_ratq_integrity import Content
 from indonesian_pilot_integrity import Units
@@ -42,10 +42,9 @@ def main():
     page=Page();page.feed(text);assert page.canonical==[URL] and len(page.ids)==len(set(page.ids))
     for n in page.links:
         if n.get('href','').startswith('#'):assert n['href'][1:] in page.ids
-    assert set(page.alternates)=={'ar','en','id','x-default'} and page.alternates['id']==URL
-    for x in audit['unchanged_original_mains']:
-        other=Page();other.feed((ROOT/x['path']).read_text());assert other.alternates==page.alternates
-        assert any(n.get('hreflang')=='id' and n.get('href')==URL for n in other.links)
+    historical=Page();historical.feed(historical_text(ROOT / (ROUTE.lstrip('/')+'index.html')))
+    assert set(historical.alternates)=={'ar','en','id','x-default'} and historical.alternates['id']==URL
+    validate_live_alternates(URL, historical.alternates)
     class Attributes(Units):
         def __init__(self):super().__init__();self.labels=[];self.images=[]
         def handle_starttag(self,tag,attrs):
@@ -73,5 +72,5 @@ def main():
     item=next(x for x in feed['items'] if x['url']==URL);assert item['title']==audit['h1'] and item['date_published'].startswith(audit['publication_date'])
     entries=ET.parse(ROOT/'id/articles/feed.xml').findall('{http://www.w3.org/2005/Atom}entry');assert len(entries)==len(listed)
     locations=[n.text for n in ET.parse(ROOT/'sitemap.xml').findall('{http://www.sitemaps.org/schemas/sitemap/0.9}url/{http://www.sitemaps.org/schemas/sitemap/0.9}loc')];assert locations.count(URL)==1
-    print('Indonesian dreams integrity passed: 80 approved units, 14 translated attributes, 8 references, reciprocal AR/EN/ID, original bodies and six earlier ID files unchanged.')
+    print('Indonesian dreams integrity passed: 80 approved units, 14 translated attributes, 8 references, reciprocal registered editions, original bodies and six earlier ID files unchanged.')
 if __name__=='__main__':main()

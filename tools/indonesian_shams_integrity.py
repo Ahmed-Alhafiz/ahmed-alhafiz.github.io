@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Protect the approved fifth text, quotations, references and existing editions."""
 from pathlib import Path
-from publication_snapshot import historical_text
+from publication_snapshot import historical_text, validate_live_alternates
 from collections import Counter
 from html.parser import HTMLParser
 from urllib.parse import urljoin
@@ -54,10 +54,9 @@ def main():
     page=Page();page.feed(text);assert page.canonical==[URL] and len(page.ids)==len(set(page.ids))
     for n in page.links:
         if n.get('href','').startswith('#'):assert n['href'][1:] in page.ids
-    assert set(page.alternates)=={'ar','en','id','x-default'} and page.alternates['id']==URL
-    for x in audit['unchanged_original_mains']:
-        other=Page();other.feed((ROOT/x['path']).read_text());assert other.alternates==page.alternates
-        assert any(n.get('hreflang')=='id' and n.get('href')==URL for n in other.links)
+    historical=Page();historical.feed(historical_text(ROOT / (ROUTE.lstrip('/')+'index.html')))
+    assert set(historical.alternates)=={'ar','en','id','x-default'} and historical.alternates['id']==URL
+    validate_live_alternates(URL, historical.alternates)
     metadata=Units();metadata.feed(text);article=next(n for b in metadata.blocks for n in b.get('@graph',[]) if n.get('@type')=='Article')
     assert article['headline']==audit['h1'] and article['name']==audit['seo_title'] and len(article['name'])==54
     assert article['description']==audit['meta_description'] and len(article['description'])==146
@@ -83,6 +82,6 @@ def main():
     atom=ET.parse(ROOT/'id/articles/feed.xml');entries=atom.findall('{http://www.w3.org/2005/Atom}entry');assert len(entries)==len(listed)
     assert sum(e.find('{http://www.w3.org/2005/Atom}id').text==URL for e in entries)==1
     sitemap=ET.parse(ROOT/'sitemap.xml');locations=[n.text for n in sitemap.findall('{http://www.sitemaps.org/schemas/sitemap/0.9}url/{http://www.sitemaps.org/schemas/sitemap/0.9}loc')];assert locations.count(URL)==1
-    print('Indonesian Shams integrity passed: 91 approved units, 15 translated attributes, 4 Quran fragments and 1 hadith, 9 references, reciprocal AR/EN/ID, original bodies and four earlier ID files unchanged.')
+    print('Indonesian Shams integrity passed: 91 approved units, 15 translated attributes, 4 Quran fragments and 1 hadith, 9 references, reciprocal registered editions, original bodies and four earlier ID files unchanged.')
 
 if __name__=='__main__':main()
