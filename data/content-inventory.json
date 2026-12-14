@@ -29,6 +29,23 @@
   },
   "items": [
     {
+      "slug": "minor-signs-of-the-hour-in-order",
+      "url": "https://ahmedalhafiz.com/articles/minor-signs-of-the-hour-in-order/",
+      "class": "supporting_brief",
+      "book_cluster": "juhayman",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "علامات الساعة الصغرى التي ظهرت والتي لم يثبت ظهورها وترتيبها",
+      "does_not_target": [
+        "علامات الساعة الكبرى العشر",
+        "صفات المهدي المنتظر",
+        "صفات المسيح الدجال"
+      ],
+      "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
+      "reason": "Distinct reader question; approved full Arabic article with public PDF matching approved reading pages; internal SEO appendix excluded."
+    },
+    {
       "slug": "abdullah-ibn-saba",
       "url": "https://ahmedalhafiz.com/articles/abdullah-ibn-saba/",
       "class": "supporting_brief",
@@ -1784,7 +1801,7 @@
   "current_counts": {
     "pillar": 4,
     "pillar_candidate": 0,
-    "supporting_brief": 74,
+    "supporting_brief": 75,
     "literary_guide": 2,
     "hold_for_review": 0
   }
