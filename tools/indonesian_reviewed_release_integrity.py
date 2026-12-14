@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Lock reviewed release text, preservation, indexing and language relationships."""
 from pathlib import Path
-from publication_snapshot import historical_text
+from publication_snapshot import historical_text, validate_live_alternates
 from html.parser import HTMLParser
 import hashlib,json,re,xml.etree.ElementTree as ET
 ROOT=Path(__file__).resolve().parents[1]
@@ -61,10 +61,7 @@ def check():
         article=next(n for b in p.blocks for n in b.get('@graph',[]) if n.get('@type')=='Article')
         assert article['headline']==r['title'] and article['datePublished']==audit['date']
         assert article['translationOfWork']=={'@id':r['source_url']+'#article'}
-        for lang,url in p.alternates.items():
-            if lang in ['id','x-default']:continue
-            path=ROOT/(url.split('ahmedalhafiz.com/',1)[1].rstrip('/')+'/index.html')
-            q=Reader();q.feed(path.read_text());assert q.alternates==p.alternates,(r['key'],lang)
+        validate_live_alternates(r['url'], p.alternates)
     feed=json.loads((ROOT/'id/articles/feed.json').read_text());assert len(feed['items'])==len(list([* (ROOT/'id/articles').glob('*/index.html'),* (ROOT/'id/guides').glob('*/index.html')]))
     assert urls<={x['url'] for x in feed['items']}
     assert len(ET.parse(ROOT/'sitemap.xml').findall('{http://www.sitemaps.org/schemas/sitemap/0.9}url'))>=201

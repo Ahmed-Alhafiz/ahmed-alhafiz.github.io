@@ -1,0 +1,2029 @@
+{
+  "schema_version": 1,
+  "base_commit": "c9a52d62b08f1366cd2a149162a1ed5c4328a7d7",
+  "date": "2026-12-14",
+  "scope": "Existing editions only: approved reciprocal DE/EN locale links, language selectors and localized link notices; approved contextual literary reading sources and citation metadata for the psychological-horror guide. No historical content/body hashes were replaced.",
+  "pages": {
+    "articles/cyberbullying-university-rumor-stigma/index.html": {
+      "before_sha256": "0c3968ae547e413e47e5dd1cbd1527beab1b55e4c27b1421bb81223d9e0e7328",
+      "after_sha256": "0dcda811d1a9f32880f85c9395a569d43942bc7261baacdd69ddf70e94f9a25d",
+      "fragments": [
+        [
+          763,
+          "",
+          "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/cyberbullying-university-rumor-stigma/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/cyberbullying-university-rumor-stigma/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/cyberbullying-university-rumor-stigma/\">"
+        ],
+        [
+          4680,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/cyberbullying-university-rumor-stigma/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/cyberbullying-university-rumor-stigma/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/cyberbullying-university-rumor-stigma/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          5104,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/cyberbullying-university-rumor-stigma/\">\n",
+          "/\">"
+        ],
+        [
+          6810,
+          "/de/articles/cyberbullying-university-rumor-stigma/\" hreflang=\"de\">DE</a><a href=\"",
+          "https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "articles/depersonalization-derealization-feeling-unreal/index.html": {
+      "before_sha256": "2c1bfb88c38ae9d52d40acfeb3f6d9c0921fe91ac8ecd854b1f1f645e7dc05cb",
+      "after_sha256": "a92bc70b4f32d63b0cd0e7dbdd53308d8f848c085012dc4fa5c5e2ae6980a8a7",
+      "fragments": [
+        [
+          662,
+          "",
+          "hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/depersonalization-derealization-feeling-unreal/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/depersonalization-derealization-feeling-unreal/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/depersonalization-derealization-feeling-unreal/\"><link rel=\"alternate\" "
+        ],
+        [
+          5004,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/depersonalization-derealization-feeling-unreal/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/depersonalization-derealization-feeling-unreal/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/depersonalization-derealization-feeling-unreal/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          5459,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/depersonalization-derealization-feeling-unreal/\">\n",
+          "/\">"
+        ],
+        [
+          6376,
+          "/de/articles/depersonalization-derealization-feeling-unreal/\" hreflang=\"de\">DE</a><a href=\"",
+          "https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "articles/diagnostic-uncertainty-family-fear-coercive-authority/index.html": {
+      "before_sha256": "173ceb315091ca6f011defa9b49706ff253e42a9f505b7a1ec6a5bb40be56546",
+      "after_sha256": "1ce63a724dc5ca51fc27163e82a7ab20764e30f45d0054c59e0c438031bcbc2b",
+      "fragments": [
+        [
+          657,
+          "\n\n",
+          "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/diagnostic-uncertainty-family-fear-coercive-authority/\">\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/diagnostic-uncertainty-family-fear-coercive-authority/\">\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/diagnostic-uncertainty-family-fear-coercive-authority/\">"
+        ],
+        [
+          8246,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/diagnostic-uncertainty-family-fear-coercive-authority/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/diagnostic-uncertainty-family-fear-coercive-authority/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/diagnostic-uncertainty-family-fear-coercive-authority/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          8719,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/diagnostic-uncertainty-family-fear-coercive-authority/\">\n",
+          "/\">"
+        ],
+        [
+          9741,
+          "/de/articles/diagnostic-uncertainty-family-fear-coercive-authority/\" hreflang=\"de\">DE</a><a href=\"",
+          "https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "articles/evil-eye-envy-signs/index.html": {
+      "before_sha256": "effa23012a4d3d7f4275ff8319a7d663f8f537c6fadbf37df79c3278eb3f78a5",
+      "after_sha256": "fd234ff353bc34dac029971b20b318f74ea4f63a21dfa9c0f79f32331327e83e",
+      "fragments": [
+        [
+          638,
+          "",
+          "hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/evil-eye-envy-signs/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/evil-eye-envy-signs/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/evil-eye-envy-signs/\"><link rel=\"alternate\" "
+        ],
+        [
+          4458,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/evil-eye-envy-signs/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/evil-eye-envy-signs/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/evil-eye-envy-signs/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          4824,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/evil-eye-envy-signs/\">\n",
+          "/\">"
+        ],
+        [
+          5659,
+          "/de/articles/evil-eye-envy-signs/\" hreflang=\"de\">DE</a><a href=\"",
+          "https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "articles/fear-physical-symptoms-umm-abbas/index.html": {
+      "before_sha256": "a8d635da6bd02372592c845bc75c3d51707375694a5228231e0d86b21bfc71bf",
+      "after_sha256": "24990186796f81709ba775a0342d0d3105c8cad14783a1debddcc69e665da1cb",
+      "fragments": [
+        [
+          641,
+          "",
+          "hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/fear-physical-symptoms-umm-abbas/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/fear-physical-symptoms-umm-abbas/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/fear-physical-symptoms-umm-abbas/\"><link rel=\"alternate\" "
+        ],
+        [
+          4646,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/fear-physical-symptoms-umm-abbas/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/fear-physical-symptoms-umm-abbas/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/fear-physical-symptoms-umm-abbas/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          5057,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/fear-physical-symptoms-umm-abbas/\">\n</",
+          "/\"></"
+        ],
+        [
+          5927,
+          "=\"/de/articles/fear-physical-symptoms-umm-abbas/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "articles/found-talisman-paper-what-to-do/index.html": {
+      "before_sha256": "ba5e4e89176b8fa3f2673b8b0c5e28f98d0525c5804c369389911a4ce832e6d8",
+      "after_sha256": "4d9b3605615919fd304c9a94e12ea135715461ba9d00b3c40540748e0b9dafe7",
+      "fragments": [
+        [
+          640,
+          "",
+          "hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/found-talisman-paper-what-to-do/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/found-talisman-paper-what-to-do/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/found-talisman-paper-what-to-do/\"><link rel=\"alternate\" "
+        ],
+        [
+          4629,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/found-talisman-paper-what-to-do/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/found-talisman-paper-what-to-do/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/found-talisman-paper-what-to-do/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          5034,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/found-talisman-paper-what-to-do/\">\n",
+          "/\">"
+        ],
+        [
+          5905,
+          "/de/articles/found-talisman-paper-what-to-do/\" hreflang=\"de\">DE</a><a href=\"",
+          "https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "articles/functional-seizures-vs-epilepsy/index.html": {
+      "before_sha256": "e75df5e15206ad6023fad5954e398e0f65e1857558e1ab38efd3048145940092",
+      "after_sha256": "73ba530d78dbdea5c978457caedeea023b06b6469e6be3e4c51b9b27b40b47c4",
+      "fragments": [
+        [
+          660,
+          "",
+          "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/functional-seizures-vs-epilepsy/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/functional-seizures-vs-epilepsy/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/functional-seizures-vs-epilepsy/\">"
+        ],
+        [
+          5763,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/functional-seizures-vs-epilepsy/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/functional-seizures-vs-epilepsy/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/functional-seizures-vs-epilepsy/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          6175,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/functional-seizures-vs-epilepsy/\">\n",
+          "/\">"
+        ],
+        [
+          7047,
+          "/de/articles/functional-seizures-vs-epilepsy/\" hreflang=\"de\">DE</a><a href=\"",
+          "https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "articles/hearing-voices-in-head/index.html": {
+      "before_sha256": "daac3432a7385d4d9760af183aa6c3bf02d1836723d5c36c7eb62f88bacfa7ec",
+      "after_sha256": "64d5cb68f0bb91ec719585b112290d5ec9880b361c0e3c65bd91e171a1173159",
+      "fragments": [
+        [
+          653,
+          "",
+          "hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/hearing-voices-in-head/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/hearing-voices-in-head/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/hearing-voices-in-head/\"><link rel=\"alternate\" "
+        ],
+        [
+          5076,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/hearing-voices-in-head/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/hearing-voices-in-head/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/hearing-voices-in-head/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          5457,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/hearing-voices-in-head/\">\n</",
+          "/\"></"
+        ],
+        [
+          6297,
+          "=\"/de/articles/hearing-voices-in-head/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "articles/hexagram-magic-seal-of-solomon-umm-abbas/index.html": {
+      "before_sha256": "5a56141362fe6f8484931838ba4d834d76e75eeb7b5eddbf22bcf385c5db7a2f",
+      "after_sha256": "e970bc2ad87b7a978f1ea96556e3dda47a295165507be425c046d11ee8f9a099",
+      "fragments": [
+        [
+          676,
+          "",
+          "hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/hexagram-magic-seal-of-solomon-umm-abbas/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/hexagram-magic-seal-of-solomon-umm-abbas/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/hexagram-magic-seal-of-solomon-umm-abbas/\"><link rel=\"alternate\" "
+        ],
+        [
+          4452,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/hexagram-magic-seal-of-solomon-umm-abbas/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/hexagram-magic-seal-of-solomon-umm-abbas/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/hexagram-magic-seal-of-solomon-umm-abbas/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          4895,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/hexagram-magic-seal-of-solomon-umm-abbas/\">\n",
+          "/\">"
+        ],
+        [
+          5793,
+          "/de/articles/hexagram-magic-seal-of-solomon-umm-abbas/\" hreflang=\"de\">DE</a><a href=\"",
+          "https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "articles/jinn-demons-quran-bible-torah/index.html": {
+      "before_sha256": "5cc3cf1e108e9532be0b1010131d33f8a69e1f661699f06f35d23174b71f5f06",
+      "after_sha256": "fe28c4901b19efc81fc7da8eb48beb5e6fe56a2151d74051577d9ab1f460c7b5",
+      "fragments": [
+        [
+          633,
+          "",
+          "hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/jinn-demons-quran-bible-torah/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/jinn-demons-quran-bible-torah/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/jinn-demons-quran-bible-torah/\"><link rel=\"alternate\" "
+        ],
+        [
+          4701,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/jinn-demons-quran-bible-torah/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/jinn-demons-quran-bible-torah/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/jinn-demons-quran-bible-torah/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          5106,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/jinn-demons-quran-bible-torah/\">\n",
+          "/\">"
+        ],
+        [
+          5971,
+          "/de/articles/jinn-demons-quran-bible-torah/\" hreflang=\"de\">DE</a><a href=\"",
+          "https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "articles/jinn-dream-fear-meaning/index.html": {
+      "before_sha256": "0b7102574f3005bb1681f0934c95190317f39c69bad2e9a726d3d789cc1b23bd",
+      "after_sha256": "5a72e0d9af4bde375ba401f3fa06c81c11ed56f1f711b21b6c9ab4137f0f5ddb",
+      "fragments": [
+        [
+          634,
+          "\n",
+          "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/jinn-dream-fear-meaning/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/jinn-dream-fear-meaning/\">\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/jinn-dream-fear-meaning/\">"
+        ],
+        [
+          4132,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/jinn-dream-fear-meaning/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/jinn-dream-fear-meaning/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/jinn-dream-fear-meaning/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          4523,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/jinn-dream-fear-meaning/\">\n",
+          "/\">"
+        ],
+        [
+          5370,
+          "/de/articles/jinn-dream-fear-meaning/\" hreflang=\"de\">DE</a><a href=\"",
+          "https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "articles/jinn-existence-quran-sunnah/index.html": {
+      "before_sha256": "9daac71118e002ec08fb43d8038a7b83f110cc653c99f1b72712221cfa76c78f",
+      "after_sha256": "bef25bd22ee53ed04c311f81de31f0422c6bd0a9bd34862ffe9850a79bbfcb81",
+      "fragments": [
+        [
+          653,
+          "",
+          "hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/jinn-existence-quran-sunnah/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/jinn-existence-quran-sunnah/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/jinn-existence-quran-sunnah/\"><link rel=\"alternate\" "
+        ],
+        [
+          4552,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/jinn-existence-quran-sunnah/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/jinn-existence-quran-sunnah/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/jinn-existence-quran-sunnah/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          4943,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/jinn-existence-quran-sunnah/\">\n",
+          "/\">"
+        ],
+        [
+          5802,
+          "/de/articles/jinn-existence-quran-sunnah/\" hreflang=\"de\">DE</a><a href=\"",
+          "https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "articles/love-magic-reconciliation-ruling/index.html": {
+      "before_sha256": "e3ef72e3aed203213080fb018aa9f5bb393832f04acea30fa97c4f75690d32ff",
+      "after_sha256": "1f60df07bdb736dbc00d70fcf72ccdc71a8d1a4ec471ba52db4d1efd712441c5",
+      "fragments": [
+        [
+          664,
+          "",
+          "hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/love-magic-reconciliation-ruling/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/love-magic-reconciliation-ruling/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/love-magic-reconciliation-ruling/\"><link rel=\"alternate\" "
+        ],
+        [
+          4291,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/love-magic-reconciliation-ruling/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/love-magic-reconciliation-ruling/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/love-magic-reconciliation-ruling/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          4694,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/love-magic-reconciliation-ruling/\">\n",
+          "/\">"
+        ],
+        [
+          5568,
+          "/de/articles/love-magic-reconciliation-ruling/\" hreflang=\"de\">DE</a><a href=\"",
+          "https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "articles/magic-with-personal-photo/index.html": {
+      "before_sha256": "9d13e464534a836c1e034a464eb0bb11bf1f546fe2df111ba34ae1439b243960",
+      "after_sha256": "7858fe58659ff569ac1ee950b8afb5b0b0719fe8bac0964ae902473f17ec6119",
+      "fragments": [
+        [
+          668,
+          "",
+          "hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/magic-with-personal-photo/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/magic-with-personal-photo/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/magic-with-personal-photo/\"><link rel=\"alternate\" "
+        ],
+        [
+          4484,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/magic-with-personal-photo/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/magic-with-personal-photo/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/magic-with-personal-photo/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          4865,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/magic-with-personal-photo/\">\n",
+          "/\">"
+        ],
+        [
+          5718,
+          "/de/articles/magic-with-personal-photo/\" hreflang=\"de\">DE</a><a href=\"",
+          "https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "articles/memory-gaps-unremembered-actions/index.html": {
+      "before_sha256": "c61fe0331246093bf97d8b3670cd0ab026d4eea0512652643f3932065c0b9c5f",
+      "after_sha256": "aaf49fae4060c133b4b4d0c5692b3d0525eb247d14af54f69ea9b3ee0599d4f3",
+      "fragments": [
+        [
+          639,
+          "",
+          "hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/memory-gaps-unremembered-actions/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/memory-gaps-unremembered-actions/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/memory-gaps-unremembered-actions/\"><link rel=\"alternate\" "
+        ],
+        [
+          4998,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/memory-gaps-unremembered-actions/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/memory-gaps-unremembered-actions/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/memory-gaps-unremembered-actions/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          5405,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/memory-gaps-unremembered-actions/\">\n</",
+          "/\"></"
+        ],
+        [
+          6275,
+          "=\"/de/articles/memory-gaps-unremembered-actions/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "articles/qarin-islam-thoughts-control/index.html": {
+      "before_sha256": "867e363f48f612ce8221e3d3fdfbe4dd8d0bc76129cbad821450a2e690d79d49",
+      "after_sha256": "3f1f94beb61691748b7417683fa6b5db418caab5132f732069abbc3e18fd312d",
+      "fragments": [
+        [
+          655,
+          "",
+          "hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/qarin-islam-thoughts-control/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/qarin-islam-thoughts-control/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/qarin-islam-thoughts-control/\"><link rel=\"alternate\" "
+        ],
+        [
+          4384,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/qarin-islam-thoughts-control/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/qarin-islam-thoughts-control/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/qarin-islam-thoughts-control/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          4781,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/qarin-islam-thoughts-control/\">\n",
+          "/\">"
+        ],
+        [
+          5643,
+          "/de/articles/qarin-islam-thoughts-control/\" hreflang=\"de\">DE</a><a href=\"",
+          "https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "articles/religious-ocd-scrupulosity/index.html": {
+      "before_sha256": "5b73f8cb39260a8c4c6806ad50833c24ca1b9939d28f6647efbb7eec800d5347",
+      "after_sha256": "ff564cdb6a611fcd9a8a6ff54e480309fc7911e04b28fe71904c33fc2c5f5d58",
+      "fragments": [
+        [
+          638,
+          "\n\n",
+          "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/religious-ocd-scrupulosity/\">\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/religious-ocd-scrupulosity/\">\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/religious-ocd-scrupulosity/\">"
+        ],
+        [
+          3307,
+          ",\"https://iris.who.int/items/cdf5a576-38ed-4e03-8f6e-2b40562273e9\"],\"",
+          "],\""
+        ],
+        [
+          4307,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/religious-ocd-scrupulosity/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/religious-ocd-scrupulosity/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/religious-ocd-scrupulosity/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          4692,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/religious-ocd-scrupulosity/\">\n</",
+          "/\"></"
+        ],
+        [
+          5564,
+          "=\"/de/articles/religious-ocd-scrupulosity/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "articles/shams-al-maarif-truth-reading-ruling/index.html": {
+      "before_sha256": "6bae6e7f2163909cc6ca89dfc3c698c2b038cefc8849c1465587da42a2d84c52",
+      "after_sha256": "80bea197581df3c05fb2fe3f839ce3639dd2aef6df4d63db0e8632612ec3166c",
+      "fragments": [
+        [
+          626,
+          "\n",
+          "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/shams-al-maarif-truth-reading-ruling/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/shams-al-maarif-truth-reading-ruling/\">\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/shams-al-maarif-truth-reading-ruling/\">"
+        ],
+        [
+          4185,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/shams-al-maarif-truth-reading-ruling/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/shams-al-maarif-truth-reading-ruling/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/shams-al-maarif-truth-reading-ruling/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          4617,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/shams-al-maarif-truth-reading-ruling/\">\n",
+          "/\">"
+        ],
+        [
+          5503,
+          "/de/articles/shams-al-maarif-truth-reading-ruling/\" hreflang=\"de\">DE</a><a href=\"",
+          "https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "articles/sleep-paralysis-jathoom/index.html": {
+      "before_sha256": "9ea732f3adf08c7c1dbcb2f7a6f3e6083676d85df834d09c0fe7db11c82e0b7f",
+      "after_sha256": "91203da776a4896c08aa7c400c4de9cdbea998d4763317a83b2a5ab26bcf8811",
+      "fragments": [
+        [
+          653,
+          "\n\n",
+          "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/sleep-paralysis-jathoom/\">\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/sleep-paralysis-jathoom/\">\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/sleep-paralysis-jathoom/\">"
+        ],
+        [
+          4928,
+          "\n<link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/sleep-paralysis-jathoom/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/sleep-paralysis-jathoom/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/sleep-paralysis-jathoom/\"><",
+          "<"
+        ],
+        [
+          5344,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/sleep-paralysis-jathoom",
+          ""
+        ],
+        [
+          6328,
+          "de/articles/sleep-paralysis-jathoom/\" hreflang=\"de\">DE</a><a href=\"/",
+          ""
+        ]
+      ]
+    },
+    "articles/sleepwalking-why-no-memory/index.html": {
+      "before_sha256": "5851c70aa065b9a3b427f974ba48363c64de6169f7927fc28ed991782e200b16",
+      "after_sha256": "00925b7e9512dfe6155b2ebea90f09c36af637a572373bb545ce8af68da7a223",
+      "fragments": [
+        [
+          640,
+          "",
+          "hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/sleepwalking-why-no-memory/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/sleepwalking-why-no-memory/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/sleepwalking-why-no-memory/\"><link rel=\"alternate\" "
+        ],
+        [
+          4580,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/sleepwalking-why-no-memory/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/sleepwalking-why-no-memory/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/sleepwalking-why-no-memory/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          4979,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/sleepwalking-why-no-memory/\">\n</",
+          "/\"></"
+        ],
+        [
+          5831,
+          "=\"/de/articles/sleepwalking-why-no-memory/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "articles/spiritual-healing-exploitation-safeguarding/index.html": {
+      "before_sha256": "cdb13c730f862bf40edea715f0d51e91d084b56cce43589ac2e4f898c1189778",
+      "after_sha256": "f145782ee519eeca55b61af42af9d0b092d024bb9cec4bd50d74ecb5c9b0a633",
+      "fragments": [
+        [
+          672,
+          "",
+          "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/spiritual-healing-exploitation-safeguarding/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/spiritual-healing-exploitation-safeguarding/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/spiritual-healing-exploitation-safeguarding/\">"
+        ],
+        [
+          6022,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/spiritual-healing-exploitation-safeguarding/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/spiritual-healing-exploitation-safeguarding/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/spiritual-healing-exploitation-safeguarding/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          6465,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/spiritual-healing-exploitation-safeguarding/\">\n",
+          "/\">"
+        ],
+        [
+          7238,
+          "",
+          "lang=\"ar\" "
+        ],
+        [
+          7346,
+          "",
+          "lang=\"en\" "
+        ],
+        [
+          7373,
+          "=\"/de/articles/spiritual-healing-exploitation-safeguarding/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "articles/sprinkled-magic-water-door-evidence/index.html": {
+      "before_sha256": "8ab53b520e18233ca6c23f17cabd5bab9bc34f3709a5e241c58f2c266e1150c9",
+      "after_sha256": "e1c51760d81ea9456c7a5f4dbcb4d3016b7ff380d255f230c2201225f244eb3f",
+      "fragments": [
+        [
+          659,
+          "",
+          "hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/sprinkled-magic-water-door-evidence/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/sprinkled-magic-water-door-evidence/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/sprinkled-magic-water-door-evidence/\"><link rel=\"alternate\" "
+        ],
+        [
+          4220,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/sprinkled-magic-water-door-evidence/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/sprinkled-magic-water-door-evidence/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/sprinkled-magic-water-door-evidence/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          4648,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/sprinkled-magic-water-door-evidence/\">\n",
+          "/\">"
+        ],
+        [
+          5531,
+          "/de/articles/sprinkled-magic-water-door-evidence/\" hreflang=\"de\">DE</a><a href=\"",
+          "https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "articles/unwanted-intrusive-thoughts-meaning/index.html": {
+      "before_sha256": "10cece3d6f4525c00ba6f9245a8bf672d485735cfd0e4630c7c68e92010ba238",
+      "after_sha256": "22545c58b46ca2a800d493bbb1e4618d2de9f9ccebc8c1032d1bd3f942838473",
+      "fragments": [
+        [
+          658,
+          "",
+          "hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/unwanted-intrusive-thoughts-meaning/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/unwanted-intrusive-thoughts-meaning/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/unwanted-intrusive-thoughts-meaning/\"><link rel=\"alternate\" "
+        ],
+        [
+          5477,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/unwanted-intrusive-thoughts-meaning/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/unwanted-intrusive-thoughts-meaning/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/unwanted-intrusive-thoughts-meaning/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          5893,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/unwanted-intrusive-thoughts-meaning/\">\n",
+          "/\">"
+        ],
+        [
+          6777,
+          "/de/articles/unwanted-intrusive-thoughts-meaning/\" hreflang=\"de\">DE</a><a href=\"",
+          "https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "en/articles/cyberbullying-university-rumor-stigma/index.html": {
+      "before_sha256": "dc5e4558f5c45d5cba29e4e745423742985d61d4067f5a0c872a253561078a48",
+      "after_sha256": "0ec7a066bf5a9b7ec50251412599d2fffc9a3a675790ab223693843f59fc4e86",
+      "fragments": [
+        [
+          657,
+          "",
+          "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/cyberbullying-university-rumor-stigma/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/cyberbullying-university-rumor-stigma/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/cyberbullying-university-rumor-stigma/\">"
+        ],
+        [
+          4850,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/cyberbullying-university-rumor-stigma/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/cyberbullying-university-rumor-stigma/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/cyberbullying-university-rumor-stigma/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          5274,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/cyberbullying-university-rumor-stigma/\">\n</",
+          "/\"></"
+        ],
+        [
+          6187,
+          "=\"/de/articles/cyberbullying-university-rumor-stigma/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "en/articles/depersonalization-derealization-feeling-unreal/index.html": {
+      "before_sha256": "f062739ec8b5d405024912f4751a10701e97d8e52a7f6a7190561220bec2b8e4",
+      "after_sha256": "9f2f82e499568d70344c80c0c81be398448dd1644dffb7ee949f794bc2b0e93b",
+      "fragments": [
+        [
+          659,
+          "\n\n",
+          "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/depersonalization-derealization-feeling-unreal/\">\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/depersonalization-derealization-feeling-unreal/\">\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/depersonalization-derealization-feeling-unreal/\">"
+        ],
+        [
+          5337,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/depersonalization-derealization-feeling-unreal/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/depersonalization-derealization-feeling-unreal/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/depersonalization-derealization-feeling-unreal/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          5792,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/depersonalization-derealization-feeling-unreal/\">\n",
+          "/\">"
+        ],
+        [
+          6737,
+          "/de/articles/depersonalization-derealization-feeling-unreal/\" hreflang=\"de\">DE</a><a href=\"",
+          "https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "en/articles/diagnostic-uncertainty-family-fear-coercive-authority/index.html": {
+      "before_sha256": "e7cb2d688860d2508a177b57ddebda37b915aee9cebdf1718cc779e63340325b",
+      "after_sha256": "db06d638ee90b3aebfa22e2a423869a6bb4f63f102286ec6b32e229006a848d4",
+      "fragments": [
+        [
+          669,
+          "\n\n",
+          "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/diagnostic-uncertainty-family-fear-coercive-authority/\">\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/diagnostic-uncertainty-family-fear-coercive-authority/\">\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/diagnostic-uncertainty-family-fear-coercive-authority/\">"
+        ],
+        [
+          8397,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/diagnostic-uncertainty-family-fear-coercive-authority/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/diagnostic-uncertainty-family-fear-coercive-authority/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/diagnostic-uncertainty-family-fear-coercive-authority/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          8870,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/diagnostic-uncertainty-family-fear-coercive-authority/\">\n",
+          "/\">"
+        ],
+        [
+          9893,
+          "/de/articles/diagnostic-uncertainty-family-fear-coercive-authority/\" hreflang=\"de\">DE</a><a href=\"",
+          "https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "en/articles/evil-eye-envy-signs/index.html": {
+      "before_sha256": "29f2e21b6bdcce3dfe30fa4212c0cb5bde8b39a9bb39960d7711bc73905dfdd0",
+      "after_sha256": "182be4a1bb437c54668eeecd70e304b1be32a976d236bdcd8caa5bd6e8642aac",
+      "fragments": [
+        [
+          639,
+          "",
+          "hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/evil-eye-envy-signs/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/evil-eye-envy-signs/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/evil-eye-envy-signs/\"><link rel=\"alternate\" "
+        ],
+        [
+          5441,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/evil-eye-envy-signs/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/evil-eye-envy-signs/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/evil-eye-envy-signs/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          5807,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/evil-eye-envy-signs/\">\n</",
+          "/\"></"
+        ],
+        [
+          6666,
+          "=\"/de/articles/evil-eye-envy-signs/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "en/articles/fear-physical-symptoms-umm-abbas/index.html": {
+      "before_sha256": "83072cee95fa388f62ae94f05ee1ab00fb2037a66fbd41acea5a3d20ebfe070a",
+      "after_sha256": "b6e20d81921f37ead00bf0449ba8b09b006920adc6cdce6caf70bb945e0552e4",
+      "fragments": [
+        [
+          673,
+          "",
+          "hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/fear-physical-symptoms-umm-abbas/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/fear-physical-symptoms-umm-abbas/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/fear-physical-symptoms-umm-abbas/\"><link rel=\"alternate\" "
+        ],
+        [
+          5076,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/fear-physical-symptoms-umm-abbas/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/fear-physical-symptoms-umm-abbas/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/fear-physical-symptoms-umm-abbas/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          5487,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/fear-physical-symptoms-umm-abbas/\">\n</",
+          "/\"></"
+        ],
+        [
+          6385,
+          "=\"/de/articles/fear-physical-symptoms-umm-abbas/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "en/articles/found-talisman-paper-what-to-do/index.html": {
+      "before_sha256": "fa7abb7d7efffd2df9df174066fceeca41df3bf1ac7f50b1862429132de9d40e",
+      "after_sha256": "e43e8f65f132ea608da18b4e0d86ded300172b8af20429b9a7d67825a9608343",
+      "fragments": [
+        [
+          665,
+          "",
+          "hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/found-talisman-paper-what-to-do/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/found-talisman-paper-what-to-do/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/found-talisman-paper-what-to-do/\"><link rel=\"alternate\" "
+        ],
+        [
+          5835,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/found-talisman-paper-what-to-do/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/found-talisman-paper-what-to-do/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/found-talisman-paper-what-to-do/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          6240,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/found-talisman-paper-what-to-do/\">\n</",
+          "/\"></"
+        ],
+        [
+          7135,
+          "=\"/de/articles/found-talisman-paper-what-to-do/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "en/articles/functional-seizures-vs-epilepsy/index.html": {
+      "before_sha256": "6dadc1b83a989aee6755209817fccca8faa4b598879c157deddbcae52b52c736",
+      "after_sha256": "2f9151437303b46e5a0892b4f81339095e8ce491d15f951376669c4b0c196dbd",
+      "fragments": [
+        [
+          670,
+          "",
+          "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/functional-seizures-vs-epilepsy/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/functional-seizures-vs-epilepsy/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/functional-seizures-vs-epilepsy/\">"
+        ],
+        [
+          6000,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/functional-seizures-vs-epilepsy/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/functional-seizures-vs-epilepsy/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/functional-seizures-vs-epilepsy/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          6412,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/functional-seizures-vs-epilepsy/\">\n",
+          "/\">"
+        ],
+        [
+          7312,
+          "/de/articles/functional-seizures-vs-epilepsy/\" hreflang=\"de\">DE</a><a href=\"",
+          "https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "en/articles/hearing-voices-in-head/index.html": {
+      "before_sha256": "29d3b5ccca5645b9fe3aa6be1b5b5c84372e3b0dd83aa347e7d10500321278c7",
+      "after_sha256": "32fb7f514b339bf970b37ee30628e75e401b11de8621b3e5e7fb033ff504abb2",
+      "fragments": [
+        [
+          666,
+          "",
+          "hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/hearing-voices-in-head/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/hearing-voices-in-head/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/hearing-voices-in-head/\"><link rel=\"alternate\" "
+        ],
+        [
+          5500,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/hearing-voices-in-head/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/hearing-voices-in-head/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/hearing-voices-in-head/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          5881,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/hearing-voices-in-head/\">\n</",
+          "/\"></"
+        ],
+        [
+          6749,
+          "=\"/de/articles/hearing-voices-in-head/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "en/articles/hexagram-magic-seal-of-solomon-umm-abbas/index.html": {
+      "before_sha256": "30485497fc5546b0f15bb0d2f34dc310e4df5ebcc5484a91383ccad0a1288826",
+      "after_sha256": "6bfa54b02ba6a732be65d948eab93c50009f60b1b7dd3786ea5e88b964887c8a",
+      "fragments": [
+        [
+          681,
+          "",
+          "hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/hexagram-magic-seal-of-solomon-umm-abbas/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/hexagram-magic-seal-of-solomon-umm-abbas/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/hexagram-magic-seal-of-solomon-umm-abbas/\"><link rel=\"alternate\" "
+        ],
+        [
+          5117,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/hexagram-magic-seal-of-solomon-umm-abbas/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/hexagram-magic-seal-of-solomon-umm-abbas/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/hexagram-magic-seal-of-solomon-umm-abbas/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          5560,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/hexagram-magic-seal-of-solomon-umm-abbas/\">\n</",
+          "/\"></"
+        ],
+        [
+          6482,
+          "=\"/de/articles/hexagram-magic-seal-of-solomon-umm-abbas/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "en/articles/jinn-demons-quran-bible-torah/index.html": {
+      "before_sha256": "be71eec45390a2730da87e2c02d3d1b16ce432fc5cf428cae644d2ba2619e071",
+      "after_sha256": "649dabab38cc1dc1f86a03b8a95be7940083ced8b73147574d23f4cb06932fc3",
+      "fragments": [
+        [
+          698,
+          "",
+          "hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/jinn-demons-quran-bible-torah/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/jinn-demons-quran-bible-torah/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/jinn-demons-quran-bible-torah/\"><link rel=\"alternate\" "
+        ],
+        [
+          6443,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/jinn-demons-quran-bible-torah/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/jinn-demons-quran-bible-torah/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/jinn-demons-quran-bible-torah/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          6848,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/jinn-demons-quran-bible-torah/\">\n</",
+          "/\"></"
+        ],
+        [
+          7738,
+          "=\"/de/articles/jinn-demons-quran-bible-torah/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "en/articles/jinn-dream-fear-meaning/index.html": {
+      "before_sha256": "5da72c31d3a102e7c434e46ed3a04cab550a111227513539d5d5e33c68dd4ccc",
+      "after_sha256": "02090b87cd82d81b4aed455538fbc5b050d7fb56b9a404c5da7d1b4daa5e879c",
+      "fragments": [
+        [
+          656,
+          "",
+          "hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/jinn-dream-fear-meaning/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/jinn-dream-fear-meaning/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/jinn-dream-fear-meaning/\"><link rel=\"alternate\" "
+        ],
+        [
+          4755,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/jinn-dream-fear-meaning/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/jinn-dream-fear-meaning/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/jinn-dream-fear-meaning/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          5146,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/jinn-dream-fear-meaning/\">\n</",
+          "/\"></"
+        ],
+        [
+          6017,
+          "=\"/de/articles/jinn-dream-fear-meaning/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "en/articles/jinn-existence-quran-sunnah/index.html": {
+      "before_sha256": "3a0128deab0b4181a974595bc503bd8e87b84bdca0f1f63223b9dcfdd8742575",
+      "after_sha256": "bd7c688b9829446d3795ffee7c808ba011283a8ac97f1911a8a06c8ae4c1aeb1",
+      "fragments": [
+        [
+          684,
+          "",
+          "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/jinn-existence-quran-sunnah/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/jinn-existence-quran-sunnah/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/jinn-existence-quran-sunnah/\">"
+        ],
+        [
+          4961,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/jinn-existence-quran-sunnah/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/jinn-existence-quran-sunnah/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/jinn-existence-quran-sunnah/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          5352,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/jinn-existence-quran-sunnah/\">\n",
+          "/\">"
+        ],
+        [
+          6239,
+          "/de/articles/jinn-existence-quran-sunnah/\" hreflang=\"de\">DE</a><a href=\"",
+          "https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "en/articles/love-magic-reconciliation-ruling/index.html": {
+      "before_sha256": "21d827d50bd9bba15565feb289389eed914e396a6eaf7a350629dc812a5fed86",
+      "after_sha256": "33743aceeb50d8fb3785cfe816f65cc9766764d26814521d1538d6fb33df51b8",
+      "fragments": [
+        [
+          650,
+          "",
+          "hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/love-magic-reconciliation-ruling/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/love-magic-reconciliation-ruling/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/love-magic-reconciliation-ruling/\"><link rel=\"alternate\" "
+        ],
+        [
+          4884,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/love-magic-reconciliation-ruling/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/love-magic-reconciliation-ruling/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/love-magic-reconciliation-ruling/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          5287,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/love-magic-reconciliation-ruling/\">\n</",
+          "/\"></"
+        ],
+        [
+          6185,
+          "=\"/de/articles/love-magic-reconciliation-ruling/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "en/articles/magic-with-personal-photo/index.html": {
+      "before_sha256": "2b0df685177df372f77d572e73bcb4809cb340d5e17c209938384ba00e725a64",
+      "after_sha256": "4d5ccba5eba3070d76e9f9dd51645d2ef5226f3de5da3553083f4152bc527fea",
+      "fragments": [
+        [
+          641,
+          "",
+          "hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/magic-with-personal-photo/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/magic-with-personal-photo/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/magic-with-personal-photo/\"><link rel=\"alternate\" "
+        ],
+        [
+          5367,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/magic-with-personal-photo/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/magic-with-personal-photo/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/magic-with-personal-photo/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          5748,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/magic-with-personal-photo/\">\n</",
+          "/\"></"
+        ],
+        [
+          6625,
+          "=\"/de/articles/magic-with-personal-photo/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "en/articles/memory-gaps-unremembered-actions/index.html": {
+      "before_sha256": "d728a78d9b41dcd793f56b031f730bfbaca86d99c1dd9befab53c6571fd82f1f",
+      "after_sha256": "3bc48baa2243f4490248f32a43ecd4e436c0a237f3c6e6934519fab0c0da4480",
+      "fragments": [
+        [
+          668,
+          "",
+          "hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/memory-gaps-unremembered-actions/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/memory-gaps-unremembered-actions/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/memory-gaps-unremembered-actions/\"><link rel=\"alternate\" "
+        ],
+        [
+          5395,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/memory-gaps-unremembered-actions/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/memory-gaps-unremembered-actions/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/memory-gaps-unremembered-actions/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          5802,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/memory-gaps-unremembered-actions/\">\n</",
+          "/\"></"
+        ],
+        [
+          6700,
+          "=\"/de/articles/memory-gaps-unremembered-actions/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "en/articles/qarin-islam-thoughts-control/index.html": {
+      "before_sha256": "aaeb33ed7fd372d7b63d7d8cf08704ad5fa3fba84d57679e641961ff62335a74",
+      "after_sha256": "8a83c5276cc51c22b884e7bc4f223fe2eac67206004c408382c857ad34351818",
+      "fragments": [
+        [
+          646,
+          "",
+          "hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/qarin-islam-thoughts-control/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/qarin-islam-thoughts-control/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/qarin-islam-thoughts-control/\"><link rel=\"alternate\" "
+        ],
+        [
+          5284,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/qarin-islam-thoughts-control/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/qarin-islam-thoughts-control/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/qarin-islam-thoughts-control/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          5681,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/qarin-islam-thoughts-control/\">\n</",
+          "/\"></"
+        ],
+        [
+          6567,
+          "=\"/de/articles/qarin-islam-thoughts-control/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "en/articles/religious-ocd-scrupulosity/index.html": {
+      "before_sha256": "16c6dfa404ef458636a322fc0cf346da1505b6db9507deb0b69af993a4158385",
+      "after_sha256": "b9f6ccbb707ae98eb8e1110f3388d914ab369b5455945b68fab799f2cbd04ffa",
+      "fragments": [
+        [
+          655,
+          "\n\n",
+          "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/religious-ocd-scrupulosity/\">\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/religious-ocd-scrupulosity/\">\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/religious-ocd-scrupulosity/\">"
+        ],
+        [
+          3832,
+          ",\"https://iris.who.int/items/cdf5a576-38ed-4e03-8f6e-2b40562273e9\"],\"",
+          "],\""
+        ],
+        [
+          4852,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/religious-ocd-scrupulosity/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/religious-ocd-scrupulosity/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/religious-ocd-scrupulosity/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          5237,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/religious-ocd-scrupulosity/\">\n</",
+          "/\"></"
+        ],
+        [
+          6118,
+          "=\"/de/articles/religious-ocd-scrupulosity/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "en/articles/shams-al-maarif-truth-reading-ruling/index.html": {
+      "before_sha256": "af680fa1fa346f3124a6076bbcdad72ec4f8b853e1f75524cb6b13254973c017",
+      "after_sha256": "8e9acaacb82749f1a98732d7fc6dedcdd98a39471146fe34b509f44cab3ce7ad",
+      "fragments": [
+        [
+          680,
+          "",
+          "hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/shams-al-maarif-truth-reading-ruling/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/shams-al-maarif-truth-reading-ruling/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/shams-al-maarif-truth-reading-ruling/\"><link rel=\"alternate\" "
+        ],
+        [
+          4992,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/shams-al-maarif-truth-reading-ruling/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/shams-al-maarif-truth-reading-ruling/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/shams-al-maarif-truth-reading-ruling/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          5424,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/shams-al-maarif-truth-reading-ruling/\">\n</",
+          "/\"></"
+        ],
+        [
+          6334,
+          "=\"/de/articles/shams-al-maarif-truth-reading-ruling/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "en/articles/sleep-paralysis-jathoom/index.html": {
+      "before_sha256": "61914e59eadeea98ad06b3ea1a85e3062d70e28033497c1e5c1b4a15a812520a",
+      "after_sha256": "086ff51cdee03de653d487e07f7052ca4e36002e95478633d57021442fe8bc1b",
+      "fragments": [
+        [
+          664,
+          "\n\n",
+          "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/sleep-paralysis-jathoom/\">\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/sleep-paralysis-jathoom/\">\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/sleep-paralysis-jathoom/\">"
+        ],
+        [
+          5413,
+          "\n<link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/sleep-paralysis-jathoom/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/sleep-paralysis-jathoom/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/sleep-paralysis-jathoom/\"><",
+          "<"
+        ],
+        [
+          5829,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/sleep-paralysis-jathoom",
+          ""
+        ],
+        [
+          6709,
+          "de/articles/sleep-paralysis-jathoom/\" hreflang=\"de\">DE</a><a href=\"/",
+          ""
+        ]
+      ]
+    },
+    "en/articles/sleepwalking-why-no-memory/index.html": {
+      "before_sha256": "39e25de6783cdab8bbcc7673bea4f013599d7e6d89a9ae4e6f2483c675d549a5",
+      "after_sha256": "d9ad8c995818b8909b8006217c688bc615ff8b2906141c49f1bbcada4676a841",
+      "fragments": [
+        [
+          631,
+          "",
+          "hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/sleepwalking-why-no-memory/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/sleepwalking-why-no-memory/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/sleepwalking-why-no-memory/\"><link rel=\"alternate\" "
+        ],
+        [
+          4971,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/sleepwalking-why-no-memory/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/sleepwalking-why-no-memory/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/sleepwalking-why-no-memory/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          5370,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/sleepwalking-why-no-memory/\">\n</",
+          "/\"></"
+        ],
+        [
+          6250,
+          "=\"/de/articles/sleepwalking-why-no-memory/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "en/articles/spiritual-healing-exploitation-safeguarding/index.html": {
+      "before_sha256": "5ddcecd84174da1423e7f654528de8ab07cc3b57dc8eaf1f485448c5163543c6",
+      "after_sha256": "89842420ea9c85c27bb1d56ecd0cba444ece06b8f12d754316382dc3f383fdfa",
+      "fragments": [
+        [
+          716,
+          "",
+          "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/spiritual-healing-exploitation-safeguarding/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/spiritual-healing-exploitation-safeguarding/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/spiritual-healing-exploitation-safeguarding/\">"
+        ],
+        [
+          6074,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/spiritual-healing-exploitation-safeguarding/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/spiritual-healing-exploitation-safeguarding/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/spiritual-healing-exploitation-safeguarding/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          6517,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/spiritual-healing-exploitation-safeguarding/\">\n",
+          "/\">"
+        ],
+        [
+          7454,
+          "/de/articles/spiritual-healing-exploitation-safeguarding/\" hreflang=\"de\">DE</a><a href=\"",
+          "https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "en/articles/sprinkled-magic-water-door-evidence/index.html": {
+      "before_sha256": "949044ff1cf566dcff4c6a040bcaefb496a34976538ebcbb99ce3f2d4eb83b2c",
+      "after_sha256": "ba042f883050c2f33fdc6d8b7eb5923bdfd27bc7810849f934d31d604d93f338",
+      "fragments": [
+        [
+          652,
+          "",
+          "hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/sprinkled-magic-water-door-evidence/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/sprinkled-magic-water-door-evidence/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/sprinkled-magic-water-door-evidence/\"><link rel=\"alternate\" "
+        ],
+        [
+          5175,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/sprinkled-magic-water-door-evidence/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/sprinkled-magic-water-door-evidence/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/sprinkled-magic-water-door-evidence/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          5603,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/sprinkled-magic-water-door-evidence/\">\n</",
+          "/\"></"
+        ],
+        [
+          6510,
+          "=\"/de/articles/sprinkled-magic-water-door-evidence/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "en/articles/unwanted-intrusive-thoughts-meaning/index.html": {
+      "before_sha256": "fa0bb75f9f303fd4ce02a3ebf714f69b162ec9a57c675ffac4d5fb903a57e13b",
+      "after_sha256": "70b76fabbd4a3ded1447cac06c6b747573fc6f83cb45e2b2771a46ee0a3db2f0",
+      "fragments": [
+        [
+          653,
+          "\n\n",
+          "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/unwanted-intrusive-thoughts-meaning/\">\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/unwanted-intrusive-thoughts-meaning/\">\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/unwanted-intrusive-thoughts-meaning/\">"
+        ],
+        [
+          5753,
+          "ar\" href=\"https://ahmedalhafiz.com/articles/unwanted-intrusive-thoughts-meaning/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/unwanted-intrusive-thoughts-meaning/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/unwanted-intrusive-thoughts-meaning/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          6169,
+          "/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/unwanted-intrusive-thoughts-meaning/\">\n",
+          "/\">"
+        ],
+        [
+          7081,
+          "/de/articles/unwanted-intrusive-thoughts-meaning/\" hreflang=\"de\">DE</a><a href=\"",
+          "https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "guides/arabic-psychological-horror/index.html": {
+      "before_sha256": "5795090763e2b1e85d4c5e4600772e803ef78ba4006e98a3b9ce6ad59cf1414d",
+      "after_sha256": "fbe8d5e943cde970365f8ac35144b45984ea7d74073d533791122749dc277c38",
+      "fragments": [
+        [
+          3059,
+          ",\"citation\":[\"https://guides.library.cmu.edu/c.php?g=215606&p=11211140\",\"https://scholar.uoc.ac.in/items/8bd7d3d7-14c8-4c91-9370-58ce51bb00c5/full\",\"https://journals.ekb.eg/article_302147_44c850a4d0511ed7a6c45eb21f76284f.pdf#page=18\"]",
+          ""
+        ],
+        [
+          3904,
+          "ar\" href=\"https://ahmedalhafiz.com/guides/arabic-psychological-horror/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/guides/arabic-psychological-horror/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/guides/arabic-psychological-horror/\"><link rel=\"alternate\" hreflang=\"",
+          ""
+        ],
+        [
+          4329,
+          "",
+          "ar\" href=\"https://ahmedalhafiz.com/guides/arabic-psychological-horror/\"><link rel=\"alternate\" hreflang=\""
+        ],
+        [
+          4405,
+          "/\">\n",
+          "/\">"
+        ],
+        [
+          5018,
+          "",
+          "https://ahmedalhafiz.com"
+        ],
+        [
+          5103,
+          "=\"/en/guides/arabic-psychological-horror/\" hreflang=\"en\">EN</a><a href=\"/de/guides/arabic-psychological-horror/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ],
+        [
+          14790,
+          "<section class=\"section\"><div class=\"wrap\"><section class=\"references\" aria-labelledby=\"further-reading\"><h2 id=\"further-reading\">قراءات إضافية في الرعب العربي</h2><ul><li><a href=\"https://guides.library.cmu.edu/c.php?g=215606&amp;p=11211140\">مكتبة جامعة كارنيغي ميلون في قطر: أدب الرعب العربي</a></li><li><a href=\"https://scholar.uoc.ac.in/items/8bd7d3d7-14c8-4c91-9370-58ce51bb00c5/full\">جامعة كاليكوت: دراسة لنماذج من أدب الرعب العربي</a></li><li><a href=\"https://journals.ekb.eg/article_302147_44c850a4d0511ed7a6c45eb21f76284f.pdf#page=18\">جامعة عين شمس: البعد النفسي في قصص تامر إبراهيم</a></li></ul></section></div></section>\n",
+          ""
+        ]
+      ]
+    },
+    "id/articles/apakah-jin-ada-dalil/index.html": {
+      "before_sha256": "e94ecd0529eb32b2ac7448ba222e9ef2f34b5e4d93f77a74aac3ff9008840671",
+      "after_sha256": "0c8e5a2446318701be70515a2e752ab84fa81c60e882da5b16eca7d6580644e8",
+      "fragments": [
+        [
+          1823,
+          "",
+          "link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/jinn-existence-quran-sunnah/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/jinn-existence-quran-sunnah/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/jinn-existence-quran-sunnah/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/apakah-jin-ada-dalil/\"><"
+        ],
+        [
+          6200,
+          "><link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/jinn-existence-quran-sunnah/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/jinn-existence-quran-sunnah/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/jinn-existence-quran-sunnah/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/apakah-jin-ada-dalil/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/jinn-existence-quran-sunnah/\">\n</",
+          "></"
+        ],
+        [
+          7542,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          7611,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          7683,
+          "=\"/de/articles/jinn-existence-quran-sunnah/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "id/articles/berjalan-saat-tidur-tidak-ingat/index.html": {
+      "before_sha256": "1521f74f9aa006cca8312bc16304fcc1016f705691daeb07620f4effb106a075",
+      "after_sha256": "1f182779a1e5fedef6c91dfef93f340488fe40e541030b8f5fa02b31c30efdef",
+      "fragments": [
+        [
+          1867,
+          "",
+          "link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/sleepwalking-why-no-memory/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/sleepwalking-why-no-memory/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/sleepwalking-why-no-memory/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/berjalan-saat-tidur-tidak-ingat/\"><"
+        ],
+        [
+          7506,
+          "><link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/sleepwalking-why-no-memory/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/sleepwalking-why-no-memory/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/sleepwalking-why-no-memory/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/berjalan-saat-tidur-tidak-ingat/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/sleepwalking-why-no-memory/\">\n</",
+          "></"
+        ],
+        [
+          8855,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          8923,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          8994,
+          "=\"/de/articles/sleepwalking-why-no-memory/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "id/articles/bintang-segi-enam-cincin-sulaiman/index.html": {
+      "before_sha256": "1f1d14f1d80cf338dee19de0be7820729456a492ce816ed1833488bd491f9672",
+      "after_sha256": "821d1766d40074ec8d6ae923ea369dadf33df06d9465381741e7842e07bf2bef",
+      "fragments": [
+        [
+          1871,
+          "",
+          "link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/hexagram-magic-seal-of-solomon-umm-abbas/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/hexagram-magic-seal-of-solomon-umm-abbas/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/hexagram-magic-seal-of-solomon-umm-abbas/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/bintang-segi-enam-cincin-sulaiman/\"><"
+        ],
+        [
+          6785,
+          "><link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/hexagram-magic-seal-of-solomon-umm-abbas/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/hexagram-magic-seal-of-solomon-umm-abbas/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/hexagram-magic-seal-of-solomon-umm-abbas/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/bintang-segi-enam-cincin-sulaiman/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/hexagram-magic-seal-of-solomon-umm-abbas/\">\n</",
+          "></"
+        ],
+        [
+          8192,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          8274,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          8359,
+          "=\"/de/articles/hexagram-magic-seal-of-solomon-umm-abbas/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "id/articles/ciri-ciri-ain-hasad/index.html": {
+      "before_sha256": "28449708dbb20aa92db3a7964e96f14f7fa66019a45365cbcc907372c00fa0bc",
+      "after_sha256": "66c4226bed08fdc820de685073f4a1d1e31d66cf93dc22a6b9d940a46c1db90c",
+      "fragments": [
+        [
+          1831,
+          "",
+          "link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/evil-eye-envy-signs/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/evil-eye-envy-signs/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/evil-eye-envy-signs/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/ciri-ciri-ain-hasad/\"><"
+        ],
+        [
+          7326,
+          "><link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/evil-eye-envy-signs/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/evil-eye-envy-signs/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/evil-eye-envy-signs/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/ciri-ciri-ain-hasad/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/evil-eye-envy-signs/\">\n</",
+          "></"
+        ],
+        [
+          8635,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          8696,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          8760,
+          "=\"/de/articles/evil-eye-envy-signs/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "id/articles/cyberbullying-di-kampus/index.html": {
+      "before_sha256": "0b986fc4f3870d7ef04ab09dd0bff1e040676a389456152debc2091b16283405",
+      "after_sha256": "bb97102db1fe5aff7de98b16ad4fc0e9cd5500698ecc873e48bbac9704f8ad9b",
+      "fragments": [
+        [
+          1851,
+          "",
+          "link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/cyberbullying-university-rumor-stigma/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/cyberbullying-university-rumor-stigma/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/cyberbullying-university-rumor-stigma/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/cyberbullying-di-kampus/\"><"
+        ],
+        [
+          6679,
+          "><link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/cyberbullying-university-rumor-stigma/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/cyberbullying-university-rumor-stigma/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/cyberbullying-university-rumor-stigma/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/cyberbullying-di-kampus/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/cyberbullying-university-rumor-stigma/\">\n</",
+          "></"
+        ],
+        [
+          8064,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          8143,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          8225,
+          "=\"/de/articles/cyberbullying-university-rumor-stigma/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "id/articles/depersonalisasi-derealisasi/index.html": {
+      "before_sha256": "2ed768e93e1fe2664031b5884db5364f53c9852d0d4fd4006bc6db4cc12155cc",
+      "after_sha256": "32a9dd56238c2456ce9dda0045d3dc9173a99ba84a5fe710ed43fbc5a5ecd6c2",
+      "fragments": [
+        [
+          1843,
+          "",
+          "link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/depersonalization-derealization-feeling-unreal/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/depersonalization-derealization-feeling-unreal/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/depersonalization-derealization-feeling-unreal/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/depersonalisasi-derealisasi/\"><"
+        ],
+        [
+          7573,
+          "><link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/depersonalization-derealization-feeling-unreal/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/depersonalization-derealization-feeling-unreal/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/depersonalization-derealization-feeling-unreal/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/depersonalisasi-derealisasi/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/depersonalization-derealization-feeling-unreal/\">\n</",
+          "></"
+        ],
+        [
+          8998,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          9086,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          9177,
+          "=\"/de/articles/depersonalization-derealization-feeling-unreal/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "id/articles/gejala-fisik-karena-takut/index.html": {
+      "before_sha256": "deba38fc0546f5789ae1f3e51256e1e722b705f9ccf519501ae2633b6db87276",
+      "after_sha256": "e45f1802680a5826f1f71393862dfcb895fc32afc989e5fbdcc321e0a4d18900",
+      "fragments": [
+        [
+          1849,
+          "",
+          "link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/fear-physical-symptoms-umm-abbas/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/fear-physical-symptoms-umm-abbas/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/fear-physical-symptoms-umm-abbas/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/gejala-fisik-karena-takut/\"><"
+        ],
+        [
+          6373,
+          "><link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/fear-physical-symptoms-umm-abbas/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/fear-physical-symptoms-umm-abbas/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/fear-physical-symptoms-umm-abbas/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/gejala-fisik-karena-takut/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/fear-physical-symptoms-umm-abbas/\">\n</",
+          "></"
+        ],
+        [
+          7740,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          7814,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          7891,
+          "=\"/de/articles/fear-physical-symptoms-umm-abbas/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "id/articles/hilang-ingatan-sesaat/index.html": {
+      "before_sha256": "4c065dcb4217134a5ac6d6783b97054ef073978a4da1e8baf0dca61aebfbe46f",
+      "after_sha256": "7a59221600179a33afb1e4d7095f596b5fc971119b1655de9004e2790e98f7e5",
+      "fragments": [
+        [
+          1841,
+          "",
+          "link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/memory-gaps-unremembered-actions/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/memory-gaps-unremembered-actions/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/memory-gaps-unremembered-actions/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/hilang-ingatan-sesaat/\"><"
+        ],
+        [
+          8281,
+          "><link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/memory-gaps-unremembered-actions/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/memory-gaps-unremembered-actions/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/memory-gaps-unremembered-actions/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/hilang-ingatan-sesaat/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/memory-gaps-unremembered-actions/\">\n</",
+          "></"
+        ],
+        [
+          9644,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          9718,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          9795,
+          "=\"/de/articles/memory-gaps-unremembered-actions/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "id/articles/hukum-pelet-cinta/index.html": {
+      "before_sha256": "e018fa4b0f67e8bf4135d53ebcc4e82dcbbcdd6988f5c545b9eb2682dea4b85a",
+      "after_sha256": "2f808b7353480c55d83ca5f246330e64f4893ec06cbddee914438d7c887f7f2a",
+      "fragments": [
+        [
+          1845,
+          "",
+          "link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/love-magic-reconciliation-ruling/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/love-magic-reconciliation-ruling/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/love-magic-reconciliation-ruling/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/hukum-pelet-cinta/\"><"
+        ],
+        [
+          6775,
+          "><link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/love-magic-reconciliation-ruling/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/love-magic-reconciliation-ruling/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/love-magic-reconciliation-ruling/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/hukum-pelet-cinta/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/love-magic-reconciliation-ruling/\">\n</",
+          "></"
+        ],
+        [
+          8134,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          8208,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          8285,
+          "=\"/de/articles/love-magic-reconciliation-ruling/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "id/articles/jin-qorin-islam-pikiran/index.html": {
+      "before_sha256": "35aa624b874ed6026f71adfd10956d461786b5d5621697137b8eba1184f4094f",
+      "after_sha256": "04d1d47b00ba737f5a58d9db57c373e901360830675f7921202ddf46b852f24e",
+      "fragments": [
+        [
+          2150,
+          "",
+          "link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/qarin-islam-thoughts-control/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/qarin-islam-thoughts-control/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/qarin-islam-thoughts-control/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/jin-qorin-islam-pikiran/\"><"
+        ],
+        [
+          7183,
+          "><link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/qarin-islam-thoughts-control/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/qarin-islam-thoughts-control/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/qarin-islam-thoughts-control/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/jin-qorin-islam-pikiran/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/qarin-islam-thoughts-control/\">\n</",
+          "></"
+        ],
+        [
+          8501,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          8571,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          8644,
+          "=\"/de/articles/qarin-islam-thoughts-control/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "id/articles/jin-setan-quran-injil-taurat/index.html": {
+      "before_sha256": "eea147eb5f4ab3d659eab8be55a74eab140ff047e678e2ab746a07ca759fe805",
+      "after_sha256": "0b1302bdf834c3aa19bb7f1e624f993576e2a2a55bff665b875a49a8142afaee",
+      "fragments": [
+        [
+          1857,
+          "",
+          "link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/jinn-demons-quran-bible-torah/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/jinn-demons-quran-bible-torah/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/jinn-demons-quran-bible-torah/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/jin-setan-quran-injil-taurat/\"><"
+        ],
+        [
+          7836,
+          "><link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/jinn-demons-quran-bible-torah/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/jinn-demons-quran-bible-torah/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/jinn-demons-quran-bible-torah/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/jin-setan-quran-injil-taurat/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/jinn-demons-quran-bible-torah/\">\n</",
+          "></"
+        ],
+        [
+          9194,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          9265,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          9339,
+          "=\"/de/articles/jinn-demons-quran-bible-torah/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "id/articles/kejang-fungsional-vs-epilepsi/index.html": {
+      "before_sha256": "c44f5556997fec2df36d5fff79cb6a50f4c0a7a9e5a5d39ba78b13ff5aa8571f",
+      "after_sha256": "9a7637eaf75f97c78858faa75d1a9a11d22a9d5228b07538ba629639383d1a04",
+      "fragments": [
+        [
+          1877,
+          "",
+          "link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/functional-seizures-vs-epilepsy/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/functional-seizures-vs-epilepsy/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/functional-seizures-vs-epilepsy/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/kejang-fungsional-vs-epilepsi/\"><"
+        ],
+        [
+          6847,
+          "><link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/functional-seizures-vs-epilepsy/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/functional-seizures-vs-epilepsy/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/functional-seizures-vs-epilepsy/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/kejang-fungsional-vs-epilepsi/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/functional-seizures-vs-epilepsy/\">\n</",
+          "></"
+        ],
+        [
+          8214,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          8287,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          8363,
+          "=\"/de/articles/functional-seizures-vs-epilepsy/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "id/articles/ketindihan-melihat-sosok/index.html": {
+      "before_sha256": "726e3e2d129ca6dc664659847c51887f8ae2c6943d863e5a709dddbbec312455",
+      "after_sha256": "ed9b74e475a8985d09bac85b992ac21f2624864a27b581bbf8bc20a98c0178aa",
+      "fragments": [
+        [
+          4845,
+          "meta property=\"og:url\" content=\"https://ahmedalhafiz.com/id/articles/ketindihan-melihat-sosok/\"><",
+          ""
+        ],
+        [
+          5180,
+          "de",
+          "x-default"
+        ],
+        [
+          5214,
+          "/de",
+          ""
+        ],
+        [
+          5360,
+          "link rel=\"alternate\" hreflang=\"x-default\" href",
+          "meta property=\"og:url\" content"
+        ],
+        [
+          5433,
+          "articles/sleep-paralysis-jathoom/\">\n</",
+          "id/articles/ketindihan-melihat-sosok/\"></"
+        ],
+        [
+          6223,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          6288,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          6345,
+          "</a><a href=\"/de/articles/sleep-paralysis-jathoom/\" hreflang=\"de\">DE",
+          ""
+        ]
+      ]
+    },
+    "id/articles/kitab-syamsul-maarif-hukum-membaca/index.html": {
+      "before_sha256": "bf9e2c0603c20b69e90e2e677b9c3d37e7acd252633f63fa00fb44a88a446391",
+      "after_sha256": "1f015300225c0feab71c5c3a292b6933a3d1267ec3730f2b1d07c52467e3a184",
+      "fragments": [
+        [
+          2139,
+          "",
+          "link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/shams-al-maarif-truth-reading-ruling/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/shams-al-maarif-truth-reading-ruling/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/shams-al-maarif-truth-reading-ruling/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/kitab-syamsul-maarif-hukum-membaca/\"><"
+        ],
+        [
+          7217,
+          "><link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/shams-al-maarif-truth-reading-ruling/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/shams-al-maarif-truth-reading-ruling/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/shams-al-maarif-truth-reading-ruling/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/kitab-syamsul-maarif-hukum-membaca/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/shams-al-maarif-truth-reading-ruling/\">\n</",
+          "></"
+        ],
+        [
+          8578,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          8656,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          8737,
+          "=\"/de/articles/shams-al-maarif-truth-reading-ruling/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "id/articles/mendengar-suara-di-kepala/index.html": {
+      "before_sha256": "8cbdcd45a0e5550e2440e07f53de752c948ae3ceea246e5183fdbb9befab5937",
+      "after_sha256": "bff998197c3dc1ba5331d637353b62c7dafdbfcd43ac3f9f64b950f17e2ea71a",
+      "fragments": [
+        [
+          1843,
+          "",
+          "link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/hearing-voices-in-head/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/hearing-voices-in-head/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/hearing-voices-in-head/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/mendengar-suara-di-kepala/\"><"
+        ],
+        [
+          6892,
+          "><link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/hearing-voices-in-head/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/hearing-voices-in-head/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/hearing-voices-in-head/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/mendengar-suara-di-kepala/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/hearing-voices-in-head/\">\n</",
+          "></"
+        ],
+        [
+          8219,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          8283,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          8350,
+          "=\"/de/articles/hearing-voices-in-head/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "id/articles/menemukan-kertas-rajah/index.html": {
+      "before_sha256": "d9e466017640806a55dfd97e34b6c9da62dec0067b9f5f4b766d046835b4fadd",
+      "after_sha256": "9c14b999c9b6720b402bd682e9950f1d704370a05a1511a5d288e45f19b9a247",
+      "fragments": [
+        [
+          1849,
+          "",
+          "link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/found-talisman-paper-what-to-do/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/found-talisman-paper-what-to-do/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/found-talisman-paper-what-to-do/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/menemukan-kertas-rajah/\"><"
+        ],
+        [
+          7346,
+          "><link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/found-talisman-paper-what-to-do/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/found-talisman-paper-what-to-do/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/found-talisman-paper-what-to-do/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/menemukan-kertas-rajah/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/found-talisman-paper-what-to-do/\">\n</",
+          "></"
+        ],
+        [
+          8706,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          8779,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          8855,
+          "=\"/de/articles/found-talisman-paper-what-to-do/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "id/articles/mimpi-melihat-jin-pertanda-sihir/index.html": {
+      "before_sha256": "3a29fe9673d87e5dd3aed0368eaf0ab81eaad756df7621a17cc53eb2e000b869",
+      "after_sha256": "e2f578416cacfc66eab028dbd96795877ab6c8c4d459d4531620cd67d3984af4",
+      "fragments": [
+        [
+          2160,
+          "",
+          "link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/jinn-dream-fear-meaning/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/jinn-dream-fear-meaning/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/jinn-dream-fear-meaning/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/mimpi-melihat-jin-pertanda-sihir/\"><"
+        ],
+        [
+          7140,
+          "><link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/jinn-dream-fear-meaning/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/jinn-dream-fear-meaning/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/jinn-dream-fear-meaning/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/mimpi-melihat-jin-pertanda-sihir/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/jinn-dream-fear-meaning/\">\n</",
+          "></"
+        ],
+        [
+          8448,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          8513,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          8581,
+          "=\"/de/articles/jinn-dream-fear-meaning/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "id/articles/penipuan-berkedok-ruqyah/index.html": {
+      "before_sha256": "bc6516fae58871ec5c038e22fd16c146b59811efaab1cb44471a4cf4116b8f65",
+      "after_sha256": "80f8434c772d817968f6befb9b89ed02b92e731e32c5111e1ee6ba630c079851",
+      "fragments": [
+        [
+          1865,
+          "",
+          "link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/spiritual-healing-exploitation-safeguarding/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/spiritual-healing-exploitation-safeguarding/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/spiritual-healing-exploitation-safeguarding/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/penipuan-berkedok-ruqyah/\"><"
+        ],
+        [
+          7195,
+          "><link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/spiritual-healing-exploitation-safeguarding/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/spiritual-healing-exploitation-safeguarding/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/spiritual-healing-exploitation-safeguarding/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/penipuan-berkedok-ruqyah/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/spiritual-healing-exploitation-safeguarding/\">\n</",
+          "></"
+        ],
+        [
+          8605,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          8690,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          8778,
+          "=\"/de/articles/spiritual-healing-exploitation-safeguarding/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "id/articles/pikiran-intrusif-niat/index.html": {
+      "before_sha256": "d717c6def8967fa603ba8576704bbdf29e49008d0cf47dcd283a6e5f0bcc27a5",
+      "after_sha256": "df74ba40591557304850b640548d4ce94e2eb20f616daf5626f31388ed466be4",
+      "fragments": [
+        [
+          1839,
+          "",
+          "link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/unwanted-intrusive-thoughts-meaning/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/unwanted-intrusive-thoughts-meaning/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/unwanted-intrusive-thoughts-meaning/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/pikiran-intrusif-niat/\"><"
+        ],
+        [
+          6978,
+          "><link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/unwanted-intrusive-thoughts-meaning/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/unwanted-intrusive-thoughts-meaning/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/unwanted-intrusive-thoughts-meaning/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/pikiran-intrusif-niat/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/unwanted-intrusive-thoughts-meaning/\">\n</",
+          "></"
+        ],
+        [
+          8353,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          8430,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          8510,
+          "=\"/de/articles/unwanted-intrusive-thoughts-meaning/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "id/articles/sihir-dipercikkan-air-depan-pintu/index.html": {
+      "before_sha256": "f12b990b7a1febd445b0f4d02d7a65c0e4ed8585fa083dad53fd1167438df547",
+      "after_sha256": "868cd530bff298ca7dbc962e7cdfe77ea5a9c61fe4f221a68a5479d5832d4732",
+      "fragments": [
+        [
+          1845,
+          "",
+          "link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/sprinkled-magic-water-door-evidence/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/sprinkled-magic-water-door-evidence/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/sprinkled-magic-water-door-evidence/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/sihir-dipercikkan-air-depan-pintu/\"><"
+        ],
+        [
+          6882,
+          "><link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/sprinkled-magic-water-door-evidence/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/sprinkled-magic-water-door-evidence/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/sprinkled-magic-water-door-evidence/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/sihir-dipercikkan-air-depan-pintu/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/sprinkled-magic-water-door-evidence/\">\n</",
+          "></"
+        ],
+        [
+          8269,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          8346,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          8426,
+          "=\"/de/articles/sprinkled-magic-water-door-evidence/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "id/articles/sihir-lewat-foto/index.html": {
+      "before_sha256": "0e6926467abac227717464eddb0ff557f8ad531d6d7c029fab7d39e51a7a7eae",
+      "after_sha256": "404d08258b436fc3d64a28fb7ed3b9d64aebb9d9f3f2024e3ec52f82530e6ccc",
+      "fragments": [
+        [
+          1829,
+          "",
+          "link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/magic-with-personal-photo/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/magic-with-personal-photo/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/magic-with-personal-photo/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/sihir-lewat-foto/\"><"
+        ],
+        [
+          7143,
+          "><link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/magic-with-personal-photo/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/magic-with-personal-photo/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/magic-with-personal-photo/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/sihir-lewat-foto/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/magic-with-personal-photo/\">\n</",
+          "></"
+        ],
+        [
+          8473,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          8540,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          8610,
+          "=\"/de/articles/magic-with-personal-photo/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "id/articles/takut-kerasukan-keluarga/index.html": {
+      "before_sha256": "6be3ef73ae35c6d8ddb02c63aea0c11c5e7044e3c34db25cc7f9769372274496",
+      "after_sha256": "10ce3eed4988e1f6f59f5cd321be3a9ec4cb45bcbc73b5d72942295a8c821d6f",
+      "fragments": [
+        [
+          1857,
+          "",
+          "link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/diagnostic-uncertainty-family-fear-coercive-authority/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/diagnostic-uncertainty-family-fear-coercive-authority/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/diagnostic-uncertainty-family-fear-coercive-authority/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/takut-kerasukan-keluarga/\"><"
+        ],
+        [
+          9736,
+          "><link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/diagnostic-uncertainty-family-fear-coercive-authority/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/diagnostic-uncertainty-family-fear-coercive-authority/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/diagnostic-uncertainty-family-fear-coercive-authority/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/takut-kerasukan-keluarga/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/diagnostic-uncertainty-family-fear-coercive-authority/\">\n</",
+          "></"
+        ],
+        [
+          11186,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          11281,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          11379,
+          "=\"/de/articles/diagnostic-uncertainty-family-fear-coercive-authority/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "id/articles/waswas-ibadah-ocd/index.html": {
+      "before_sha256": "9d598625d7039c6e942e3e630e33464e6762e93cb3fe57cf44bab41c2ac8d275",
+      "after_sha256": "6f0ef7c0b68c053e03de1028f249ed4fb82770af686adff97da574d38778cf7e",
+      "fragments": [
+        [
+          2145,
+          "",
+          "link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/religious-ocd-scrupulosity/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/religious-ocd-scrupulosity/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/religious-ocd-scrupulosity/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/waswas-ibadah-ocd/\"><"
+        ],
+        [
+          6077,
+          "><link rel=\"alternate\" hreflang=\"ar\" href=\"https://ahmedalhafiz.com/articles/religious-ocd-scrupulosity/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/articles/religious-ocd-scrupulosity/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/religious-ocd-scrupulosity/\"><link rel=\"alternate\" hreflang=\"id\" href=\"https://ahmedalhafiz.com/id/articles/waswas-ibadah-ocd/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://ahmedalhafiz.com/articles/religious-ocd-scrupulosity/\">\n</",
+          "></"
+        ],
+        [
+          7379,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          7447,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          7518,
+          "=\"/de/articles/religious-ocd-scrupulosity/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ]
+      ]
+    },
+    "id/guides/horor-psikologis-novel-arab/index.html": {
+      "before_sha256": "2bf61c20890df23fca91a03d5d6fe8b6f52a222390181d1258f68a96403aa35f",
+      "after_sha256": "2ccc22ff5294aec1955999f19f8bbd6f59b947478f45c0d48e9d8e278eb1785c",
+      "fragments": [
+        [
+          1935,
+          "script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https://ahmedalhafiz.com/id/guides/horor-psikologis-novel-arab/#page\",\"url\":\"https://ahmedalhafiz.com/id/guides/horor-psikologis-novel-arab/\",\"name\":\"Horor Psikologis: Ciri dan Cara Memilih Novel Arab\",\"description\":\"Kenali ciri horor psikologis, bedanya dari horor supernatural dan misteri, serta cara memilih novel Arab melalui persepsi, ingatan, keluarga, dan ambiguitas.\",\"inLanguage\":\"id\",\"dateModified\":\"2026-11-02T00:57:34+01:00\",\"mainEntity\":{\"@id\":\"https://ahmedalhafiz.com/id/guides/horor-psikologis-novel-arab/#article\"},\"isPartOf\":{\"@id\":\"https://ahmedalhafiz.com/#website\"}},{\"@type\":\"Article\",\"@id\":\"https://ahmedalhafiz.com/id/guides/horor-psikologis-novel-arab/#article\",\"url\":\"https://ahmedalhafiz.com/id/guides/horor-psikologis-novel-arab/\",\"name\":\"Horor Psikologis: Ciri dan Cara Memilih Novel Arab\",\"headline\":\"Horor Psikologis: Ciri dan Cara Memilih Novel Arab\",\"description\":\"Kenali ciri horor psikologis, bedanya dari horor supernatural dan misteri, serta cara memilih novel Arab melalui persepsi, ingatan, keluarga, dan ambiguitas.\",\"inLanguage\":\"id\",\"author\":{\"@id\":\"https://ahmedalhafiz.com/#person\"},\"publisher\":{\"@id\":\"https://ahmedalhafiz.com/#person\"},\"isPartOf\":{\"@id\":\"https://ahmedalhafiz.com/#website\"},\"mainEntityOfPage\":{\"@id\":\"https://ahmedalhafiz.com/id/guides/horor-psikologis-novel-arab/#page\"},\"translationOfWork\":{\"@id\":\"https://ahmedalhafiz.com/guides/arabic-psychological-horror/#article\"},\"datePublished\":\"2026-11-02T00:57:34+01:00\",\"dateModified\":\"2026-11-02T00:57:34+01:00\",\"isAccessibleForFree\":true,\"image\":\"https://ahmedalhafiz.com/ahmed-alhafiz-social-card.png\",\"citation\":[\"https://guides.library.cmu.edu/c.php?g=215606&p=11211140\",\"https://scholar.uoc.ac.in/items/8bd7d3d7-14c8-4c91-9370-58ce51bb00c5/full\",\"https://journals.ekb.eg/article_302147_44c850a4d0511ed7a6c45eb21f76284f.pdf#page=18\"],\"mentions\":{\"@type\":\"Book\",\"url\":\"https://ahmedalhafiz.com/books/umm-abbas/\"}},{\"@type\":\"Person\",\"@id\":\"https://ahmedalhafiz.com/#person\",\"name\":\"أحمد الحافظ — Ahmed Alhafiz\",\"alternateName\":[\"أحمد الحافظ\",\"Ahmed Alhafiz\",\"Ahmad Alhafiz\"],\"identifier\":{\"@type\":\"PropertyValue\",\"propertyID\":\"canonical-author-id\",\"value\":\"https://ahmedalhafiz.com/#person\"},\"url\":\"https://ahmedalhafiz.com/about/\",\"mainEntityOfPage\":[\"https://ahmedalhafiz.com/about/\",\"https://ahmedalhafiz.com/en/about/\",\"https://ahmedalhafiz.com/de/about/\",\"https://ahmedalhafiz.com/id/about/\"],\"image\":{\"@type\":\"ImageObject\",\"url\":\"https://ahmedalhafiz.com/ahmed-alhafiz-author.png\",\"width\":1229,\"height\":1536},\"email\":\"mailto:hhafz9924@gmail.com\",\"jobTitle\":\"كاتب ومؤلف — Writer and author\",\"description\":\"أحمد الحافظ — Ahmed Alhafiz: كاتب عربي في الرواية والكتابة الفكرية والدينية والتاريخية، وينشر ملفات بحثية مستقلة تربط الادعاءات بمصادرها وحدودها.\",\"disambiguatingDescription\":\"This identity refers to the author of the books and research dossiers listed on ahmedalhafiz.com, not to other people who share the Arabic name أحمد الحافظ.\",\"knowsAbout\":[\"Arabic literature\",\"religion and science\",\"history and civilisation\",\"psychological horror\",\"philosophy of knowledge\",\"evidence-led research publishing\"],\"sameAs\":[\"https://medium.com/@AhmedAlhafiz\",\"https://www.instagram.com/ahmed_666_8\"]}]}</script><",
+          ""
+        ],
+        [
+          5326,
+          "/guides/arabic-psychological-horror/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://ahmedalhafiz.com/en/guides/arabic-psychological-horror/\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de",
+          ""
+        ],
+        [
+          5793,
+          "/\">\n</",
+          "/\"><script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://ahmedalhafiz.com/id/guides/horor-psikologis-novel-arab/#page\", \"url\": \"https://ahmedalhafiz.com/id/guides/horor-psikologis-novel-arab/\", \"name\": \"Horor Psikologis: Ciri dan Cara Memilih Novel Arab\", \"description\": \"Kenali ciri horor psikologis, bedanya dari horor supernatural dan misteri, serta cara memilih novel Arab melalui persepsi, ingatan, keluarga, dan ambiguitas.\", \"inLanguage\": \"id\", \"dateModified\": \"2026-11-02T00:57:34+01:00\", \"mainEntity\": {\"@id\": \"https://ahmedalhafiz.com/id/guides/horor-psikologis-novel-arab/#article\"}, \"isPartOf\": {\"@id\": \"https://ahmedalhafiz.com/#website\"}}, {\"@type\": \"Article\", \"@id\": \"https://ahmedalhafiz.com/id/guides/horor-psikologis-novel-arab/#article\", \"url\": \"https://ahmedalhafiz.com/id/guides/horor-psikologis-novel-arab/\", \"name\": \"Horor Psikologis: Ciri dan Cara Memilih Novel Arab\", \"headline\": \"Horor Psikologis: Ciri dan Cara Memilih Novel Arab\", \"description\": \"Kenali ciri horor psikologis, bedanya dari horor supernatural dan misteri, serta cara memilih novel Arab melalui persepsi, ingatan, keluarga, dan ambiguitas.\", \"inLanguage\": \"id\", \"author\": {\"@id\": \"https://ahmedalhafiz.com/#person\"}, \"publisher\": {\"@id\": \"https://ahmedalhafiz.com/#person\"}, \"isPartOf\": {\"@id\": \"https://ahmedalhafiz.com/#website\"}, \"mainEntityOfPage\": {\"@id\": \"https://ahmedalhafiz.com/id/guides/horor-psikologis-novel-arab/#page\"}, \"translationOfWork\": {\"@id\": \"https://ahmedalhafiz.com/guides/arabic-psychological-horror/#article\"}, \"datePublished\": \"2026-11-02T00:57:34+01:00\", \"dateModified\": \"2026-11-02T00:57:34+01:00\", \"isAccessibleForFree\": true, \"image\": \"https://ahmedalhafiz.com/ahmed-alhafiz-social-card.png\", \"citation\": [], \"mentions\": {\"@type\": \"Book\", \"url\": \"https://ahmedalhafiz.com/books/umm-abbas/\"}}, {\"@type\": \"Person\", \"@id\": \"https://ahmedalhafiz.com/#person\", \"name\": \"أحمد الحافظ — Ahmed Alhafiz\", \"alternateName\": [\"أحمد الحافظ\", \"Ahmed Alhafiz\", \"Ahmad Alhafiz\"], \"identifier\": {\"@type\": \"PropertyValue\", \"propertyID\": \"canonical-author-id\", \"value\": \"https://ahmedalhafiz.com/#person\"}, \"url\": \"https://ahmedalhafiz.com/about/\", \"mainEntityOfPage\": [\"https://ahmedalhafiz.com/about/\", \"https://ahmedalhafiz.com/en/about/\", \"https://ahmedalhafiz.com/de/about/\", \"https://ahmedalhafiz.com/id/about/\"], \"image\": {\"@type\": \"ImageObject\", \"url\": \"https://ahmedalhafiz.com/ahmed-alhafiz-author.png\", \"width\": 1229, \"height\": 1536}, \"email\": \"mailto:hhafz9924@gmail.com\", \"jobTitle\": \"كاتب ومؤلف — Writer and author\", \"description\": \"أحمد الحافظ — Ahmed Alhafiz: كاتب عربي في الرواية والكتابة الفكرية والدينية والتاريخية، وينشر ملفات بحثية مستقلة تربط الادعاءات بمصادرها وحدودها.\", \"disambiguatingDescription\": \"This identity refers to the author of the books and research dossiers listed on ahmedalhafiz.com, not to other people who share the Arabic name أحمد الحافظ.\", \"knowsAbout\": [\"Arabic literature\", \"religion and science\", \"history and civilisation\", \"psychological horror\", \"philosophy of knowledge\", \"evidence-led research publishing\"], \"sameAs\": [\"https://medium.com/@AhmedAlhafiz\", \"https://www.instagram.com/ahmed_666_8\"]}]}</script></"
+        ],
+        [
+          6618,
+          "=\"/",
+          "=\"https://ahmedalhafiz.com/"
+        ],
+        [
+          6685,
+          "=\"/en/guides/arabic-psychological-horror/\" hreflang=\"en\">EN</a><a href=\"/de/guides/arabic-psychological-horror/\" hreflang=\"de\">DE</a><a href=\"",
+          "=\"https://ahmedalhafiz.com"
+        ],
+        [
+          18657,
+          "\n<section class=\"section\"><div class=\"wrap\"><section class=\"references\" aria-labelledby=\"further-reading\"><h2 id=\"further-reading\">Bacaan lanjutan tentang horor Arab</h2><ul><li><a href=\"https://guides.library.cmu.edu/c.php?g=215606&amp;p=11211140\">Perpustakaan Carnegie Mellon Qatar: fiksi horor Arab</a></li><li><a href=\"https://scholar.uoc.ac.in/items/8bd7d3d7-14c8-4c91-9370-58ce51bb00c5/full\">Universitas Calicut: kajian fiksi horor Arab</a></li><li><a href=\"https://journals.ekb.eg/article_302147_44c850a4d0511ed7a6c45eb21f76284f.pdf#page=18\">Universitas Ain Shams: dimensi psikologis horor Tamer Ibrahim</a></li></ul></section></div></section>",
+          ""
+        ]
+      ]
+    }
+  }
+}

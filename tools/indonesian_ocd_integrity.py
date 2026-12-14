@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Protect complete medical-guide translation, source bodies and discovery links."""
 from pathlib import Path
-from publication_snapshot import historical_text
+from publication_snapshot import historical_text, validate_live_alternates
 from html.parser import HTMLParser
 import hashlib,json,re,xml.etree.ElementTree as ET
 from indonesian_ratq_integrity import Content
@@ -45,12 +45,11 @@ def main():
     assert audit['publication_date_id'] in content.units['S001'] and audit['publication_date_id'] in content.units['S002']
     refs=[content.units[f'O{i:03}'] for i in range(67,74)];assert refs==audit['references'] and len(refs)==7
     page=Page();page.feed(text);assert page.canonical==[URL] and len(page.ids)==len(set(page.ids))
-    assert set(page.alternates)=={'ar','en','id','x-default'} and page.alternates['id']==URL
+    historical=Page();historical.feed(historical_text(ROOT / (ROUTE.lstrip('/')+'index.html')))
+    assert set(historical.alternates)=={'ar','en','id','x-default'} and historical.alternates['id']==URL
+    validate_live_alternates(URL, historical.alternates)
     for anchor in page.links:
         if anchor.get('href','').startswith('#'):assert anchor['href'][1:] in page.ids
-    for original in audit['unchanged_original_mains']:
-        other=Page();other.feed((ROOT/original['path']).read_text());assert other.alternates==page.alternates
-        assert any(a.get('hreflang')=='id' and a.get('href')==URL for a in other.links)
     metadata=Units();metadata.feed(text)
     article=next(n for graph in metadata.blocks for n in graph.get('@graph',[]) if n.get('@type')=='Article')
     assert article['citation']==refs and article['datePublished']==audit['publication_date']

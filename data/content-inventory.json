@@ -404,6 +404,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "ماذا أفعل إذا وجدت ورقة فيها طلاسم؟",
@@ -416,7 +417,9 @@
       "reason": "Approved Arabic article answers the found-paper question, distinguishes content and use, presents the Quranic-amulet disagreement and respectful disposal, and separates general rulings from proof and accusation. Full-text review of Song-Schwarz 2009 and Bahnik-Vranka 2017 plus the 2020 label correction; no talisman tests are claimed. Chapter-two p25 is literary context without later spoilers.",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/menemukan-kertas-rajah/",
       "indonesian_title": "Menemukan Kertas Jimat atau Rajah: Apa yang Harus Dilakukan?",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/found-talisman-paper-what-to-do/",
+      "german_title": "Zettel mit seltsamen Zeichen gefunden: Ist das ein Talisman?"
     },
     {
       "slug": "evil-eye-envy-signs",
@@ -426,6 +429,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "ما علامات العين والحسد، وما الذي تثبته الأعراض؟",
@@ -438,7 +442,9 @@
       "reason": "Approved revised Arabic article distinguishes religious texts on the evil eye, probabilistic symptom lists, psychological envy and causal inference; full-text review covers the 2009 Spanish daily-recall study (39 analysed of49) and the 2023 nine-study review (seven cross-sectional); chapter-eight scene is literary context without later spoilers.",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/ciri-ciri-ain-hasad/",
       "indonesian_title": "Ciri-Ciri Terkena Ain: Apakah Gejalanya Bisa Jadi Bukti?",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/evil-eye-envy-signs/",
+      "german_title": "Böser Blick und Neid im Islam: Was verraten die Anzeichen?"
     },
     {
       "slug": "magic-with-personal-photo",
@@ -448,6 +454,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "هل يمكن عمل سحر من الصورة الشخصية أو صورة على الهاتف؟",
@@ -460,7 +467,9 @@
       "reason": "Approved revised Arabic article distinguishes the ruling on magic, reported opinions about photographs, and proof of an individual claim; bounded experimental evidence separates printed faces from imagined faces (47 dart-task participants; 50 overall) and connects to chapter-one literary context without spoilers.",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/sihir-lewat-foto/",
       "indonesian_title": "Sihir Lewat Foto: Benarkah Bisa dan Apa Hukumnya?",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/magic-with-personal-photo/",
+      "german_title": "Magie mit einem Foto: Kann mich jemand damit verzaubern?"
     },
     {
       "slug": "qarin-islam-thoughts-control",
@@ -470,6 +479,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "هل يعرف القرين أفكار الإنسان ويتحكم به؟",
@@ -482,7 +492,9 @@
       "reason": "Approved Arabic article distinguishes Quranic uses of qarin, hadith readings, reported scholarly opinion about inner intentions, and bounded thought-suppression evidence with an early literary scene.",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/jin-qorin-islam-pikiran/",
       "indonesian_title": "Jin Qorin dalam Islam: Bisakah Ia Mengetahui Pikiran dan Mengendalikan Anda?",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; specialist_review_pending"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; specialist_review_pending",
+      "german_url": "https://ahmedalhafiz.com/de/articles/qarin-islam-thoughts-control/",
+      "german_title": "Qarin im Islam: Kennt er deine Gedanken?"
     },
     {
       "slug": "sprinkled-magic-water-door-evidence",
@@ -492,6 +504,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "هل الماء أمام الباب من علامات السحر المرشوش؟",
@@ -504,7 +517,9 @@
       "reason": "Approved Arabic article distinguishes an unknown physical trace from its interpretation, compares two bounded nocebo findings, cites religious texts and a verified chapter-three water scene.",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/sihir-dipercikkan-air-depan-pintu/",
       "indonesian_title": "Air di Depan Pintu: Benarkah Tanda Sihir atau Santet?",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/sprinkled-magic-water-door-evidence/",
+      "german_title": "Wasser vor der Haustür: Ist das ein Zeichen für Magie?"
     },
     {
       "slug": "love-magic-reconciliation-ruling",
@@ -514,6 +529,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "هل ينجح جلب الحبيب وما حكم سحر المحبة؟",
@@ -526,7 +542,9 @@
       "reason": "Approved Arabic article distinguishes love magic rulings, evidence of causation, ritual-related feelings of control and a verified chapter-seven literary scene.",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/hukum-pelet-cinta/",
       "indonesian_title": "Hukum Pelet Cinta: Bisakah Mengembalikan Pasangan?",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/love-magic-reconciliation-ruling/",
+      "german_title": "Wirken Liebeszauber? Was der Islam dazu sagt"
     },
     {
       "slug": "jinn-dream-fear-meaning",
@@ -536,6 +554,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "هل رؤية الجن في المنام تدل على المسّ أو السحر؟",
@@ -548,7 +567,9 @@
       "reason": "Approved Arabic article on dream interpretation, religious boundaries, emotional memory and literary context.",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/mimpi-melihat-jin-pertanda-sihir/",
       "indonesian_title": "Mimpi Melihat Jin Menurut Islam: Apakah Tanda Gangguan Jin atau Sihir?",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; specialist_review_pending"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; specialist_review_pending",
+      "german_url": "https://ahmedalhafiz.com/de/articles/jinn-dream-fear-meaning/",
+      "german_title": "Dschinn im Traum: Ein Zeichen für Besessenheit oder Magie?"
     },
     {
       "slug": "shams-al-maarif-truth-reading-ruling",
@@ -558,6 +579,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "ما حقيقة كتاب شمس المعارف، وما حكم قراءته من باب الفضول؟",
@@ -570,7 +592,9 @@
       "reason": "Author-approved Arabic article distinguishes manuscript history, attributed religious ruling, limited nocebo studies and literary context.",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/kitab-syamsul-maarif-hukum-membaca/",
       "indonesian_title": "Kitab Syamsul Ma’arif: Fakta dan Hukum Membacanya",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; specialist_review_pending"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; specialist_review_pending",
+      "german_url": "https://ahmedalhafiz.com/de/articles/shams-al-maarif-truth-reading-ruling/",
+      "german_title": "Schams al-Maarif: Was ist das Buch, und ist das Lesen haram?"
     },
     {
       "slug": "hexagram-magic-seal-of-solomon-umm-abbas",
@@ -580,6 +604,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "هل النجمة السداسية على ورقة دليل سحر، وما معنى خاتم سليمان؟",
@@ -593,7 +618,9 @@
       "reason": "Faithful English edition preserving the museum object qualifications, Quranic boundaries, literary manuscript page references and source order; the search title and metadata are adapted to the direct English question.",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/bintang-segi-enam-cincin-sulaiman/",
       "indonesian_title": "Bintang Segi Enam dan Segel Sulaiman: Apakah Tanda Sihir?",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/hexagram-magic-seal-of-solomon-umm-abbas/",
+      "german_title": "Hexagramm, Davidstern, Siegel Salomos: Was bedeutet der sechszackige Stern?"
     },
     {
       "slug": "cyberbullying-university-rumor-stigma",
@@ -603,6 +630,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "كيف أتعامل مع التنمر الإلكتروني بين طلاب الجامعة والشائعة والوصمة؟",
@@ -615,7 +643,9 @@
       "reason": "Faithful English edition preserves the distinction between message and sender, limits of cross-sectional research, Qur’anic context, manuscript pages 55–64, and eight references.",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/cyberbullying-di-kampus/",
       "indonesian_title": "Cyberbullying di Kampus: Cara Menghadapi Rumor dan Stigma",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/cyberbullying-university-rumor-stigma/",
+      "german_title": "Cybermobbing an der Uni: Was tun gegen Gerüchte im Gruppenchat?"
     },
     {
       "slug": "fear-physical-symptoms-umm-abbas",
@@ -625,6 +655,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "هل الخوف يسبب أعراضًا جسدية حقيقية، وكيف نفصل خبرة الشخص عن سبب العرض؟",
@@ -638,7 +669,9 @@
       "reason": "Faithful English edition preserving the same medical, literary and religious boundaries, source set, warning signs and specialist-review status; SEO changes are limited to natural English title and metadata.",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/gejala-fisik-karena-takut/",
       "indonesian_title": "Gejala Fisik karena Takut: Mengapa Tubuh Bereaksi?",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/fear-physical-symptoms-umm-abbas/",
+      "german_title": "Körperliche Symptome bei Angst: Herzrasen, Zittern, Übelkeit"
     },
     {
       "slug": "sleepwalking-why-no-memory",
@@ -648,6 +681,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "لماذا لا أتذكر ما فعلته أثناء النوم، وما حدود تفسير فعل ليلي من دون شاهد؟",
@@ -661,7 +695,9 @@
       "reason": "Faithful English edition preserving the same medical, literary and religious boundaries, source set, scene locations and review status; search optimization is limited to natural English title and metadata phrasing.",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/berjalan-saat-tidur-tidak-ingat/",
       "indonesian_title": "Berjalan Saat Tidur (Sleepwalking): Mengapa Tidak Ingat?",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/sleepwalking-why-no-memory/",
+      "german_title": "Schlafwandeln: Warum fehlt die Erinnerung?"
     },
     {
       "slug": "unwanted-intrusive-thoughts-meaning",
@@ -671,6 +707,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "هل الأفكار المخيفة غير المرغوبة تعني النية أو الفعل، ومتى تكون وسواسًا؟",
@@ -684,7 +721,9 @@
       "reason": "Arabic source article plus a faithful English edition preserving the same sections, claims, literary reading, source set, citation placement, and stated limits; search optimization is confined to natural English title/description phrasing.",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/pikiran-intrusif-niat/",
       "indonesian_title": "Pikiran Intrusif: Apakah Saya Akan Melakukannya?",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/unwanted-intrusive-thoughts-meaning/",
+      "german_title": "Aufdringliche Gedanken: Muss ich Angst haben, sie umzusetzen?"
     },
     {
       "slug": "depersonalization-derealization-feeling-unreal",
@@ -694,6 +733,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "أعراض وأسباب تبدد الشخصية وتبدد الواقع والشعور بالغربة عن الجسد أو العالم وحدود تفسير المس",
@@ -707,7 +747,9 @@
       "reason": "Arabic source article plus a faithful English edition preserving the same sections, claims, literary reading, source set, and stated limits; search optimization is confined to natural English title/description phrasing.",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/depersonalisasi-derealisasi/",
       "indonesian_title": "Depersonalisasi dan Derealisasi: Mengapa Terasa Tidak Nyata?",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/depersonalization-derealization-feeling-unreal/",
+      "german_title": "Depersonalisation und Derealisation: Wenn alles unwirklich wirkt"
     },
     {
       "slug": "jinn-demons-quran-bible-torah",
@@ -717,6 +759,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "هل معنى الجن والشياطين واحد في القرآن والإنجيل والتوراة واختلاف المصطلحات والسياقات",
@@ -731,7 +774,9 @@
       "english_url": "https://ahmedalhafiz.com/en/articles/jinn-demons-quran-bible-torah/",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/jin-setan-quran-injil-taurat/",
       "indonesian_title": "Jin dan Setan dalam Al-Qur’an, Injil, dan Taurat",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/jinn-demons-quran-bible-torah/",
+      "german_title": "Dschinn und Dämonen in Koran, Bibel und Tora"
     },
     {
       "slug": "memory-gaps-unremembered-actions",
@@ -741,6 +786,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "لماذا أفعل أشياء لا أتذكرها وأسباب فجوات الذاكرة وعلاقتها بالنوم والتفكك وحدود تفسير المس",
@@ -754,7 +800,9 @@
       "reason": "Faithful English edition preserving the same medical, literary and religious boundaries, source set, scene locations and review status; search optimization is limited to natural English title and metadata phrasing.",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/hilang-ingatan-sesaat/",
       "indonesian_title": "Lupa Apa yang Sudah Dilakukan? Penyebab dan Kapan Periksa",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/memory-gaps-unremembered-actions/",
+      "german_title": "Gedächtnislücken: Warum weiß ich nicht mehr, was ich getan habe?"
     },
     {
       "slug": "hearing-voices-in-head",
@@ -764,6 +812,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "أسباب سماع الأصوات والفرق عن الأفكار الاقتحامية وتجارب النوم وحدود تفسيرها بالمس",
@@ -777,7 +826,9 @@
       "reason": "Arabic source article plus a faithful English edition preserving the same sections, claims, source set, medical and religious boundaries, and literary analysis; search optimization is confined to natural English title and metadata phrasing.",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/mendengar-suara-di-kepala/",
       "indonesian_title": "Mendengar Suara di Kepala: Apa Penyebabnya?",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/hearing-voices-in-head/",
+      "german_title": "Stimmen im Kopf hören: Ursachen und wann Hilfe nötig ist"
     },
     {
       "slug": "jinn-existence-quran-sunnah",
@@ -787,6 +838,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "أدلة وجود الجن في القرآن والسنة ودلالة النصوص وحدود نسبتها إلى أعراض فردية",
@@ -800,7 +852,9 @@
       "reason": "Distinct Islamic textual question, fifteen relevant sources, and explicit separation of belief, interpretation and clinical attribution.",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/apakah-jin-ada-dalil/",
       "indonesian_title": "Apakah Jin Itu Ada? Dalil Al-Qur’an dan Hadis",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/jinn-existence-quran-sunnah/",
+      "german_title": "Gibt es Dschinn? Koran, Sunna und die Frage der Besessenheit"
     },
     {
       "slug": "umm-abbas-family-fear",
@@ -1483,6 +1537,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "next_action": "hold_scope_measure_and_seek_specialist_review_after_publication_policy_allows",
@@ -1494,7 +1549,9 @@
       ],
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/takut-kerasukan-keluarga/",
       "indonesian_title": "Keluarga Mengira Seseorang Kerasukan: Cara Melindunginya",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/diagnostic-uncertainty-family-fear-coercive-authority/",
+      "german_title": "Psychische Krise in der Familie: Was tun bei Verdacht auf Besessenheit?"
     },
     {
       "slug": "teaching-names-ai-understanding",
@@ -1521,6 +1578,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "next_action": "seek_independent_safeguarding_and_clinical_review; monitor organic query fit",
@@ -1532,7 +1590,9 @@
       ],
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/penipuan-berkedok-ruqyah/",
       "indonesian_title": "Penipuan Berkedok Ruqyah: Tanda dan Cara Melindungi Pasien",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/spiritual-healing-exploitation-safeguarding/",
+      "german_title": "Ruqya und falsche Heiler: Wie erkennt man Ausbeutung?"
     },
     {
       "slug": "functional-seizures-vs-epilepsy",
@@ -1542,6 +1602,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "next_action": "retain_specialist_review_pending_measure_query_fit_after_translation",
@@ -1553,7 +1614,9 @@
       ],
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/kejang-fungsional-vs-epilepsi/",
       "indonesian_title": "Kejang Fungsional (PNES) dan Epilepsi: Apa Bedanya?",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/functional-seizures-vs-epilepsy/",
+      "german_title": "Funktionelle Anfälle oder Epilepsie? So läuft die Abklärung ab"
     },
     {
       "slug": "six-days-creation-cosmic-time",
@@ -1581,6 +1644,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "next_action": "measure_query_fit_after_translation_publication_and_seek_specialist_review",
@@ -1592,7 +1656,9 @@
       ],
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/ketindihan-melihat-sosok/",
       "indonesian_title": "Ketindihan (Sleep Paralysis): Mengapa Terasa Ada Sosok di Kamar?",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; specialist_review_pending"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; specialist_review_pending",
+      "german_url": "https://ahmedalhafiz.com/de/articles/sleep-paralysis-jathoom/",
+      "german_title": "Schlafparalyse (Jathoom): Warum scheint jemand im Zimmer zu sein?"
     },
     {
       "slug": "arabic-psychological-horror",
@@ -1601,6 +1667,8 @@
       "book_cluster": "umm-abbas",
       "languages": [
         "ar",
+        "en",
+        "de",
         "id"
       ],
       "next_action": "retain_as_literary_surface_not_medical_evidence",
@@ -1612,7 +1680,11 @@
       ],
       "indonesian_url": "https://ahmedalhafiz.com/id/guides/horor-psikologis-novel-arab/",
       "indonesian_title": "Horor Psikologis: Ciri dan Cara Memilih Novel Arab",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "english_url": "https://ahmedalhafiz.com/en/guides/arabic-psychological-horror/",
+      "english_title": "Psychological Horror in Arabic Fiction: How to Recognize It",
+      "german_url": "https://ahmedalhafiz.com/de/guides/arabic-psychological-horror/",
+      "german_title": "Psychologischer Horror in arabischen Romanen: Ein Leseguide"
     },
     {
       "slug": "fall-of-baghdad-1258-ibn-al-alqami",
@@ -1691,6 +1763,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "الفرق بين الوسواس القهري الديني وضعف الإيمان ومسارات العلاج",
@@ -1703,7 +1776,9 @@
       "reason": "Arabic source article plus a faithful English edition preserving the same sections, claims, safety boundaries, source set, and stated limits; search optimization is confined to English title and metadata phrasing.",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/waswas-ibadah-ocd/",
       "indonesian_title": "Waswas Berlebihan Saat Ibadah: OCD Agama atau Kurang Iman?",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; specialist_review_pending"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; specialist_review_pending",
+      "german_url": "https://ahmedalhafiz.com/de/articles/religious-ocd-scrupulosity/",
+      "german_title": "Religiöse Zwangsstörung: Wenn Gebet und Waschung zum Zwang werden"
     }
   ],
   "current_counts": {

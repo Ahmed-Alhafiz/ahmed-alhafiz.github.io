@@ -318,15 +318,20 @@ def validate_integration() -> None:
     item = matches[0]
     if item.get("url") != AR_URL or item.get("english_url") != EN_URL:
         fail("research-index.json: bilingual URLs mismatch")
-    if item.get("languages") != ["ar", "en", "id"] or item.get("review") != REVIEW or item.get("book") != "umm-abbas":
+    if item.get("languages") != ["ar", "en", "de", "id"] or item.get("review") != REVIEW or item.get("book") != "umm-abbas":
         fail("research-index.json: language/review/book metadata mismatch")
     id_url = "https://ahmedalhafiz.com/id/articles/takut-kerasukan-keluarga/"
     if item.get("indonesian_url") != id_url or not item.get("indonesian_title"):
         fail("research-index.json: reviewed Indonesian edition metadata mismatch")
 
+    de_url = f"https://ahmedalhafiz.com/de/articles/{SLUG}/"
+    if item.get("german_url") != de_url or not item.get("german_title"):
+        fail("research-index.json: German edition metadata mismatch")
+
     for path, url in (
         (ROOT / "articles/feed.json", AR_URL),
         (ROOT / "en/articles/feed.json", EN_URL),
+        (ROOT / "de/articles/feed.json", de_url),
     ):
         feed = load_json(path)
         found = [entry for entry in feed.get("items", []) if entry.get("url") == url]
@@ -336,7 +341,7 @@ def validate_integration() -> None:
             fail(f"{path.relative_to(ROOT)}: review/book tags missing")
 
     sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
-    for url in (AR_URL, f"{AR_URL}evidence/", EN_URL, f"{EN_URL}evidence/"):
+    for url in (AR_URL, f"{AR_URL}evidence/", EN_URL, f"{EN_URL}evidence/", de_url):
         if sitemap.count(f"<loc>{url}</loc>") != 1:
             fail(f"sitemap.xml: URL missing or duplicated: {url}")
 
@@ -347,7 +352,7 @@ def validate_integration() -> None:
         (ROOT / "en/index.html", f"/en/articles/{SLUG}/"),
         (ROOT / "books/umm-abbas/index.html", f"/articles/{SLUG}/"),
         (ROOT / "en/books/umm-abbas/index.html", f"/en/articles/{SLUG}/"),
-        (ROOT / "de/books/umm-abbas/index.html", f"/en/articles/{SLUG}/"),
+        (ROOT / "de/books/umm-abbas/index.html", f"/de/articles/{SLUG}/"),
         (ROOT / "research-status/index.html", f"/articles/{SLUG}/"),
         (ROOT / "en/research-status/index.html", f"/en/articles/{SLUG}/"),
     ):
@@ -373,7 +378,7 @@ def main() -> None:
     validate_citations()
     validate_integration()
     print(
-        "Dossier 11 integrity passed: two substantive editions, two evidence pages, "
+        "Dossier 11 integrity passed: four registered editions, two evidence pages, "
         "14 reciprocal claims, 19 sources, four accessible figures, two 1200×630 cards, "
         "portable citations, explicit safety/review boundaries, and full discovery integration."
     )

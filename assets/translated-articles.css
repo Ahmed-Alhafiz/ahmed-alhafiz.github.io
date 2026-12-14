@@ -1,0 +1,26 @@
+/* Translated research pages must remain readable at narrow widths,
+   including long source labels and German compound words. */
+.article-head .wrap,
+.article-shell,
+.article-shell > *,
+.article-body,
+.article-aside,
+.article-body .related-work > * {
+  min-inline-size: 0;
+}
+.article-head .wrap,
+.article-body,
+.article-aside .toc {
+  overflow-wrap: anywhere;
+}
+.article-body .table-scroll {
+  max-inline-size: 100%;
+  overflow-x: auto;
+}
+.article-body pre {
+  max-inline-size: 100%;
+  overflow-x: auto;
+}
+.article-body img {
+  max-inline-size: 100%;
+}

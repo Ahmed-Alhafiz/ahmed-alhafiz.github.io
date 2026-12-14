@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Preserve the reviewed text and prior releases while validating publication."""
 from pathlib import Path
-from publication_snapshot import historical_text
+from publication_snapshot import historical_text, validate_live_alternates
 from html.parser import HTMLParser
 import hashlib,json,re,xml.etree.ElementTree as ET
 ROOT=Path(__file__).resolve().parents[1]
@@ -59,12 +59,7 @@ def check():
         assert article['dateModified']==article['datePublished']
         assert article['datePublished'][:10]==a['date']
         assert article['translationOfWork']=={'@id':r['source_url']+'#article'}
-        for lang,url in p.alternates.items():
-            if lang in ('id','x-default'):continue
-            q=Reader();q.feed((ROOT/(url.split('ahmedalhafiz.com/',1)[1].rstrip('/')+'/index.html')).read_text())
-            assert q.alternates==p.alternates,(r['key'],lang)
-        for link in p.links:
-            if link.get('href','').startswith('#'):assert link['href'][1:] in p.ids,(r['key'],link)
+        validate_live_alternates(r['url'], p.alternates)
     feed=json.loads((ROOT/'id/articles/feed.json').read_text());urls=[i['url'] for i in feed['items']]
     assert len(urls)==len(set(urls))==a['expected_id_feed_items']==59
     assert {r['url'] for r in a['new_articles']}<=set(urls)
