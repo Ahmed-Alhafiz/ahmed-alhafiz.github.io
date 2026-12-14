@@ -31,7 +31,7 @@ COPY = {
         "read": "اقرأ المقال", "guide": "اقرأ الدليل", "updated": "تحديث", "article": "مقال وبحث", "guide_type": "دليل أدبي", "review": "مراجعة اختصاصية خارجية: لم تتم بعد", "status": "حالة الأبحاث والمراجعة", "note": "الكتاب يفتح السؤال؛ والمصادر المستقلة تسند البحث. اطّلع على حالة المراجعة وحدود كل مادة داخل صفحتها.",
         "availability": "النسخ المتاحة", "edition_note": "المقالات غير المترجمة تظهر في نسختها العربية فقط.", "hub_links": [("en", "الأبحاث بالإنجليزية"), ("de", "الأبحاث بالألمانية")],
         "topics": {"cosmos": ("الكون والقرآن", "الرتق والفتق والانفجار العظيم، وأيام الخلق، والمادة والطاقة."), "mind": ("الإنسان والذكاء والحياة", "الأسماء والمفاهيم والوعي، من تعلم الإنسان إلى سؤال الآلة."), "history": ("الحضارة والتاريخ", "الماء والمؤسسات والآثار: قراءة ما تقوله الوثائق وما يبقى مختلفًا عليه."), "psychology": ("النفس والمجتمع", "الأعراض والتفسير والخوف واليقين، مع احترام حدود التشخيص والسلامة."), "literature": ("القراءة والأدب", "مسار إلى العوالم الروائية وأسئلة القراءة.")},
-        "languages": {"ar": "العربية", "en": "الإنجليزية", "de": "الألمانية"},
+        "languages": {"ar": "العربية", "en": "الإنجليزية", "de": "الألمانية", "id": "الإندونيسية"},
     },
     "en": {
         "kicker": "Research by Ahmed Alhafiz", "title": "Questions, evidence, and the limits of knowledge",
@@ -40,7 +40,7 @@ COPY = {
         "read": "Read the article", "guide": "Read the guide", "updated": "Updated", "article": "Article and research", "guide_type": "Literary guide", "review": "Independent specialist review: not completed. These articles are not peer-reviewed.", "status": "Research and review status", "note": "The books open the questions; independent sources support the research. Each article states its review status and the limits of its claims.",
         "availability": "Available editions", "edition_note": "This page lists the published English editions. Further articles are available in Arabic; an Arabic link does not imply an English translation.", "hub_links": [("ar", "Browse all research in Arabic"), ("de", "Research in German")],
         "topics": {"cosmos": ("Cosmos and the Qur’an", "Cosmic origins, interpretation, and the boundaries of scientific comparison."), "mind": ("Mind, intelligence, and life", "Language, understanding, and the questions raised by human and machine intelligence."), "history": ("Civilization and history", "Water, institutions, and historical events through their sources."), "psychology": ("Psychology and society", "Symptoms, interpretation, fear, and group certainty; diagnosis and safeguarding remain distinct."), "literature": ("Reading and literature", "Paths into the books and the questions they raise.")},
-        "languages": {"ar": "Arabic", "en": "English", "de": "German"},
+        "languages": {"ar": "Arabic", "en": "English", "de": "German", "id": "Indonesian"},
     },
     "de": {
         "kicker": "Forschung von Ahmed Alhafiz", "title": "Fragen, Belege und die Grenzen des Wissens",
@@ -49,7 +49,7 @@ COPY = {
         "read": "Beitrag lesen", "guide": "Leitfaden lesen", "updated": "Aktualisiert", "article": "Beitrag und Forschung", "guide_type": "Literarischer Leitfaden", "review": "Unabhängige fachliche Prüfung: noch nicht abgeschlossen", "status": "Forschungs- und Prüfstatus", "note": "Die Bücher werfen Fragen auf; unabhängige Quellen stützen die Forschung. Jeder Beitrag nennt seinen Prüfstatus und die Grenzen seiner Aussagen.",
         "availability": "Verfügbare Sprachfassungen", "edition_note": "Hier finden Sie die veröffentlichten deutschen Fassungen. Weitere Beiträge sind auf Arabisch oder Englisch verfügbar; sie werden nicht als deutsche Übersetzungen ausgegeben.", "hub_links": [("ar", "Alle Beiträge auf Arabisch"), ("en", "Forschung auf Englisch")],
         "topics": {"cosmos": ("Kosmos und Koran", "Kosmische Ursprünge, Auslegung und Grenzen wissenschaftlicher Vergleiche."), "mind": ("Mensch, Intelligenz und Leben", "Sprache, Verständnis und die Fragen menschlicher und künstlicher Intelligenz."), "history": ("Zivilisation und Geschichte", "Wasser, Institutionen und historische Ereignisse im Licht der Quellen."), "psychology": ("Psychologie und Gesellschaft", "Symptome, Deutung, Angst und Gruppengewissheit; Diagnose und Schutz bleiben getrennt."), "literature": ("Lesen und Literatur", "Wege in die Bücher und ihre Fragen.")},
-        "languages": {"ar": "Arabisch", "en": "Englisch", "de": "Deutsch"},
+        "languages": {"ar": "Arabisch", "en": "Englisch", "de": "Deutsch", "id": "Indonesisch"},
     },
 }
 

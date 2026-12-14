@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Protect the sixth edition, evidence table, uncertainties and prior languages."""
 from pathlib import Path
-from publication_snapshot import historical_text
+from publication_snapshot import historical_text, validate_live_alternates
 from html.parser import HTMLParser
 import hashlib,json,re,xml.etree.ElementTree as ET
 from indonesian_ratq_integrity import Content
@@ -38,7 +38,9 @@ def main():
     page=Page();page.feed(text);assert page.canonical==[URL] and len(page.ids)==len(set(page.ids))
     for n in page.links:
         if n.get('href','').startswith('#'):assert n['href'][1:] in page.ids
-    assert set(page.alternates)=={'ar','en','id','x-default'} and page.alternates['id']==URL
+    historical=Page();historical.feed(historical_text(ROOT / (ROUTE.lstrip('/')+'index.html')))
+    assert set(historical.alternates)=={'ar','en','id','x-default'} and historical.alternates['id']==URL
+    validate_live_alternates(URL, historical.alternates)
     for x in audit['unchanged_original_mains']:
         other=Page();other.feed((ROOT/x['path']).read_text());assert other.alternates==page.alternates
         assert any(n.get('hreflang')=='id' and n.get('href')==URL for n in other.links)

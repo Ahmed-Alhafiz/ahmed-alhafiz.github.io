@@ -1033,6 +1033,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "review": "author_review_complete_external_review_pending",
@@ -1049,7 +1050,9 @@
       "english_url": "https://ahmedalhafiz.com/en/articles/writing-changed-human-history/",
       "english_title": "Why Writing Changed Human History",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/sejarah-penemuan-tulisan/",
-      "indonesian_title": "Mengapa Tulisan Mengubah Sejarah Manusia?"
+      "indonesian_title": "Mengapa Tulisan Mengubah Sejarah Manusia?",
+      "german_url": "https://ahmedalhafiz.com/de/articles/writing-changed-human-history/",
+      "german_title": "Die Erfindung der Schrift: Was Tontafeln veränderten"
     },
     {
       "slug": "injustice-fall-of-states-quran-history",
@@ -1116,6 +1119,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "review": "author_review_complete_external_review_pending",
@@ -1132,7 +1136,9 @@
       "english_title": "How Old Is the Universe? Why 13.8 Billion Years",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/usia-alam-semesta-13-8-miliar-tahun/",
       "indonesian_title": "Berapa Umur Alam Semesta? Mengapa 13,8 Miliar Tahun?",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/age-of-universe-13-8-billion-years/",
+      "german_title": "Wie alt ist das Universum? Woher die 13,8 Milliarden Jahre kommen"
     },
     {
       "slug": "adam-all-languages-origin-language",
@@ -1289,6 +1295,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "review": "author_review_complete_external_review_pending",
@@ -1304,7 +1311,9 @@
       "english_title": "How Was Khufu’s Great Pyramid Built? What Merer’s Diary Actually Reveals",
       "english_url": "https://ahmedalhafiz.com/en/articles/how-khufu-pyramid-built-merer-diary/",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/piramida-khufu-dibangun-catatan-merer/",
-      "indonesian_title": "Bagaimana Piramida Khufu Dibangun? Bukti dari Catatan Merer"
+      "indonesian_title": "Bagaimana Piramida Khufu Dibangun? Bukti dari Catatan Merer",
+      "german_url": "https://ahmedalhafiz.com/de/articles/how-khufu-pyramid-built-merer-diary/",
+      "german_title": "Wie wurde die Cheops-Pyramide gebaut? Was Merers Tagebuch belegt"
     },
     {
       "slug": "green-tree-fire-photosynthesis",
