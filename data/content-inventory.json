@@ -29,6 +29,23 @@
   },
   "items": [
     {
+      "slug": "gog-magog-dhul-qarnayn-wall",
+      "url": "https://ahmedalhafiz.com/articles/gog-magog-dhul-qarnayn-wall/",
+      "class": "supporting_brief",
+      "book_cluster": "juhayman",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "هوية يأجوج ومأجوج وموقع ردم ذي القرنين وأدلة خروجهما",
+      "does_not_target": [
+        "ترتيب علامات الساعة الكبرى",
+        "صفات المسيح الدجال",
+        "سيرة ذي القرنين العامة"
+      ],
+      "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
+      "reason": "Distinct reader question; approved full Arabic article with public PDF matching approved reading pages; internal SEO appendix excluded."
+    },
+    {
       "slug": "who-is-the-dajjal",
       "url": "https://ahmedalhafiz.com/articles/who-is-the-dajjal/",
       "class": "supporting_brief",
@@ -1675,7 +1692,7 @@
   "current_counts": {
     "pillar": 4,
     "pillar_candidate": 0,
-    "supporting_brief": 72,
+    "supporting_brief": 73,
     "literary_guide": 2,
     "hold_for_review": 0
   }

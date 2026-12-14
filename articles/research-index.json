@@ -11,6 +11,19 @@
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
     {
+      "slug": "gog-magog-dhul-qarnayn-wall",
+      "title": "من هم يأجوج ومأجوج؟ أين يوجد سد ذي القرنين ومتى يخرجون؟",
+      "summary": "من هم يأجوج ومأجوج؟ تحقيق في القرآن والسنة وموقع سد ذي القرنين، وحقيقة سور الصين والقوقاز وما تستطيع الأقمار الصناعية إثباته.",
+      "type": "تحقيق ديني وتاريخي وعلمي",
+      "version": "2.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "author_review_complete_external_review_pending",
+      "book": "juhayman",
+      "url": "https://ahmedalhafiz.com/articles/gog-magog-dhul-qarnayn-wall/"
+    },
+    {
       "slug": "who-is-the-dajjal",
       "title": "من هو المسيح الدجال؟ صفاته وحديث الجساسة وحقيقة ابن صياد",
       "summary": "من هو المسيح الدجال في الإسلام؟ تعرف إلى صفاته في الأحاديث الصحيحة، وحديث الجساسة، والخلاف في ابن صياد، وحدود تعيينه في عصرنا.",
