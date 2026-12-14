@@ -29,6 +29,23 @@
   },
   "items": [
     {
+      "slug": "ibn-taymiyya",
+      "url": "https://ahmedalhafiz.com/articles/ibn-taymiyya/",
+      "class": "supporting_brief",
+      "book_cluster": "kitab-al-kutub",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "سيرة ابن تيمية وأسباب سجنه وأهم كتبه ومنهجه العقلي والفقهي",
+      "does_not_target": [
+        "معركة شقحب وفتوى الإفطار في رمضان",
+        "إسلام المغول",
+        "سيرة العز بن عبد السلام"
+      ],
+      "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
+      "reason": "Distinct reader question; approved full Arabic article with public PDF matching approved reading pages; internal SEO appendix excluded."
+    },
+    {
       "slug": "izz-ibn-abd-al-salam",
       "url": "https://ahmedalhafiz.com/articles/izz-ibn-abd-al-salam/",
       "class": "supporting_brief",
@@ -1658,7 +1675,7 @@
   "current_counts": {
     "pillar": 4,
     "pillar_candidate": 0,
-    "supporting_brief": 71,
+    "supporting_brief": 72,
     "literary_guide": 2,
     "hold_for_review": 0
   }

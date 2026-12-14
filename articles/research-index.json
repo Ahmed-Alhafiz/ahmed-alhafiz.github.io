@@ -11,6 +11,19 @@
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
     {
+      "slug": "ibn-taymiyya",
+      "title": "من هو ابن تيمية؟ لماذا سُجن وما أهم كتبه؟",
+      "summary": "تعرف إلى سيرة ابن تيمية وأسباب سجنه في مصر ودمشق، وحقيقة محاكماته، ومنهجه في العقل والنقل والاجتهاد، وأهم كتبه.",
+      "type": "تحقيق تاريخي وعقدي وفقهي وفلسفي",
+      "version": "2.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "author_review_complete_external_review_pending",
+      "book": "kitab-al-kutub",
+      "url": "https://ahmedalhafiz.com/articles/ibn-taymiyya/"
+    },
+    {
       "slug": "izz-ibn-abd-al-salam",
       "title": "العز بن عبد السلام: هل باع الملوك حقًا؟ ولماذا لُقّب بسلطان العلماء؟",
       "summary": "من هو العز بن عبد السلام؟ تحقيق قصة بيع الملوك والأمراء، وفتواه في تمويل الدفاع، وفقه المصلحة والمال العام في عصر سقوط بغداد.",
