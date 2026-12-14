@@ -6,6 +6,46 @@
   "language": "ar",
   "items": [
     {
+      "id": "https://ahmedalhafiz.com/articles/who-were-the-mamluks/",
+      "url": "https://ahmedalhafiz.com/articles/who-were-the-mamluks/",
+      "title": "من هم المماليك؟ أصلهم وكيف حكموا مصر والشام",
+      "summary": "من هم المماليك وما أصلهم؟ كيف انتقلوا من الرق إلى السلطنة، وما الفرق بين البحرية والبرجية، ولماذا سقطت دولتهم؟ تحقيق تاريخي بنقود ووثائق أصلية.",
+      "content_text": "من هم المماليك وما أصلهم؟ كيف انتقلوا من الرق إلى السلطنة، وما الفرق بين البحرية والبرجية، ولماذا سقطت دولتهم؟ تحقيق تاريخي بنقود ووثائق أصلية.",
+      "date_published": "2026-12-14T01:54:31+01:00",
+      "date_modified": "2026-12-14T01:54:31+01:00",
+      "tags": [
+        "author_review_complete_external_review_pending",
+        "kitab-al-kutub"
+      ],
+      "attachments": [
+        {
+          "url": "https://ahmedalhafiz.com/articles/who-were-the-mamluks/article.pdf",
+          "mime_type": "application/pdf",
+          "size_in_bytes": 137602
+        }
+      ]
+    },
+    {
+      "id": "https://ahmedalhafiz.com/articles/ibn-taymiyya/",
+      "url": "https://ahmedalhafiz.com/articles/ibn-taymiyya/",
+      "title": "من هو ابن تيمية؟ لماذا سُجن وما أهم كتبه؟",
+      "summary": "تعرف إلى سيرة ابن تيمية وأسباب سجنه في مصر ودمشق، وحقيقة محاكماته، ومنهجه في العقل والنقل والاجتهاد، وأهم كتبه.",
+      "content_text": "تعرف إلى سيرة ابن تيمية وأسباب سجنه في مصر ودمشق، وحقيقة محاكماته، ومنهجه في العقل والنقل والاجتهاد، وأهم كتبه.",
+      "date_published": "2026-12-14T01:54:31+01:00",
+      "date_modified": "2026-12-14T01:54:31+01:00",
+      "tags": [
+        "author_review_complete_external_review_pending",
+        "kitab-al-kutub"
+      ],
+      "attachments": [
+        {
+          "url": "https://ahmedalhafiz.com/articles/ibn-taymiyya/article.pdf",
+          "mime_type": "application/pdf",
+          "size_in_bytes": 133275
+        }
+      ]
+    },
+    {
       "id": "https://ahmedalhafiz.com/articles/gog-magog-dhul-qarnayn-wall/",
       "url": "https://ahmedalhafiz.com/articles/gog-magog-dhul-qarnayn-wall/",
       "title": "من هم يأجوج ومأجوج؟ أين يوجد سد ذي القرنين ومتى يخرجون؟",
