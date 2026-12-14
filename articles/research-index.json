@@ -11,6 +11,32 @@
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
     {
+      "slug": "who-were-the-mamluks",
+      "title": "من هم المماليك؟ أصلهم وكيف حكموا مصر والشام",
+      "summary": "من هم المماليك وما أصلهم؟ كيف انتقلوا من الرق إلى السلطنة، وما الفرق بين البحرية والبرجية، ولماذا سقطت دولتهم؟ تحقيق تاريخي بنقود ووثائق أصلية.",
+      "type": "تحقيق تاريخي وسياسي واقتصادي وفقهي",
+      "version": "2.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "author_review_complete_external_review_pending",
+      "book": "kitab-al-kutub",
+      "url": "https://ahmedalhafiz.com/articles/who-were-the-mamluks/"
+    },
+    {
+      "slug": "ibn-taymiyya",
+      "title": "من هو ابن تيمية؟ لماذا سُجن وما أهم كتبه؟",
+      "summary": "تعرف إلى سيرة ابن تيمية وأسباب سجنه في مصر ودمشق، وحقيقة محاكماته، ومنهجه في العقل والنقل والاجتهاد، وأهم كتبه.",
+      "type": "تحقيق تاريخي وعقدي وفقهي وفلسفي",
+      "version": "2.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "author_review_complete_external_review_pending",
+      "book": "kitab-al-kutub",
+      "url": "https://ahmedalhafiz.com/articles/ibn-taymiyya/"
+    },
+    {
       "slug": "gog-magog-dhul-qarnayn-wall",
       "title": "من هم يأجوج ومأجوج؟ أين يوجد سد ذي القرنين ومتى يخرجون؟",
       "summary": "من هم يأجوج ومأجوج؟ تحقيق في القرآن والسنة وموقع سد ذي القرنين، وحقيقة سور الصين والقوقاز وما تستطيع الأقمار الصناعية إثباته.",
