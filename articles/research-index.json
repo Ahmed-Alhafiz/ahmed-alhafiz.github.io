@@ -11,6 +11,19 @@
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
     {
+      "slug": "duhayma-fitna-hadith",
+      "title": "فتنة الدهيماء: هل نحن فيها؟ وما صحة حديث الأحلاس والسراء؟",
+      "summary": "تحقيق في معنى فتنة الدهيماء والأحلاس والسراء، وخلاف المحدثين في ثبوت حديث ابن عمر، وحدود تنزيل أخبار الفتن على واقعنا.",
+      "type": "تحقيق حديثي وفلسفي ونفسي",
+      "version": "2.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "author_review_complete_external_review_pending",
+      "book": "juhayman",
+      "url": "https://ahmedalhafiz.com/articles/duhayma-fitna-hadith/"
+    },
+    {
       "slug": "who-is-the-sufyani",
       "title": "من هو السفياني؟ صفاته وصحة أحاديثه عند السنة والشيعة",
       "summary": "من هو السفياني؟ بحث في اسمه وصفاته وخروجه في رجب، وصحة حديثه عند السنة والشيعة، والفرق بينه وبين أحاديث الخسف الصحيحة.",
