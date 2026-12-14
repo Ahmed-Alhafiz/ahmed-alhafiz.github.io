@@ -29,6 +29,23 @@
   },
   "items": [
     {
+      "slug": "who-is-the-dajjal",
+      "url": "https://ahmedalhafiz.com/articles/who-is-the-dajjal/",
+      "class": "supporting_brief",
+      "book_cluster": "juhayman",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "هوية المسيح الدجال وصفاته وحديث الجساسة وابن صياد",
+      "does_not_target": [
+        "ترتيب علامات الساعة الكبرى",
+        "صفات المهدي المنتظر",
+        "التكفير في الإسلام"
+      ],
+      "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
+      "reason": "Distinct reader question; approved full Arabic article with public PDF matching approved reading pages; internal SEO appendix excluded."
+    },
+    {
       "slug": "major-signs-of-the-hour-in-order",
       "url": "https://ahmedalhafiz.com/articles/major-signs-of-the-hour-in-order/",
       "class": "supporting_brief",
@@ -1623,7 +1640,7 @@
   "current_counts": {
     "pillar": 4,
     "pillar_candidate": 0,
-    "supporting_brief": 69,
+    "supporting_brief": 70,
     "literary_guide": 2,
     "hold_for_review": 0
   }
