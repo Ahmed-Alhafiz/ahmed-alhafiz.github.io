@@ -887,6 +887,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "هل للذكاء الاصطناعي روح أو تكليف وما الفرق بين الذكاء والفهم والوعي والمسؤولية",
@@ -900,7 +901,9 @@
       "english_url": "https://ahmedalhafiz.com/en/articles/ai-soul-consciousness-understanding-taklif/",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/ai-ruh-kesadaran-taklif/",
       "indonesian_title": "Apakah AI Punya Ruh? Taklif dan Tanggung Jawab Manusia",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/ai-soul-consciousness-understanding-taklif/",
+      "german_title": "Hat KI eine Seele? Bewusstsein und Verantwortung im Islam"
     },
     {
       "slug": "difference-light-nur-quran-sun-moon",
@@ -910,6 +913,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "ما الفرق بين الضوء والنور في القرآن من ضياء الشمس ونور القمر إلى الهداية",
@@ -923,7 +927,9 @@
       "english_url": "https://ahmedalhafiz.com/en/articles/difference-light-nur-quran-sun-moon/",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/matahari-dhiya-bulan-nur/",
       "indonesian_title": "Perbedaan Dhiya dan Nur: Matahari dan Bulan dalam Al-Qur’an",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/difference-light-nur-quran-sun-moon/",
+      "german_title": "Licht im Koran: Was unterscheidet den Glanz der Sonne vom Licht des Mondes?"
     },
     {
       "slug": "how-concepts-form-adam-names-scientific-models",
@@ -933,6 +939,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "كيف تتكون المفاهيم من الاسم إلى النموذج العلمي وما صلة تعليم آدم الأسماء بذلك",
@@ -946,7 +953,9 @@
       "english_url": "https://ahmedalhafiz.com/en/articles/how-concepts-form-adam-names-scientific-models/",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/bagaimana-konsep-terbentuk/",
       "indonesian_title": "Bagaimana Konsep Terbentuk? Nama, Bahasa, dan Ilmu",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/how-concepts-form-adam-names-scientific-models/",
+      "german_title": "Wie entstehen Begriffe? Vom ersten Namen zum wissenschaftlichen Modell"
     },
     {
       "slug": "mesopotamia-irrigation-soil-salinity-collapse",
@@ -956,6 +965,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "هل أسقطت ملوحة التربة حضارة بلاد الرافدين وما الذي يثبته الدليل الأثري والعلمي",
@@ -969,7 +979,9 @@
       "english_url": "https://ahmedalhafiz.com/en/articles/mesopotamia-irrigation-soil-salinity-collapse/",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/mesopotamia-irigasi-salinitas/",
       "indonesian_title": "Benarkah Garam Meruntuhkan Peradaban Mesopotamia?",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/mesopotamia-irrigation-soil-salinity-collapse/",
+      "german_title": "Brachte Bodenversalzung Mesopotamien zu Fall?"
     },
     {
       "slug": "nile-ancient-egypt-flood-calendar-state",
@@ -979,6 +991,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "كيف صنع النيل حضارة مصر القديمة وما معنى افتخار فرعون بالأنهار في سورة الزخرف",
@@ -992,7 +1005,9 @@
       "english_url": "https://ahmedalhafiz.com/en/articles/nile-ancient-egypt-flood-calendar-state/",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/sungai-nil-mesir-kuno/",
       "indonesian_title": "Peran Sungai Nil dalam Peradaban Mesir Kuno",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/nile-ancient-egypt-flood-calendar-state/",
+      "german_title": "Der Nil im alten Ägypten: Wie die Flut das Leben prägte"
     },
     {
       "slug": "quran-day-thousand-fifty-thousand-years-relativity",
@@ -1002,6 +1017,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "تفسير يوم كألف سنة وخمسين ألف سنة وهل يتعارض القرآن أو يتنبأ بالنسبية",
@@ -1015,7 +1031,9 @@
       "english_url": "https://ahmedalhafiz.com/en/articles/quran-day-thousand-fifty-thousand-years-relativity/",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/satu-hari-seribu-lima-puluh-ribu-tahun/",
       "indonesian_title": "1.000 atau 50.000 Tahun? Makna Sehari dalam Al-Qur’an",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/quran-day-thousand-fifty-thousand-years-relativity/",
+      "german_title": "Tausend oder fünfzigtausend Jahre? Was der Koran mit „Tag“ meint"
     },
     {
       "slug": "before-big-bang-science-limits",
@@ -1025,6 +1043,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "ماذا كان قبل الانفجار العظيم وبداية الزمن وحدود النماذج الكونية",
@@ -1037,7 +1056,9 @@
       "reason": "Arabic source article plus a faithful English edition preserving the same sections, claims, source set, scientific and theological boundaries, and stated limits; search optimization is confined to natural English title and metadata phrasing.",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/sebelum-big-bang/",
       "indonesian_title": "Apa yang Ada Sebelum Big Bang? Batas Pengetahuan Sains",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/before-big-bang-science-limits/",
+      "german_title": "Was war vor dem Urknall? Was die Physik weiß und wo sie an Grenzen stößt"
     },
     {
       "slug": "writing-changed-human-history",
@@ -1073,6 +1094,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "الظلم وسقوط الدول وأسباب انهيار الدول",
@@ -1086,7 +1108,9 @@
       "english_url": "https://ahmedalhafiz.com/en/articles/injustice-fall-of-states-quran-history/",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/kezaliman-dan-keruntuhan-negara/",
       "indonesian_title": "Mengapa Negara Runtuh? Peran Kezaliman dan Korupsi",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/injustice-fall-of-states-quran-history/",
+      "german_title": "Kann Ungerechtigkeit Staaten zu Fall bringen? Koran und Geschichte"
     },
     {
       "slug": "dna-code-genetic-information",
@@ -1096,6 +1120,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "هل DNA شيفرة ومعنى المعلومات الوراثية وكيف تعمل الخلية",
@@ -1109,7 +1134,9 @@
       "english_url": "https://ahmedalhafiz.com/en/articles/dna-code-genetic-information/",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/kode-genetik-dna/",
       "indonesian_title": "Kode Genetik: Bagaimana Sel Membaca Informasi DNA?",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/dna-code-genetic-information/",
+      "german_title": "Ist DNA ein Code? So funktioniert der genetische Code"
     },
     {
       "slug": "age-of-universe-13-8-billion-years",
@@ -1145,6 +1172,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "هل علم الله آدم جميع اللغات وما معنى وعلم آدم الأسماء كلها",
@@ -1158,7 +1186,9 @@
       "english_url": "https://ahmedalhafiz.com/en/articles/adam-all-languages-origin-language/",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/bahasa-nabi-adam/",
       "indonesian_title": "Bahasa Apa yang Digunakan Nabi Adam? Tafsir Al-Baqarah 31",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/adam-all-languages-origin-language/",
+      "german_title": "Lehrte Gott Adam alle Sprachen? Was im Koran über die Namen steht"
     },
     {
       "slug": "turing-test-ai-consciousness",
@@ -1168,6 +1198,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "هل اختبار تورنغ يثبت أن الذكاء الاصطناعي واعٍ وهل النموذج اللغوي يفهم",
@@ -1180,7 +1211,9 @@
       "reason": "A distinct AI-and-consciousness question tied to the book's discussion of Turing, language, intention, and human responsibility, with explicit separation between behavioural performance and subjective experience.",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/tes-turing-dan-kesadaran-ai/",
       "indonesian_title": "Apa Itu Tes Turing? Mengapa Tidak Membuktikan AI Sadar?",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/turing-test-ai-consciousness/",
+      "german_title": "Beweist der Turing-Test, dass KI Bewusstsein hat?"
     },
     {
       "slug": "river-civilizations-water-state",
@@ -1190,6 +1223,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "لماذا قامت الحضارات القديمة حول الأنهار وكيف تحول الماء والفائض إلى مدينة ودولة",
@@ -1203,7 +1237,9 @@
       "english_url": "https://ahmedalhafiz.com/en/articles/river-civilizations-water-state/",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/peradaban-kuno-dekat-sungai/",
       "indonesian_title": "Mengapa Peradaban Kuno Tumbuh di Dekat Sungai?",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/river-civilizations-water-state/",
+      "german_title": "Warum entstanden frühe Hochkulturen an Flüssen?"
     },
     {
       "slug": "universe-expansion-wa-inna-lamusiun",
@@ -1213,6 +1249,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "هل الكون يتمدد وما معنى وإنا لموسعون في التفسير وعلم الفلك وعلاقته بكتاب قل سيروا في الأرض",
@@ -1226,7 +1263,9 @@
       "english_url": "https://ahmedalhafiz.com/en/articles/universe-expansion-wa-inna-lamusiun/",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/alam-semesta-mengembang-al-quran/",
       "indonesian_title": "Alam Semesta Mengembang: Bukti dan Makna Adz-Dzariyat 47",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/universe-expansion-wa-inna-lamusiun/",
+      "german_title": "Woher wissen wir, dass sich das Universum ausdehnt? Rotverschiebung und Koran 51:47"
     },
     {
       "slug": "madain-salih-thamud-nabataean-tombs",
@@ -1236,6 +1275,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "هل مدائن صالح هي ديار ثمود وهل القصر الفريد من بيوتهم",
@@ -1249,7 +1289,9 @@
       "english_url": "https://ahmedalhafiz.com/en/articles/madain-salih-thamud-nabataean-tombs/",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/madain-saleh-tsamud-nabatea/",
       "indonesian_title": "Madain Saleh: Rumah Tsamud atau Makam Nabatea?",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/madain-salih-thamud-nabataean-tombs/",
+      "german_title": "Hegra (Madain Salih): Nabatäergräber oder Häuser der Thamud?"
     },
     {
       "slug": "how-khufu-pyramid-built-merer-diary",
@@ -1284,6 +1326,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "معنى من الشجر الأخضر نارًا وعلاقتها بالبناء الضوئي والطاقة",
@@ -1296,7 +1339,9 @@
       "reason": "A distinct tafsir-and-science question with explicit boundaries between resurrection context, classical interpretation, and modern plant-energy explanations.",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/api-pohon-hijau-yasin-80/",
       "indonesian_title": "Api dari Pohon Hijau: Tafsir Yasin 80 dan Fotosintesis",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/green-tree-fire-photosynthesis/",
+      "german_title": "Feuer aus grünem Holz: Was meint der Koran in Yā-Sīn 36:80?"
     },
     {
       "slug": "anzalna-iron-meteorites",
@@ -1306,6 +1351,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "معنى وأنزلنا الحديد وعلاقة الحديد بالنيازك والأصل النجمي",
@@ -1319,7 +1365,9 @@
       "english_url": "https://ahmedalhafiz.com/en/articles/anzalna-iron-meteorites/",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/besi-diturunkan-dari-langit/",
       "indonesian_title": "Besi Diturunkan dari Langit? Tafsir Al-Hadid Ayat 25",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/anzalna-iron-meteorites/",
+      "german_title": "„Wir sandten das Eisen herab“: Meint der Koran Meteoriten?"
     },
     {
       "slug": "marib-dam-sayl-al-arim",
@@ -1329,6 +1377,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "سد مأرب وسيل العرم بين القرآن والتفسير والآثار",
@@ -1342,7 +1391,9 @@
       "english_url": "https://ahmedalhafiz.com/en/articles/marib-dam-sayl-al-arim/",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/bendungan-marib-banjir-arim/",
       "indonesian_title": "Bendungan Ma’rib: Sejarah Keruntuhan dan Banjir Arim",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/marib-dam-sayl-al-arim/",
+      "german_title": "Der Damm von Marib: Was sagen Koran und Archäologie?"
     },
     {
       "slug": "quran-science-method-evidence",
@@ -1352,6 +1403,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "الإعجاز العلمي في القرآن: كيف نميّز بين دلالة الآية والنظرية العلمية؟",
@@ -1365,7 +1417,9 @@
       "english_url": "https://ahmedalhafiz.com/en/articles/quran-science-method-evidence/",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/mukjizat-ilmiah-al-quran-bukti-dan-tafsir/",
       "indonesian_title": "Mukjizat Ilmiah Al-Qur’an: Bagaimana Menilai Buktinya?",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/quran-science-method-evidence/",
+      "german_title": "Koran und Wissenschaft: Was zählt als „wissenschaftliches Wunder“?"
     },
     {
       "slug": "human-embryo-quran-stages",
@@ -1375,6 +1429,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "مراحل خلق الجنين في القرآن: قراءة علمية بلا مبالغة",
@@ -1388,7 +1443,9 @@
       "english_url": "https://ahmedalhafiz.com/en/articles/human-embryo-quran-stages/",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/tahapan-janin-dalam-al-quran/",
       "indonesian_title": "Tahapan Perkembangan Janin dalam Al-Qur’an dan Sains",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/human-embryo-quran-stages/",
+      "german_title": "Wie entwickelt sich ein Embryo? Embryologie und Koran im Vergleich"
     },
     {
       "slug": "brain-consciousness-spirit-limits",
@@ -1398,6 +1455,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "الدماغ والوعي والروح: ماذا يفسر علم الأعصاب وما الذي يبقى خارج القياس؟",
@@ -1411,7 +1469,9 @@
       "english_url": "https://ahmedalhafiz.com/en/articles/brain-consciousness-spirit-limits/",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/otak-dan-kesadaran/",
       "indonesian_title": "Otak dan Kesadaran: Apa Kata Sains tentang Ruh?",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/brain-consciousness-spirit-limits/",
+      "german_title": "Wo sitzt das Bewusstsein? Was Narkose und Hirnforschung zeigen"
     },
     {
       "slug": "water-life-molecular-properties",
@@ -1421,6 +1481,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "لماذا الماء أساس الحياة؟ معنى الآية ودور الماء في الخلية",
@@ -1434,7 +1495,9 @@
       "english_url": "https://ahmedalhafiz.com/en/articles/water-life-molecular-properties/",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/air-penting-bagi-kehidupan/",
       "indonesian_title": "Mengapa Air Penting bagi Kehidupan? Dari Molekul ke Sel",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/water-life-molecular-properties/",
+      "german_title": "Warum ist Wasser die Grundlage des Lebens?"
     },
     {
       "slug": "iron-fire-light-matter-energy",
@@ -1444,6 +1507,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "الحديد والنار والنور: من مادة الكون إلى أمانة الحضارة",
@@ -1457,7 +1521,9 @@
       "english_url": "https://ahmedalhafiz.com/en/articles/iron-fire-light-matter-energy/",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/besi-api-cahaya-al-quran/",
       "indonesian_title": "Besi, Api, dan Cahaya: Materi dan Energi dalam Peradaban",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/iron-fire-light-matter-energy/",
+      "german_title": "Wie entsteht Eisen in Sternen? Was Feuer und Sonnenlicht damit verbindet"
     },
     {
       "slug": "civilization-knowledge-justice-collapse",
@@ -1467,6 +1533,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "primary_intent": "لماذا تنهار الحضارات؟ الماء والسلطة والعدل في سنن العمران",
@@ -1480,7 +1547,9 @@
       "english_url": "https://ahmedalhafiz.com/en/articles/civilization-knowledge-justice-collapse/",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/mengapa-peradaban-runtuh/",
       "indonesian_title": "Mengapa Peradaban Runtuh? Iklim, Perang, dan Kekuasaan",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/civilization-knowledge-justice-collapse/",
+      "german_title": "Warum gehen Zivilisationen unter? Wasser, Macht und Anpassung"
     },
     {
       "slug": "possession-or-neurological-psychological-disorder",
@@ -1512,6 +1581,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "next_action": "seek_independent_review_and_measure_query_fit",
@@ -1519,7 +1589,9 @@
       "primary_intent": "هل الرتق والفتق هو الانفجار العظيم؟ ما تقوله الآية والتفسير وعلم الكون",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/big-bang-dalam-al-quran/",
       "indonesian_title": "Big Bang dalam Al-Qur’an? Menelaah Makna Ratq dan Fatq",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; specialist_review_pending"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; specialist_review_pending",
+      "german_url": "https://ahmedalhafiz.com/de/articles/ratq-fatq-big-bang/",
+      "german_title": "Steht der Urknall im Koran? Was Sure 21:30 über Himmel und Erde sagt"
     },
     {
       "slug": "water-civilization-power",
@@ -1529,6 +1601,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "next_action": "seek_independent_review_and_measure_query_fit",
@@ -1536,7 +1609,9 @@
       "primary_intent": "الماء والحضارة والسلطة: متى تصبح إدارة المورد عدلًا، ومتى تتحول إلى أداة سيطرة؟",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/air-dan-kekuasaan/",
       "indonesian_title": "Tata Kelola Air: Pembagian, Hak, dan Kekuasaan",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/water-civilization-power/",
+      "german_title": "Wasser und Macht: Wer entscheidet, wer Wasser bekommt?"
     },
     {
       "slug": "diagnostic-uncertainty-family-fear-coercive-authority",
@@ -1570,6 +1645,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "next_action": "seek_independent_review_and_measure_query_fit",
@@ -1577,7 +1653,9 @@
       "primary_intent": "تعليم الأسماء والذكاء الاصطناعي: من الاسم إلى العالم والمسؤولية",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/ai-dan-nama-nama-adam/",
       "indonesian_title": "Apakah AI Benar-Benar Memahami Bahasa? Bukti dan Batasnya",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/teaching-names-ai-understanding/",
+      "german_title": "Verstehen Sprachmodelle, was sie sagen? Vom Wort zum Weltmodell"
     },
     {
       "slug": "spiritual-healing-exploitation-safeguarding",
@@ -1635,6 +1713,7 @@
       "languages": [
         "ar",
         "en",
+        "de",
         "id"
       ],
       "next_action": "seek_independent_review_and_measure_query_fit",
@@ -1643,7 +1722,9 @@
       "english_url": "https://ahmedalhafiz.com/en/articles/six-days-creation-cosmic-time/",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/penciptaan-langit-bumi-enam-hari/",
       "indonesian_title": "Penciptaan Langit dan Bumi dalam 6 Hari: Berapa Lama?",
-      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed"
+      "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
+      "german_url": "https://ahmedalhafiz.com/de/articles/six-days-creation-cosmic-time/",
+      "german_title": "Schöpfung in sechs Tagen: Was bedeutet ein Tag im Koran?"
     },
     {
       "slug": "sleep-paralysis-jathoom",

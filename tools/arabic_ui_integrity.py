@@ -195,7 +195,7 @@ def validate_status_register(
             "diagnostic-uncertainty-family-fear-coercive-authority": "/id/articles/takut-kerasukan-keluarga/",
         }
         expected_languages = ["ar", "en", "id"] if slug in reviewed_indonesian_pillars else ["ar", "en"]
-        if slug == "diagnostic-uncertainty-family-fear-coercive-authority":
+        if slug in reviewed_indonesian_pillars:
             expected_languages = ["ar", "en", "de", "id"]
         if languages != expected_languages:
             errors.append(f"data/content-inventory.json: pillar {slug} must declare {expected_languages}")

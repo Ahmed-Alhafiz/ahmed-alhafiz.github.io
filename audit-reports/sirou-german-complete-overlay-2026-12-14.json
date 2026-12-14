@@ -1,0 +1,1300 @@
+{
+  "pages": {
+    "articles/quran-science-method-evidence/index.html": {
+      "before_sha256": "8abdebd3a403312ec79555ca95c4d740a4e93f8c68e47386d5e0eeb6716e36ab",
+      "after_sha256": "9d091a4ef6c0a9675e990c65f3ef6bdf30259606253267d85593d507e3674696",
+      "fragments": [
+        [
+          4837,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/quran-science-method-evidence/\">",
+          ""
+        ],
+        [
+          5813,
+          "<a href=\"/de/articles/quran-science-method-evidence/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "en/articles/quran-science-method-evidence/index.html": {
+      "before_sha256": "7748d29bf8bec4cc765d7de52081cb6760c79e6be6ec0d7f05b0393a531b2293",
+      "after_sha256": "65b782b354f2eb108aa77baf3bcec976e86c8defe25713200cbaadd57329e72d",
+      "fragments": [
+        [
+          5867,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/quran-science-method-evidence/\">",
+          ""
+        ],
+        [
+          6853,
+          "<a href=\"/de/articles/quran-science-method-evidence/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "id/articles/mukjizat-ilmiah-al-quran-bukti-dan-tafsir/index.html": {
+      "before_sha256": "8304f38b7e8577b7af3488b672c9eb22d1204e7914d5f8da70ce28e18e350d69",
+      "after_sha256": "f1231481fb7c68cbe0bc2a9e0348f799e365218806f3bf15288556369ddac520",
+      "fragments": [
+        [
+          2401,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/quran-science-method-evidence/\">",
+          ""
+        ],
+        [
+          7845,
+          "<a href=\"/de/articles/quran-science-method-evidence/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "articles/ratq-fatq-big-bang/index.html": {
+      "before_sha256": "3894d850435a573f6dececa48f127b7b1e8ea4a352cd0cd8d74d1a035287734c",
+      "after_sha256": "1289db6bc971e4dfa4e572fa5608699009faf5dac4927919e5d4be9f7978405f",
+      "fragments": [
+        [
+          6815,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/ratq-fatq-big-bang/\">",
+          ""
+        ],
+        [
+          7802,
+          "<a href=\"/de/articles/ratq-fatq-big-bang/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "en/articles/ratq-fatq-big-bang/index.html": {
+      "before_sha256": "1b94523e3b462467af7b4903d4a2daf82f7c05eebf1010f7c4123e0bdb27842f",
+      "after_sha256": "d70f36858178f5769836413fb369c379fca4d6398dba2bfd3b3993883d19713e",
+      "fragments": [
+        [
+          6835,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/ratq-fatq-big-bang/\">",
+          ""
+        ],
+        [
+          7822,
+          "<a href=\"/de/articles/ratq-fatq-big-bang/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "id/articles/big-bang-dalam-al-quran/index.html": {
+      "before_sha256": "f835b3c8ae7fef8e90fa20e731396c998599c5ba2d5fe0470b3afb7be89422d7",
+      "after_sha256": "5ca6259c77f27217880e456c177cdc651ce9e8279e77c55c68c3c674db753a9c",
+      "fragments": [
+        [
+          2187,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/ratq-fatq-big-bang/\">",
+          ""
+        ],
+        [
+          7650,
+          "<a href=\"/de/articles/ratq-fatq-big-bang/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "articles/before-big-bang-science-limits/index.html": {
+      "before_sha256": "f7e10b17415b06f9aad0c96dc39d892719a31b2d8b98d6eabc5615f6db5410a1",
+      "after_sha256": "6c2737599121c51e89d7ab361984baa92b872943c84213d178968d7d79c17f2a",
+      "fragments": [
+        [
+          6915,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/before-big-bang-science-limits/\">",
+          ""
+        ],
+        [
+          7871,
+          "<a href=\"/de/articles/before-big-bang-science-limits/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "en/articles/before-big-bang-science-limits/index.html": {
+      "before_sha256": "ed81aea928c2b0b0117f3ade61fc335843b43264fd816fe9f971f4de27aa5101",
+      "after_sha256": "26baeda808eb10aebdc1fcb20eaa2840699ef858014ead32dffcc270393560a3",
+      "fragments": [
+        [
+          7884,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/before-big-bang-science-limits/\">",
+          ""
+        ],
+        [
+          8885,
+          "<a href=\"/de/articles/before-big-bang-science-limits/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "id/articles/sebelum-big-bang/index.html": {
+      "before_sha256": "74f834a8a07c580732eb11dafa40cd4c49f731d187ff6218584f86ca90c08f61",
+      "after_sha256": "613e1d0718a85eea0f9639a70c82ecda2a23acadbb7daa6a590c8d58571b0382",
+      "fragments": [
+        [
+          2283,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/before-big-bang-science-limits/\">",
+          ""
+        ],
+        [
+          7572,
+          "<a href=\"/de/articles/before-big-bang-science-limits/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "articles/universe-expansion-wa-inna-lamusiun/index.html": {
+      "before_sha256": "db5ac933a85e231879ac1347e64ef9505d3ef9858b7cc70585a5f405a3163c45",
+      "after_sha256": "439bba689db3e390bb451980f3837dcee545a71bc5f7a20f9f599daf82a3929b",
+      "fragments": [
+        [
+          9003,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/universe-expansion-wa-inna-lamusiun/\">",
+          ""
+        ],
+        [
+          9991,
+          "<a href=\"/de/articles/universe-expansion-wa-inna-lamusiun/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "en/articles/universe-expansion-wa-inna-lamusiun/index.html": {
+      "before_sha256": "19f79412dbb7b751fa2a230d47ab91436ebd7dd49f0854f7d9b260eba0073d71",
+      "after_sha256": "ea4c87c2fb3e30d1877cc3999f70234f91447639e3179802b22eb00e11ea7003",
+      "fragments": [
+        [
+          8143,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/universe-expansion-wa-inna-lamusiun/\">",
+          ""
+        ],
+        [
+          9138,
+          "<a href=\"/de/articles/universe-expansion-wa-inna-lamusiun/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "id/articles/alam-semesta-mengembang-al-quran/index.html": {
+      "before_sha256": "af462bf1bac056b1d8951d39ba0ae112c1ba3d2a901446dcf3bf7ee3560e7a82",
+      "after_sha256": "38e6b6e643dab5c678d966da1fc3468abc0d49f05e2cf59eb008e162a53d194e",
+      "fragments": [
+        [
+          2394,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/universe-expansion-wa-inna-lamusiun/\">",
+          ""
+        ],
+        [
+          7914,
+          "<a href=\"/de/articles/universe-expansion-wa-inna-lamusiun/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "articles/six-days-creation-cosmic-time/index.html": {
+      "before_sha256": "3a9f86e3f2f4da9108dbebd0afe4f015b00cdd8bd3025edbdac3dc73263ba137",
+      "after_sha256": "afbf8d907dfbb8918b24e6d0da93e657baab2cceeb4c8aaba053aa8c6ff2aa67",
+      "fragments": [
+        [
+          5987,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/six-days-creation-cosmic-time/\">",
+          ""
+        ],
+        [
+          6940,
+          "<a href=\"/de/articles/six-days-creation-cosmic-time/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "en/articles/six-days-creation-cosmic-time/index.html": {
+      "before_sha256": "d2c25d4dfbb858f3c4351a2c81b5078bb39e9632448dd3ea18b3fdd310a3c9d3",
+      "after_sha256": "ceaba360affc640bd5158f8a6897e4871051189618f86f56a7d4c8b3999719bf",
+      "fragments": [
+        [
+          7675,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/six-days-creation-cosmic-time/\">",
+          ""
+        ],
+        [
+          8652,
+          "<a href=\"/de/articles/six-days-creation-cosmic-time/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "id/articles/penciptaan-langit-bumi-enam-hari/index.html": {
+      "before_sha256": "3e46533af70f01c73c41fc103bb2beca622e77f553ba59a049039ed32b855e27",
+      "after_sha256": "0e09a8b4911d36ce84486d2c30513f6c808ff4899d205fe96d4f557773b23f7b",
+      "fragments": [
+        [
+          2364,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/six-days-creation-cosmic-time/\">",
+          ""
+        ],
+        [
+          7652,
+          "<a href=\"/de/articles/six-days-creation-cosmic-time/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "articles/quran-day-thousand-fifty-thousand-years-relativity/index.html": {
+      "before_sha256": "be27d9e89ff3509cba70c4279b6d24c9445d5573e1b2ed84bf8d13b8e06f4205",
+      "after_sha256": "72e212df39d02e0e2620c247188e2e0f775c12352c576c09a27d6a7d6249a086",
+      "fragments": [
+        [
+          5427,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/quran-day-thousand-fifty-thousand-years-relativity/\">",
+          ""
+        ],
+        [
+          6464,
+          "<a href=\"/de/articles/quran-day-thousand-fifty-thousand-years-relativity/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "en/articles/quran-day-thousand-fifty-thousand-years-relativity/index.html": {
+      "before_sha256": "b0a32d27638bb6984ac4fa54e1fa2aa18625ed8ec8fdf102a39e8e74485c581d",
+      "after_sha256": "68400e9a0d3ecefc53010d94dbad67f357f82465484b826cdc49e71ea4c5acc2",
+      "fragments": [
+        [
+          7341,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/quran-day-thousand-fifty-thousand-years-relativity/\">",
+          ""
+        ],
+        [
+          8387,
+          "<a href=\"/de/articles/quran-day-thousand-fifty-thousand-years-relativity/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "id/articles/satu-hari-seribu-lima-puluh-ribu-tahun/index.html": {
+      "before_sha256": "9e43d4034ecd17f033d39b45d8a7ae27011a8af52a42b832198f95049ad690c5",
+      "after_sha256": "e113d6e4fc64655789d9163a916625283372cd469bdca1baece0f11fa956f8fe",
+      "fragments": [
+        [
+          2413,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/quran-day-thousand-fifty-thousand-years-relativity/\">",
+          ""
+        ],
+        [
+          7240,
+          "<a href=\"/de/articles/quran-day-thousand-fifty-thousand-years-relativity/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "articles/difference-light-nur-quran-sun-moon/index.html": {
+      "before_sha256": "ed95bc8c6f19ea9af489fd82028424307b59aebe0c7d1ca2777284e83148c3d9",
+      "after_sha256": "d47c5315d961e7703f7c95996a722b0c864e4e81d8ab0c63d03edbe9e0d99254",
+      "fragments": [
+        [
+          8597,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/difference-light-nur-quran-sun-moon/\">",
+          ""
+        ],
+        [
+          9576,
+          "<a href=\"/de/articles/difference-light-nur-quran-sun-moon/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "en/articles/difference-light-nur-quran-sun-moon/index.html": {
+      "before_sha256": "dcd0353e7195356f82031d960a052a91379a3fe72c246f6d5001fe992c3e671e",
+      "after_sha256": "f064afef69bb3805244deea93b2021a9ec5ec2d35c02ff770f29574179ab88e6",
+      "fragments": [
+        [
+          9710,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/difference-light-nur-quran-sun-moon/\">",
+          ""
+        ],
+        [
+          10697,
+          "<a href=\"/de/articles/difference-light-nur-quran-sun-moon/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "id/articles/matahari-dhiya-bulan-nur/index.html": {
+      "before_sha256": "7a164afe24f36fa76a084244415bf1d956be39c0c8ea6654ec6ea4ccb3ebb4b2",
+      "after_sha256": "0d02a533a6987fe98847fca9ae29b0abbbb917b40a10841f11e28be1daf0bc1b",
+      "fragments": [
+        [
+          2332,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/difference-light-nur-quran-sun-moon/\">",
+          ""
+        ],
+        [
+          8131,
+          "<a href=\"/de/articles/difference-light-nur-quran-sun-moon/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "articles/anzalna-iron-meteorites/index.html": {
+      "before_sha256": "56faf199ae756ceb04e24f8e775a7011f184910c700ee8c58a02a27b105db337",
+      "after_sha256": "18440be60b606289f9830fe0f916d644e4d2b50688da09d6c08e0381c17c8253",
+      "fragments": [
+        [
+          6421,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/anzalna-iron-meteorites/\">",
+          ""
+        ],
+        [
+          7368,
+          "<a href=\"/de/articles/anzalna-iron-meteorites/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "en/articles/anzalna-iron-meteorites/index.html": {
+      "before_sha256": "69e0976e6d9af7c570ad7cf94b25d1b1030e3ab5f647ece593919029ce547407",
+      "after_sha256": "751b980e38c4a77eb12e892c322c7fb2c102f43e5cb8bbcc0ec374f91317abb0",
+      "fragments": [
+        [
+          7324,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/anzalna-iron-meteorites/\">",
+          ""
+        ],
+        [
+          8410,
+          "<a href=\"/de/articles/anzalna-iron-meteorites/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "id/articles/besi-diturunkan-dari-langit/index.html": {
+      "before_sha256": "60972ceaece82840d4ac571ae6350067a7406a5f2346dede440382040b4efdc6",
+      "after_sha256": "79b2320b826265697372a4ce689e8308091fc5e43c843e432d7caede867e34fd",
+      "fragments": [
+        [
+          2337,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/anzalna-iron-meteorites/\">",
+          ""
+        ],
+        [
+          7452,
+          "<a href=\"/de/articles/anzalna-iron-meteorites/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "articles/green-tree-fire-photosynthesis/index.html": {
+      "before_sha256": "017e3c3740999a3bf20daeac39815eb493d38c0d54bfee1a5df46e4de3674042",
+      "after_sha256": "c387d31d92c42a646f90f6a433d18da518ddafd5cd1cbe33119d5b4a39aae17e",
+      "fragments": [
+        [
+          6574,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/green-tree-fire-photosynthesis/\">",
+          ""
+        ],
+        [
+          7539,
+          "<a href=\"/de/articles/green-tree-fire-photosynthesis/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "en/articles/green-tree-fire-photosynthesis/index.html": {
+      "before_sha256": "56e76e639cc473b49cf6ad013eb0d08fa7a9b100943bb4f3eed213afdd60338e",
+      "after_sha256": "051c410442a36fd3717922c94b2fd1ff282b28795ce342c5ba5e47f1ca4b3826",
+      "fragments": [
+        [
+          5656,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/green-tree-fire-photosynthesis/\">",
+          ""
+        ],
+        [
+          6629,
+          "<a href=\"/de/articles/green-tree-fire-photosynthesis/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "id/articles/api-pohon-hijau-yasin-80/index.html": {
+      "before_sha256": "09cdefce8292cf1d0f73ea25c1c1b327684d4fd1994eed2d42d6847eae290ab9",
+      "after_sha256": "3e5131b33c84eba3177d87b4653c03bf3ece11471adbf34b1cd7ef62790b2ca4",
+      "fragments": [
+        [
+          2327,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/green-tree-fire-photosynthesis/\">",
+          ""
+        ],
+        [
+          7254,
+          "<a href=\"/de/articles/green-tree-fire-photosynthesis/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "articles/iron-fire-light-matter-energy/index.html": {
+      "before_sha256": "c0aea72696131b1dfe7269c39d22040eef2ad96cb189b918277d1d43562a3be5",
+      "after_sha256": "8fdeda3a8e9494bd712d1c65d43f46eef917d5464b46a479e153c932e9c788db",
+      "fragments": [
+        [
+          5023,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/iron-fire-light-matter-energy/\">",
+          ""
+        ],
+        [
+          5982,
+          "<a href=\"/de/articles/iron-fire-light-matter-energy/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "en/articles/iron-fire-light-matter-energy/index.html": {
+      "before_sha256": "c0a09496cb31bd087f67ecf394d38a4479ad75e9134010ebb6a21f2f498a22d0",
+      "after_sha256": "d900d71ba827f14dd40cd1a74e2fcd0675eb11fb31a9d66f59ed0de600576bcc",
+      "fragments": [
+        [
+          7120,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/iron-fire-light-matter-energy/\">",
+          ""
+        ],
+        [
+          8221,
+          "<a href=\"/de/articles/iron-fire-light-matter-energy/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "id/articles/besi-api-cahaya-al-quran/index.html": {
+      "before_sha256": "05487829069bbd59ddaedba8d6c7f88abe51667506e62baef1e517afdbe6e0b2",
+      "after_sha256": "f7b56522fee01af75b3680a5b318d3ab52757cbbfe4b716ac3ce26af5f4822f2",
+      "fragments": [
+        [
+          2368,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/iron-fire-light-matter-energy/\">",
+          ""
+        ],
+        [
+          7636,
+          "<a href=\"/de/articles/iron-fire-light-matter-energy/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "articles/water-life-molecular-properties/index.html": {
+      "before_sha256": "10d0fff896a97a4132a3a3ef2fd450cf90b0b1490f7125a9a7bc17900fd5a4d7",
+      "after_sha256": "cea1af67fb0552590b73140fa3e151c7ed41da07a4c0adbacd30c58ab5eb3b64",
+      "fragments": [
+        [
+          7426,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/water-life-molecular-properties/\">",
+          ""
+        ],
+        [
+          8396,
+          "<a href=\"/de/articles/water-life-molecular-properties/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "en/articles/water-life-molecular-properties/index.html": {
+      "before_sha256": "4f45369c3aea60f6a8f0db8f3d5da65bdaa7f63c7b563f00fafb093f28ba2483",
+      "after_sha256": "34b0e7f232f697998ca7854a26fbb21e4687c6e47f1ec7eb1ef2b9548a3448ea",
+      "fragments": [
+        [
+          7885,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/water-life-molecular-properties/\">",
+          ""
+        ],
+        [
+          8862,
+          "<a href=\"/de/articles/water-life-molecular-properties/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "id/articles/air-penting-bagi-kehidupan/index.html": {
+      "before_sha256": "cd04b9bbd07b8ae3ffeafd53327beb700e09f9726dd62a7e2437b103b51f2248",
+      "after_sha256": "e8e04acc5a43fe37c1655b11a340999846d06e1b34e8311ab120d96a6cd398fb",
+      "fragments": [
+        [
+          2358,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/water-life-molecular-properties/\">",
+          ""
+        ],
+        [
+          7725,
+          "<a href=\"/de/articles/water-life-molecular-properties/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "articles/human-embryo-quran-stages/index.html": {
+      "before_sha256": "d54125cf225e28599e913c7f0bf92ec33d31e7f2c7f6ded726777265ce441d3b",
+      "after_sha256": "14332a31b1ed9580106b335a37d017660e884f0270f12c82911bfa041679c90a",
+      "fragments": [
+        [
+          4671,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/human-embryo-quran-stages/\">",
+          ""
+        ],
+        [
+          5622,
+          "<a href=\"/de/articles/human-embryo-quran-stages/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "en/articles/human-embryo-quran-stages/index.html": {
+      "before_sha256": "7cf779138b32e64434367f86b0c57984c336ca31087d37392e762653aa4ae4f6",
+      "after_sha256": "537486261728051b707e548c2aa2066056af9878e9e6139f6e65dc3a453fb780",
+      "fragments": [
+        [
+          6604,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/human-embryo-quran-stages/\">",
+          ""
+        ],
+        [
+          7565,
+          "<a href=\"/de/articles/human-embryo-quran-stages/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "id/articles/tahapan-janin-dalam-al-quran/index.html": {
+      "before_sha256": "b9162985ece42fbb04384167a4db100423b5b701b98502441d8bb31f9de3edda",
+      "after_sha256": "7ae1a5a6d57312ffb5b1a07836899adca17285e8bebade5c9be1ecb86843474b",
+      "fragments": [
+        [
+          2356,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/human-embryo-quran-stages/\">",
+          ""
+        ],
+        [
+          7551,
+          "<a href=\"/de/articles/human-embryo-quran-stages/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "articles/dna-code-genetic-information/index.html": {
+      "before_sha256": "ba3c5aa6c9217d0f197e4ebc24d7e035594f399c65f6fd37cfab9ec601af2d82",
+      "after_sha256": "2095d7766b206fb07b05e2d18e004809259bbbdef01f1056670ff76d6028a2a4",
+      "fragments": [
+        [
+          6846,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/dna-code-genetic-information/\">",
+          ""
+        ],
+        [
+          7796,
+          "<a href=\"/de/articles/dna-code-genetic-information/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "en/articles/dna-code-genetic-information/index.html": {
+      "before_sha256": "7e770a6fb5e0ec23e600448178fff6944f656b4fd22b68f718b4bcc59141ce41",
+      "after_sha256": "8180c53920a7823445dc8a7dc6653a36df7b516d42ce48609666caca296466bd",
+      "fragments": [
+        [
+          6995,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/dna-code-genetic-information/\">",
+          ""
+        ],
+        [
+          7953,
+          "<a href=\"/de/articles/dna-code-genetic-information/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "id/articles/kode-genetik-dna/index.html": {
+      "before_sha256": "b0369b77bbb03a5417b5038294c2bcc0494557d7b18a36e52ef38163d9ed29ea",
+      "after_sha256": "cbf769e85c4fe34e657efa040f5d6cde514fa45d88945c8fa8c98944bb2d41e4",
+      "fragments": [
+        [
+          2307,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/dna-code-genetic-information/\">",
+          ""
+        ],
+        [
+          7523,
+          "<a href=\"/de/articles/dna-code-genetic-information/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "articles/brain-consciousness-spirit-limits/index.html": {
+      "before_sha256": "3821246f9ea9569aea926aa34d71a002b92f1048459dd5d602941dbe266c3a6c",
+      "after_sha256": "d9aef6ae4e114f107945e99c953caf185a2577d260be9ad6c026fb2b80f0fb01",
+      "fragments": [
+        [
+          5065,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/brain-consciousness-spirit-limits/\">",
+          ""
+        ],
+        [
+          6030,
+          "<a href=\"/de/articles/brain-consciousness-spirit-limits/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "en/articles/brain-consciousness-spirit-limits/index.html": {
+      "before_sha256": "866dd24e6193d454c500fee6499dda04a8efab2606c338e5bd1d3a85b6cb311b",
+      "after_sha256": "9e0477b7e78a12a41bc9db2f68aaf72a1fff10314a772285602499798e1e4302",
+      "fragments": [
+        [
+          5660,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/brain-consciousness-spirit-limits/\">",
+          ""
+        ],
+        [
+          6636,
+          "<a href=\"/de/articles/brain-consciousness-spirit-limits/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "id/articles/otak-dan-kesadaran/index.html": {
+      "before_sha256": "dde38d27357cf728b12f114a11f20856f8b1da417d6a11074a03aa1a26dff537",
+      "after_sha256": "31ae15289c53c9eeefef655b8126b7b2e1467f102edc65a78e163285202e66fa",
+      "fragments": [
+        [
+          2324,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/brain-consciousness-spirit-limits/\">",
+          ""
+        ],
+        [
+          7192,
+          "<a href=\"/de/articles/brain-consciousness-spirit-limits/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "articles/adam-all-languages-origin-language/index.html": {
+      "before_sha256": "70b1dd9268cae7cb70df040fde35aa167fe7602fe41e6b8bf2a0009bfc84de7e",
+      "after_sha256": "1e599749db42be5bd2e415aa34f8a48d9e70c4954a2612e954452d1460a9119c",
+      "fragments": [
+        [
+          6958,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/adam-all-languages-origin-language/\">",
+          ""
+        ],
+        [
+          7926,
+          "<a href=\"/de/articles/adam-all-languages-origin-language/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "en/articles/adam-all-languages-origin-language/index.html": {
+      "before_sha256": "63599690f0b70762a370b432e93eff7bc7292ebbc64fffe7670fc158146416ad",
+      "after_sha256": "2b499e7bda8721b6a315c854ebf9d782a63f0aae52c30188c21102a6eff6a49c",
+      "fragments": [
+        [
+          7302,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/adam-all-languages-origin-language/\">",
+          ""
+        ],
+        [
+          8278,
+          "<a href=\"/de/articles/adam-all-languages-origin-language/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "id/articles/bahasa-nabi-adam/index.html": {
+      "before_sha256": "8552d8a695f25d9f642afb185482e3149e5aa8c19d577aba4d08fcf1df0a2736",
+      "after_sha256": "2b728d1945e143fac48779cb90eea336329381f4f03e31e772b09d2328d4e859",
+      "fragments": [
+        [
+          2355,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/adam-all-languages-origin-language/\">",
+          ""
+        ],
+        [
+          7678,
+          "<a href=\"/de/articles/adam-all-languages-origin-language/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "articles/how-concepts-form-adam-names-scientific-models/index.html": {
+      "before_sha256": "6933670a0bfd402a872f1dc8076a44becf49d6775910eb27b9c59a5d2a56c996",
+      "after_sha256": "d611033acf631b5868d5b627a11261b8b46898be176748f213f0a55dea7ea6e1",
+      "fragments": [
+        [
+          7804,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/how-concepts-form-adam-names-scientific-models/\">",
+          ""
+        ],
+        [
+          8818,
+          "<a href=\"/de/articles/how-concepts-form-adam-names-scientific-models/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "en/articles/how-concepts-form-adam-names-scientific-models/index.html": {
+      "before_sha256": "931b8fac96ad1ace60b83cc1df60a22afef0b1b6af13cf34668d6b4e15aea5d2",
+      "after_sha256": "1ca78cb460124a8a397a9f2fb37d162477be1a84f2dfbf0607e59395d231f72f",
+      "fragments": [
+        [
+          8859,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/how-concepts-form-adam-names-scientific-models/\">",
+          ""
+        ],
+        [
+          9881,
+          "<a href=\"/de/articles/how-concepts-form-adam-names-scientific-models/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "id/articles/bagaimana-konsep-terbentuk/index.html": {
+      "before_sha256": "1b2fe6774b65e48337fb5538c12bd83cecc342c877ce622f55bd684da2d84500",
+      "after_sha256": "aacd31eeb0d8854ca658fc546d828370a4ac22a74a2602f0c91351fcfa144b84",
+      "fragments": [
+        [
+          2421,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/how-concepts-form-adam-names-scientific-models/\">",
+          ""
+        ],
+        [
+          7915,
+          "<a href=\"/de/articles/how-concepts-form-adam-names-scientific-models/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "articles/teaching-names-ai-understanding/index.html": {
+      "before_sha256": "2679bd3e8b8dad2a93315c868804d9ff9fd5154714417ce729d033e344823f42",
+      "after_sha256": "e5587f3f32e644d7dced60de726004764b3a06a040b3cdf5e2a327d745e6855e",
+      "fragments": [
+        [
+          7209,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/teaching-names-ai-understanding/\">",
+          ""
+        ],
+        [
+          8158,
+          "<a href=\"/de/articles/teaching-names-ai-understanding/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "en/articles/teaching-names-ai-understanding/index.html": {
+      "before_sha256": "1a7d345beef3b1a5eb69f77b16eff9dde23edd59f9625298e3eb5f4184e4bb84",
+      "after_sha256": "42ea5156f1849a84cd17ec72ab28579e5c3132b3bd4d65882f2877ff91762f46",
+      "fragments": [
+        [
+          8254,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/teaching-names-ai-understanding/\">",
+          ""
+        ],
+        [
+          9416,
+          "<a href=\"/de/articles/teaching-names-ai-understanding/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "id/articles/ai-dan-nama-nama-adam/index.html": {
+      "before_sha256": "b1059bbb6efee89a0cee6d4d9b76545dc3dbd7f949a1983beb306863727be27d",
+      "after_sha256": "386e1a846b8dd73958bfaa16a749b37c9752f424f2ea4626e8593fede8bea5fd",
+      "fragments": [
+        [
+          2332,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/teaching-names-ai-understanding/\">",
+          ""
+        ],
+        [
+          8308,
+          "<a href=\"/de/articles/teaching-names-ai-understanding/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "articles/turing-test-ai-consciousness/index.html": {
+      "before_sha256": "9240ff195038ab6cbdbcb880ec357fae3e766306a0c2de578ed218ea145b7937",
+      "after_sha256": "fca87b8932b56c1c3b06bc385f1c255ad0584682d85c92c29f24f00b6b45cdfe",
+      "fragments": [
+        [
+          6222,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/turing-test-ai-consciousness/\">",
+          ""
+        ],
+        [
+          7183,
+          "<a href=\"/de/articles/turing-test-ai-consciousness/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "en/articles/turing-test-ai-consciousness/index.html": {
+      "before_sha256": "9684ebed6c51abc60b3b970d58b777a3e7b4f4a02e8feb3f28463cab2496099a",
+      "after_sha256": "350f93877dafece7bfeaad4135299e3f5204c8975f7b0a6d320408919c9da63d",
+      "fragments": [
+        [
+          7426,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/turing-test-ai-consciousness/\">",
+          ""
+        ],
+        [
+          8396,
+          "<a href=\"/de/articles/turing-test-ai-consciousness/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "id/articles/tes-turing-dan-kesadaran-ai/index.html": {
+      "before_sha256": "3e5438dd7aa8041bda1ca6ffd549e57d4cc4f7f25336e5ba3369479735659276",
+      "after_sha256": "d852bb6b6207262c5a48c3a2c787b0701016ea5fc1e7b1df5e51c2ccc1ad93c5",
+      "fragments": [
+        [
+          2366,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/turing-test-ai-consciousness/\">",
+          ""
+        ],
+        [
+          7392,
+          "<a href=\"/de/articles/turing-test-ai-consciousness/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "articles/ai-soul-consciousness-understanding-taklif/index.html": {
+      "before_sha256": "0d966991accd6d533cf202af7fd0ca27839d6c97dc648abd1d8d0f7bd7b1ea58",
+      "after_sha256": "d17b4ab0b710c73d0173886a421a33dd13a1818de4d26bf83c76314c22b83382",
+      "fragments": [
+        [
+          8161,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/ai-soul-consciousness-understanding-taklif/\">",
+          ""
+        ],
+        [
+          9160,
+          "<a href=\"/de/articles/ai-soul-consciousness-understanding-taklif/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "en/articles/ai-soul-consciousness-understanding-taklif/index.html": {
+      "before_sha256": "1197900701889173cd53140ffa535ce650f71d95b042fb3ce8f04ffce232d5d0",
+      "after_sha256": "6455f7d6a37b2f8222610f8da00160b97639369eb0fc48997be0370b00124527",
+      "fragments": [
+        [
+          9541,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/ai-soul-consciousness-understanding-taklif/\">",
+          ""
+        ],
+        [
+          10548,
+          "<a href=\"/de/articles/ai-soul-consciousness-understanding-taklif/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "id/articles/ai-ruh-kesadaran-taklif/index.html": {
+      "before_sha256": "025bd7622596f4cfeeb3d3ffa190be01178e62e76e248eb84a293d05c028feac",
+      "after_sha256": "f44c1e1cb7f9ae20867ececb5f0ec16a407c798c565af9108cdabe6d19c61bff",
+      "fragments": [
+        [
+          2322,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/ai-soul-consciousness-understanding-taklif/\">",
+          ""
+        ],
+        [
+          6745,
+          "<a href=\"/de/articles/ai-soul-consciousness-understanding-taklif/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "articles/river-civilizations-water-state/index.html": {
+      "before_sha256": "754d4b4e1bc020ba2d6fda8f9403da5e84cf4c396187683ddee174ab06e011b4",
+      "after_sha256": "3926c04921d88a2312cb91129c31e45a6cad9b42ae3feda765e9ce508f1a99ee",
+      "fragments": [
+        [
+          6493,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/river-civilizations-water-state/\">",
+          ""
+        ],
+        [
+          7462,
+          "<a href=\"/de/articles/river-civilizations-water-state/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "en/articles/river-civilizations-water-state/index.html": {
+      "before_sha256": "62e657fb7d000e765dfa74c0f8e44205c2ba969c1e4f2abf84b2a6cca7b49545",
+      "after_sha256": "f29a3f45134ce3b16745ba89920d42d7caff5bcc3b4edb84e1dbea5a68811490",
+      "fragments": [
+        [
+          7014,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/river-civilizations-water-state/\">",
+          ""
+        ],
+        [
+          8124,
+          "<a href=\"/de/articles/river-civilizations-water-state/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "id/articles/peradaban-kuno-dekat-sungai/index.html": {
+      "before_sha256": "a8d1dd958b5027b6a33926ff7ac1951e1524a84ca53f07f92c9a8603bb4088c9",
+      "after_sha256": "9ebb798832d975c4c26377e4371752aec8953f000672e9085dd710f0d53475b9",
+      "fragments": [
+        [
+          2363,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/river-civilizations-water-state/\">",
+          ""
+        ],
+        [
+          7437,
+          "<a href=\"/de/articles/river-civilizations-water-state/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "articles/nile-ancient-egypt-flood-calendar-state/index.html": {
+      "before_sha256": "9157d258e36ae7229862f8615bc72f384cfb2581883ff41b36f0c8b51b92a90b",
+      "after_sha256": "34939a88906855425670dfbb38a48c3bd246b1f46b06c214f216fc584c116a4c",
+      "fragments": [
+        [
+          5135,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/nile-ancient-egypt-flood-calendar-state/\">",
+          ""
+        ],
+        [
+          6122,
+          "<a href=\"/de/articles/nile-ancient-egypt-flood-calendar-state/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "en/articles/nile-ancient-egypt-flood-calendar-state/index.html": {
+      "before_sha256": "fb4f3db132c08a4ee3feb1e34fd10d71d272df227940f72b1307302530f1e28c",
+      "after_sha256": "275dbea7a9c37db42dd55b747e81fcbddfaed8cac805c2c30ba17072c1f31225",
+      "fragments": [
+        [
+          6852,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/nile-ancient-egypt-flood-calendar-state/\">",
+          ""
+        ],
+        [
+          7848,
+          "<a href=\"/de/articles/nile-ancient-egypt-flood-calendar-state/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "id/articles/sungai-nil-mesir-kuno/index.html": {
+      "before_sha256": "b1e83b82d5ddd6dc65c525fd34a9bbde9b4aa97531dd417f41f08a6c9ca1e213",
+      "after_sha256": "dfd6f30457ff2fc0597dd7d862a496587d2904c66bea10e8064e73be536a1fdc",
+      "fragments": [
+        [
+          2287,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/nile-ancient-egypt-flood-calendar-state/\">",
+          ""
+        ],
+        [
+          8276,
+          "<a href=\"/de/articles/nile-ancient-egypt-flood-calendar-state/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "articles/mesopotamia-irrigation-soil-salinity-collapse/index.html": {
+      "before_sha256": "cb6bb53573fd4485592e889198b184e16b62c5a5c81763d4a66aee29d36cba85",
+      "after_sha256": "30fcd01083384e92f9916117f1b788c0fc4295e36b4ccbc1bc1c00ae8aa44db1",
+      "fragments": [
+        [
+          5494,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/mesopotamia-irrigation-soil-salinity-collapse/\">",
+          ""
+        ],
+        [
+          6507,
+          "<a href=\"/de/articles/mesopotamia-irrigation-soil-salinity-collapse/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "en/articles/mesopotamia-irrigation-soil-salinity-collapse/index.html": {
+      "before_sha256": "3e9cebcec7efecfc0631cac9c915fd280dbbfc2766b0a5caf752b0c241e74ebf",
+      "after_sha256": "73c42bc4d56bcd0961256668b0cbb7d584b73ef7bdcb80bea0b44a091578f354",
+      "fragments": [
+        [
+          7627,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/mesopotamia-irrigation-soil-salinity-collapse/\">",
+          ""
+        ],
+        [
+          8649,
+          "<a href=\"/de/articles/mesopotamia-irrigation-soil-salinity-collapse/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "id/articles/mesopotamia-irigasi-salinitas/index.html": {
+      "before_sha256": "ffaba0ef6e2075a4cb7d990e1e87c319d33a79a947bd33f3a79a54c0ee668b84",
+      "after_sha256": "14761bd69d8439dd12c488298388705ced346ea7eb289b01721abefbbffbb861",
+      "fragments": [
+        [
+          2361,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/mesopotamia-irrigation-soil-salinity-collapse/\">",
+          ""
+        ],
+        [
+          8601,
+          "<a href=\"/de/articles/mesopotamia-irrigation-soil-salinity-collapse/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "articles/water-civilization-power/index.html": {
+      "before_sha256": "5476d602566872b3dd73eb7b684c58669ac3741201867a65d861b46c383a9e1a",
+      "after_sha256": "b1e7720df400b14d92f4b03af958ac69e8d6243caf0c694dad8900c3d678dae9",
+      "fragments": [
+        [
+          7540,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/water-civilization-power/\">",
+          ""
+        ],
+        [
+          8544,
+          "<a href=\"/de/articles/water-civilization-power/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "en/articles/water-civilization-power/index.html": {
+      "before_sha256": "ecac0c96a6755bb5f464f364ce6077052df3d4fd2f9ae1b9a9104c41d06a6312",
+      "after_sha256": "36fc0e48be8095413636f9300f7daca4672dd8a0f46c7eb3213c2ac37a2dd74c",
+      "fragments": [
+        [
+          8258,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/water-civilization-power/\">",
+          ""
+        ],
+        [
+          9394,
+          "<a href=\"/de/articles/water-civilization-power/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "id/articles/air-dan-kekuasaan/index.html": {
+      "before_sha256": "79359fe32259c779a9e2f203cb031bdc2314b0cf1cad4c891b854531e1f05dfc",
+      "after_sha256": "2e566b378700f15cf0373d187ab9820697213a01e18f1f2242c4cfd4403a5faa",
+      "fragments": [
+        [
+          2320,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/water-civilization-power/\">",
+          ""
+        ],
+        [
+          7820,
+          "<a href=\"/de/articles/water-civilization-power/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "articles/marib-dam-sayl-al-arim/index.html": {
+      "before_sha256": "dd401c05c984f7c628d2bcfb6bcd7a78ef9c5e92c974aa5ac06937046572f9df",
+      "after_sha256": "70025d09b987bbcce0758fc581fd4862275d63adcd7cf3bf723867f062e0a1ad",
+      "fragments": [
+        [
+          6324,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/marib-dam-sayl-al-arim/\">",
+          ""
+        ],
+        [
+          7268,
+          "<a href=\"/de/articles/marib-dam-sayl-al-arim/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "en/articles/marib-dam-sayl-al-arim/index.html": {
+      "before_sha256": "06b1f3848e32e37db33c9cd6433159040f99c3730bde68b47b6bd7a60b33eefe",
+      "after_sha256": "48c8a11df5a1b77ec4e9e6831753eaaf8757886f4ad4a84647ab81441c866c6c",
+      "fragments": [
+        [
+          7258,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/marib-dam-sayl-al-arim/\">",
+          ""
+        ],
+        [
+          8209,
+          "<a href=\"/de/articles/marib-dam-sayl-al-arim/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "id/articles/bendungan-marib-banjir-arim/index.html": {
+      "before_sha256": "921e3a2ce1f7de5c6246b4b1e479f81476a88930900aea08627d13f2f66ad4d5",
+      "after_sha256": "18f244126e60dc30c404ed86d7cb2f24873489299893967854e66ed820af5a4d",
+      "fragments": [
+        [
+          2344,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/marib-dam-sayl-al-arim/\">",
+          ""
+        ],
+        [
+          7359,
+          "<a href=\"/de/articles/marib-dam-sayl-al-arim/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "articles/madain-salih-thamud-nabataean-tombs/index.html": {
+      "before_sha256": "01e0c561471c59c259d3bd25bbfa0825da39fed688576519efb58ba6d00b14c0",
+      "after_sha256": "3957ffbadf4a3d4ec5c3f7902c911bdd213df58589581639e9ca12d1b3c2d996",
+      "fragments": [
+        [
+          7930,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/madain-salih-thamud-nabataean-tombs/\">",
+          ""
+        ],
+        [
+          8962,
+          "<a href=\"/de/articles/madain-salih-thamud-nabataean-tombs/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "en/articles/madain-salih-thamud-nabataean-tombs/index.html": {
+      "before_sha256": "7c3235eb6fe09e404d547e0d90fa2dce63e5429029b19c8b2f54e5c5d943f9c4",
+      "after_sha256": "10ce544cb92f99476e45c92e20f158be4ffba65a08975187e06c804e5626c066",
+      "fragments": [
+        [
+          6674,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/madain-salih-thamud-nabataean-tombs/\">",
+          ""
+        ],
+        [
+          7664,
+          "<a href=\"/de/articles/madain-salih-thamud-nabataean-tombs/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "id/articles/madain-saleh-tsamud-nabatea/index.html": {
+      "before_sha256": "4e1e00d96fa8240cdd53ec3229551ed475b28f0e2b0d7449bb89a30245fbd665",
+      "after_sha256": "5a85a9263165154cf55f97156753e105166838b90b308a2bcdad096c4bceb5cc",
+      "fragments": [
+        [
+          2369,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/madain-salih-thamud-nabataean-tombs/\">",
+          ""
+        ],
+        [
+          7324,
+          "<a href=\"/de/articles/madain-salih-thamud-nabataean-tombs/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "articles/civilization-knowledge-justice-collapse/index.html": {
+      "before_sha256": "8f88574193555d44c14cbb8e219ddc23d28e3831f44d5e9a756f7d41aae400f7",
+      "after_sha256": "9e3065907e62456af4cf4693a308a7b1eaa16b9e4beceb8175f6427af5ff63d5",
+      "fragments": [
+        [
+          4795,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/civilization-knowledge-justice-collapse/\">",
+          ""
+        ],
+        [
+          5784,
+          "<a href=\"/de/articles/civilization-knowledge-justice-collapse/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "en/articles/civilization-knowledge-justice-collapse/index.html": {
+      "before_sha256": "c282cdefbc5de3c96581456a8e6891dc59f4c48862cc0440840c94484573a9ad",
+      "after_sha256": "ef76be70e9509ed02d40dd91720cafdd7abbbea17e7617526a9bbb0f4089baba",
+      "fragments": [
+        [
+          7500,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/civilization-knowledge-justice-collapse/\">",
+          ""
+        ],
+        [
+          8499,
+          "<a href=\"/de/articles/civilization-knowledge-justice-collapse/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "id/articles/mengapa-peradaban-runtuh/index.html": {
+      "before_sha256": "07f98109062005106750f221696a23995b06abf4c62725ec68600ffa928499cb",
+      "after_sha256": "2889f9a4fe03c2aff83df3c1b94d76c4314c0add4a9953c59c13462a9d1b9036",
+      "fragments": [
+        [
+          2380,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/civilization-knowledge-justice-collapse/\">",
+          ""
+        ],
+        [
+          7427,
+          "<a href=\"/de/articles/civilization-knowledge-justice-collapse/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "articles/injustice-fall-of-states-quran-history/index.html": {
+      "before_sha256": "7c66755665c7e265032dcd40a5dd85329987446bd3e0646dc77475aa085973b3",
+      "after_sha256": "9bed61729a818889ec796abc3f5f687c78ea19597ae15ab997be88a765628648",
+      "fragments": [
+        [
+          7010,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/injustice-fall-of-states-quran-history/\">",
+          ""
+        ],
+        [
+          8005,
+          "<a href=\"/de/articles/injustice-fall-of-states-quran-history/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "en/articles/injustice-fall-of-states-quran-history/index.html": {
+      "before_sha256": "3706739c77693a0d8a9ad76fa368a99a5443c263e081c68f3a28ffa9a9286646",
+      "after_sha256": "2c630c409268d665eae0d4cdc7143bf22e808e6bc0c628299f9652a01165ee64",
+      "fragments": [
+        [
+          7566,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/injustice-fall-of-states-quran-history/\">",
+          ""
+        ],
+        [
+          8569,
+          "<a href=\"/de/articles/injustice-fall-of-states-quran-history/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "id/articles/kezaliman-dan-keruntuhan-negara/index.html": {
+      "before_sha256": "f1deb834f6fa57f190aaf746a2659873f44244679cee750b6a034e8495283647",
+      "after_sha256": "09626bf4b19428cad03c52ba71168adebefd7ba846c6efcf3951398de1d7068a",
+      "fragments": [
+        [
+          2396,
+          "\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/injustice-fall-of-states-quran-history/\">",
+          ""
+        ],
+        [
+          7760,
+          "<a href=\"/de/articles/injustice-fall-of-states-quran-history/\" hreflang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    }
+  }
+}
