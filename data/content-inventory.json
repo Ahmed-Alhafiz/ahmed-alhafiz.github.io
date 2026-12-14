@@ -29,6 +29,23 @@
   },
   "items": [
     {
+      "slug": "ibn-kathir-al-bidaya-wal-nihaya",
+      "url": "https://ahmedalhafiz.com/articles/ibn-kathir-al-bidaya-wal-nihaya/",
+      "class": "supporting_brief",
+      "book_cluster": "kitab-al-kutub",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "كتاب البداية والنهاية لابن كثير ومنهج التثبت وصحة الأخبار",
+      "does_not_target": [
+        "سيرة ابن تيمية",
+        "أسباب سقوط بغداد",
+        "معركة عين جالوت"
+      ],
+      "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
+      "reason": "Distinct reader question; approved Arabic article with references."
+    },
+    {
       "slug": "who-is-the-sufyani",
       "url": "https://ahmedalhafiz.com/articles/who-is-the-sufyani/",
       "class": "supporting_brief",
@@ -1925,7 +1942,7 @@
   "current_counts": {
     "pillar": 4,
     "pillar_candidate": 0,
-    "supporting_brief": 77,
+    "supporting_brief": 78,
     "literary_guide": 2,
     "hold_for_review": 0
   }
