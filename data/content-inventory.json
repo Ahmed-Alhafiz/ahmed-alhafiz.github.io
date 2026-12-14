@@ -46,6 +46,41 @@
       "reason": "Distinct reader question; approved full Arabic article with public PDF matching approved reading pages; internal SEO appendix excluded."
     },
     {
+      "slug": "izz-ibn-abd-al-salam",
+      "url": "https://ahmedalhafiz.com/articles/izz-ibn-abd-al-salam/",
+      "class": "supporting_brief",
+      "book_cluster": "kitab-al-kutub",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "سيرة العز بن عبد السلام وحقيقة بيع الملوك وفقه المصلحة",
+      "does_not_target": [
+        "تفاصيل معركة عين جالوت",
+        "حياة الظاهر بيبرس",
+        "أسباب سقوط بغداد"
+      ],
+      "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
+      "reason": "Distinct reader question; approved full Arabic article with references."
+    },
+    {
+      "slug": "how-mongols-converted-to-islam",
+      "url": "https://ahmedalhafiz.com/articles/how-mongols-converted-to-islam/",
+      "class": "supporting_brief",
+      "book_cluster": "kitab-al-kutub",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "كيف ومتى أسلم المغول ولماذا اعتنق غازان خان الإسلام",
+      "does_not_target": [
+        "حرب بركة خان وهولاكو",
+        "أسباب سقوط بغداد",
+        "معركة شقحب",
+        "حياة جنكيز خان"
+      ],
+      "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
+      "reason": "Distinct reader question; approved full Arabic article with references."
+    },
+    {
       "slug": "major-signs-of-the-hour-in-order",
       "url": "https://ahmedalhafiz.com/articles/major-signs-of-the-hour-in-order/",
       "class": "supporting_brief",
@@ -1640,7 +1675,7 @@
   "current_counts": {
     "pillar": 4,
     "pillar_candidate": 0,
-    "supporting_brief": 70,
+    "supporting_brief": 72,
     "literary_guide": 2,
     "hold_for_review": 0
   }
