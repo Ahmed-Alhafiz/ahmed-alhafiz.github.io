@@ -13,6 +13,9 @@ REVISIONS = json.loads(
 MULTILINGUAL_OVERLAY = json.loads(
     (ROOT / "audit-reports/umm-abbas-multilingual-technical-overlay-2026-12-14.json").read_text()
 )["pages"]
+SIROU_PILOT_OVERLAY = json.loads(
+    (ROOT / "audit-reports/sirou-german-pilot-overlay-2026-12-14.json").read_text()
+)["pages"]
 LOCALE_URL_FIELDS = {
     "ar": "url", "en": "english_url", "de": "german_url", "id": "indonesian_url"
 }
@@ -27,7 +30,10 @@ def historical_text(path):
     text = path.read_text()
     # Undo the newer technical release before applying November's character
     # offsets. Validate both the current bytes and the recovered preimage.
-    if overlay := MULTILINGUAL_OVERLAY.get(rel):
+    for overlays in (SIROU_PILOT_OVERLAY, MULTILINGUAL_OVERLAY):
+        overlay = overlays.get(rel)
+        if overlay is None:
+            continue
         if digest(text) != overlay["after_sha256"]:
             raise ValueError(f"{path}: text does not match the reviewed multilingual overlay")
         for offset, published, previous in reversed(overlay["fragments"]):

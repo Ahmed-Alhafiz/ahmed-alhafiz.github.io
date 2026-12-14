@@ -1,0 +1,148 @@
+{
+  "pages": {
+    "articles/how-khufu-pyramid-built-merer-diary/index.html": {
+      "before_sha256": "2aeaf71a684248140b7a9452b1ea1574a53f767029bd33be2069973c7c021675",
+      "after_sha256": "309a3965ec8153365a81be94399d934606c961ce4170592c32c4e3215f4a096b",
+      "fragments": [
+        [
+          6219,
+          "<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/how-khufu-pyramid-built-merer-diary/\">\n",
+          ""
+        ],
+        [
+          7232,
+          "<a href=\"/de/articles/how-khufu-pyramid-built-merer-diary/\" hreflang=\"de\" lang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "en/articles/how-khufu-pyramid-built-merer-diary/index.html": {
+      "before_sha256": "face0313e8c4cbe2e0e5f180f17b26f5f8d3ddd448456f7abdd4ae2dd358643e",
+      "after_sha256": "67b96eb7f8a22b4ab03f72d23a87a41484d70329a1e55d41875354ed39390feb",
+      "fragments": [
+        [
+          7130,
+          "<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/how-khufu-pyramid-built-merer-diary/\">\n",
+          ""
+        ],
+        [
+          8132,
+          "<a href=\"/de/articles/how-khufu-pyramid-built-merer-diary/\" hreflang=\"de\" lang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "id/articles/piramida-khufu-dibangun-catatan-merer/index.html": {
+      "before_sha256": "93d1dc16b10ee3841d583b56e1d361676d6808af99819fbce34c03f28be81c89",
+      "after_sha256": "51daf2a231b62782c82c5a7d24c7512ea8965ae4b45aae0c8d42328622b227f7",
+      "fragments": [
+        [
+          6854,
+          "<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/how-khufu-pyramid-built-merer-diary/\">\n",
+          ""
+        ],
+        [
+          8066,
+          "<a href=\"/de/articles/how-khufu-pyramid-built-merer-diary/\" hreflang=\"de\" lang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "articles/writing-changed-human-history/index.html": {
+      "before_sha256": "a3d9c6add7cfa82a595b55e97ee89c4214bcd04b2d6741af522ffaae07e3fe2e",
+      "after_sha256": "89dc42e54556c338f1e625c9133ae8b2b74122b5b1d0a9e926436b2b49b8578f",
+      "fragments": [
+        [
+          7477,
+          "<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/writing-changed-human-history/\">\n",
+          ""
+        ],
+        [
+          8438,
+          "<a href=\"/de/articles/writing-changed-human-history/\" hreflang=\"de\" lang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "en/articles/writing-changed-human-history/index.html": {
+      "before_sha256": "6d78adb61139a7c51f8b5f47eafaeb95a36c5a13e7c743979700ae33bbce5ded",
+      "after_sha256": "8766e5ef68183eb6b83542c3f37106c44e190a284fc751a46a71635cf6b7a138",
+      "fragments": [
+        [
+          7670,
+          "<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/writing-changed-human-history/\">\n",
+          ""
+        ],
+        [
+          8639,
+          "<a href=\"/de/articles/writing-changed-human-history/\" hreflang=\"de\" lang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "id/articles/sejarah-penemuan-tulisan/index.html": {
+      "before_sha256": "bfdd2b4707d9852d57c1404cf8190f7bffb7aa5367e2c84cabe77f843bd25946",
+      "after_sha256": "955a9531a44c9a2aa8e518c3299fde94fcc2c1c2b4f070b10a5088a6b5b6d52a",
+      "fragments": [
+        [
+          7002,
+          "<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/writing-changed-human-history/\">\n",
+          ""
+        ],
+        [
+          8219,
+          "<a href=\"/de/articles/writing-changed-human-history/\" hreflang=\"de\" lang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "articles/age-of-universe-13-8-billion-years/index.html": {
+      "before_sha256": "449962aaddfdc740367f3692ac54b2e56d52becbd78b277d3dbdd30460279442",
+      "after_sha256": "cd9361717fd03fd2d9c255823020ae990990e6846f87c0c452d4503036c8a75d",
+      "fragments": [
+        [
+          6824,
+          "<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/age-of-universe-13-8-billion-years/\">\n",
+          ""
+        ],
+        [
+          7811,
+          "<a href=\"/de/articles/age-of-universe-13-8-billion-years/\" hreflang=\"de\" lang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "en/articles/age-of-universe-13-8-billion-years/index.html": {
+      "before_sha256": "a3cf9a86e9f43618989f38a7b29425fcf4cb4ec2f1731619216417f63d9ebe47",
+      "after_sha256": "04b6804b747746750850922f290ce17fd4ea0c75522a0d4ec0e38035f9c4ea98",
+      "fragments": [
+        [
+          7225,
+          "<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/age-of-universe-13-8-billion-years/\">\n",
+          ""
+        ],
+        [
+          8220,
+          "<a href=\"/de/articles/age-of-universe-13-8-billion-years/\" hreflang=\"de\" lang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    },
+    "id/articles/usia-alam-semesta-13-8-miliar-tahun/index.html": {
+      "before_sha256": "076ca8a3410381f5a1ee38fee06c699ff1b68d9140b6dcf0421b35c98280bac9",
+      "after_sha256": "9aa6647bab5ba34d2f4ea7d9a2e59152c3f68b005eadf8e84b1d2bc35a6aba4e",
+      "fragments": [
+        [
+          6479,
+          "<link rel=\"alternate\" hreflang=\"de\" href=\"https://ahmedalhafiz.com/de/articles/age-of-universe-13-8-billion-years/\">\n",
+          ""
+        ],
+        [
+          7742,
+          "<a href=\"/de/articles/age-of-universe-13-8-billion-years/\" hreflang=\"de\" lang=\"de\">DE</a>",
+          ""
+        ]
+      ]
+    }
+  }
+}
