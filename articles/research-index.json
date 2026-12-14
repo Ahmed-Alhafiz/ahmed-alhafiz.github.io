@@ -11,6 +11,19 @@
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
     {
+      "slug": "battle-of-siffin-arbitration",
+      "title": "معركة صفين: لماذا اقتتل علي ومعاوية، وما حقيقة التحكيم ونشأة الخوارج؟",
+      "summary": "تحقيق في أسباب معركة صفين ونتائجها، وحديث عمار بن ياسر، ووثيقة التحكيم، ونشأة الخوارج، بين المصادر التاريخية والحديثية والدراسات الحديثة.",
+      "type": "تحقيق تاريخي وديني ونفسي",
+      "version": "2.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "author_review_complete_external_review_pending",
+      "book": "juhayman",
+      "url": "https://ahmedalhafiz.com/articles/battle-of-siffin-arbitration/"
+    },
+    {
       "slug": "abdullah-ibn-saba",
       "title": "من هو عبد الله بن سبأ؟ حقيقة دوره في الفتنة الكبرى ونشأة التشيع",
       "summary": "تحقيق في حقيقة عبد الله بن سبأ، وروايات الطبري وسيف بن عمر ومصادر الفرق، وحدود دوره في الفتنة الكبرى ونشأة التشيع.",
