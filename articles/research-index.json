@@ -11,6 +11,19 @@
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
     {
+      "slug": "ibn-al-athir-al-kamil-history",
+      "title": "ابن الأثير وكتاب الكامل في التاريخ: لماذا تردد في تدوين أخبار المغول؟",
+      "summary": "من هو ابن الأثير؟ تحقيق في كتاب الكامل في التاريخ، ومنهج جمع الأخبار، وشهادته عن المغول، وحدود معرفة المؤرخ والعبرة والتثبت.",
+      "type": "تحقيق تاريخي وفكري وديني",
+      "version": "2.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "author_review_complete_external_review_pending",
+      "book": "kitab-al-kutub",
+      "url": "https://ahmedalhafiz.com/articles/ibn-al-athir-al-kamil-history/"
+    },
+    {
       "slug": "ibn-khaldun-muqaddimah-fall-of-states",
       "title": "من هو ابن خلدون؟ ماذا تكشف مقدمته عن أسباب سقوط الدول؟",
       "summary": "من هو ابن خلدون؟ قراءة في المقدمة ونظرية العصبية وأطوار الدول والخلافة والضرائب والظلم، واختبار تفسيره لسقوط العباسيين والمماليك.",

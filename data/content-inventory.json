@@ -29,6 +29,23 @@
   },
   "items": [
     {
+      "slug": "ibn-al-athir-al-kamil-history",
+      "url": "https://ahmedalhafiz.com/articles/ibn-al-athir-al-kamil-history/",
+      "class": "supporting_brief",
+      "book_cluster": "kitab-al-kutub",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "ابن الأثير وكتاب الكامل في التاريخ وشهادته عن المغول وحدود الخبر التاريخي",
+      "does_not_target": [
+        "أسباب سقوط بغداد سنة 1258",
+        "منهج ابن كثير في البداية والنهاية",
+        "نظرية ابن خلدون في العصبية"
+      ],
+      "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
+      "reason": "Distinct reader question; approved Arabic article with 24 reference groups."
+    },
+    {
       "slug": "ibn-khaldun-muqaddimah-fall-of-states",
       "url": "https://ahmedalhafiz.com/articles/ibn-khaldun-muqaddimah-fall-of-states/",
       "class": "supporting_brief",
@@ -1993,7 +2010,7 @@
   "current_counts": {
     "pillar": 4,
     "pillar_candidate": 0,
-    "supporting_brief": 81,
+    "supporting_brief": 82,
     "literary_guide": 2,
     "hold_for_review": 0
   }
