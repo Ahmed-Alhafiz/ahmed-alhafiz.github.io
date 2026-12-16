@@ -29,6 +29,58 @@
   },
   "items": [
     {
+      "slug": "jesus-descent-in-islam",
+      "url": "https://ahmedalhafiz.com/articles/jesus-descent-in-islam/",
+      "class": "supporting_brief",
+      "book_cluster": "juhayman",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "نزول عيسى عليه السلام وحياته وموعد نزوله وصلاته خلف المهدي",
+      "does_not_target": [
+        "أصل أحاديث المهدي",
+        "صفات الدجال",
+        "ترتيب العلامات الكبرى"
+      ],
+      "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
+      "reason": "Distinct reader question; approved Arabic article with references and public PDF; internal appendix excluded."
+    },
+    {
+      "slug": "saved-sect-hadith",
+      "url": "https://ahmedalhafiz.com/articles/saved-sect-hadith/",
+      "class": "supporting_brief",
+      "book_cluster": "juhayman",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "صحة حديث افتراق الأمة والفرقة الناجية وزيادة الوعيد",
+      "does_not_target": [
+        "نشأة الخوارج",
+        "شروط التكفير",
+        "معنى البيعة"
+      ],
+      "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
+      "reason": "Distinct reader question; approved Arabic article with references and public PDF; internal appendix excluded."
+    },
+    {
+      "slug": "duhayma-fitna-hadith",
+      "url": "https://ahmedalhafiz.com/articles/duhayma-fitna-hadith/",
+      "class": "supporting_brief",
+      "book_cluster": "juhayman",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "معنى فتنة الدهيماء والأحلاس والسراء وصحة حديثها وهل بدأت",
+      "does_not_target": [
+        "أصل أحاديث المهدي",
+        "صفات السفياني",
+        "ترتيب العلامات الكبرى",
+        "تفاصيل حادثة الحرم"
+      ],
+      "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
+      "reason": "Distinct reader question; approved Arabic article with references and public PDF; internal appendix excluded."
+    },
+    {
       "slug": "mamluk-sultanate-history",
       "url": "https://ahmedalhafiz.com/articles/mamluk-sultanate-history/",
       "class": "supporting_brief",
@@ -1959,7 +2011,7 @@
   "current_counts": {
     "pillar": 4,
     "pillar_candidate": 0,
-    "supporting_brief": 79,
+    "supporting_brief": 82,
     "literary_guide": 2,
     "hold_for_review": 0
   }
