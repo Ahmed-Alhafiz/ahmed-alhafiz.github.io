@@ -29,6 +29,23 @@
   },
   "items": [
     {
+      "slug": "ibn-khaldun-muqaddimah-fall-of-states",
+      "url": "https://ahmedalhafiz.com/articles/ibn-khaldun-muqaddimah-fall-of-states/",
+      "class": "supporting_brief",
+      "book_cluster": "kitab-al-kutub",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "من هو ابن خلدون ومقدمته ونظرية العصبية وأسباب سقوط الدول",
+      "does_not_target": [
+        "تاريخ الدولة المملوكية",
+        "تفاصيل سقوط بغداد",
+        "منهج ابن كثير في التاريخ"
+      ],
+      "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
+      "reason": "Distinct reader question; approved Arabic article with 35 reference groups."
+    },
+    {
       "slug": "shajar-al-durr-history",
       "url": "https://ahmedalhafiz.com/articles/shajar-al-durr-history/",
       "class": "supporting_brief",
@@ -1976,7 +1993,7 @@
   "current_counts": {
     "pillar": 4,
     "pillar_candidate": 0,
-    "supporting_brief": 80,
+    "supporting_brief": 81,
     "literary_guide": 2,
     "hold_for_review": 0
   }
