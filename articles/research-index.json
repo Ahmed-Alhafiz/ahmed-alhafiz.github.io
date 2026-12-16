@@ -11,6 +11,19 @@
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
     {
+      "slug": "shajar-al-durr-history",
+      "title": "من هي شجرة الدر؟ كيف حكمت مصر ولماذا قُتلت؟",
+      "summary": "من هي شجرة الدر؟ تحقيق في نشأتها وحكمها لمصر وعلاقتها بأيبك، ونقودها ورسالتها إلى قطز، والجدل الفقهي والسياسي حول سلطنتها وأسباب مقتلها.",
+      "type": "تحقيق تاريخي وأثري وفقهي",
+      "version": "2.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "author_review_complete_external_review_pending",
+      "book": "kitab-al-kutub",
+      "url": "https://ahmedalhafiz.com/articles/shajar-al-durr-history/"
+    },
+    {
       "slug": "mamluk-sultanate-history",
       "title": "من هم المماليك؟ كيف قامت دولتهم في مصر والشام ولماذا سقطت؟",
       "summary": "من هم المماليك؟ نشأة دولتهم في مصر والشام، والبحرية والبرجية، ونظام الرق العسكري والإقطاع والوقف والقضاء، وأسباب سقوط السلطنة سنة 1517م.",
