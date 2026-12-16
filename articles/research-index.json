@@ -11,6 +11,19 @@
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
     {
+      "slug": "ibn-khaldun-muqaddimah-fall-of-states",
+      "title": "من هو ابن خلدون؟ ماذا تكشف مقدمته عن أسباب سقوط الدول؟",
+      "summary": "من هو ابن خلدون؟ قراءة في المقدمة ونظرية العصبية وأطوار الدول والخلافة والضرائب والظلم، واختبار تفسيره لسقوط العباسيين والمماليك.",
+      "type": "تحقيق تاريخي وفكري وفقهي واقتصادي",
+      "version": "2.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "author_review_complete_external_review_pending",
+      "book": "kitab-al-kutub",
+      "url": "https://ahmedalhafiz.com/articles/ibn-khaldun-muqaddimah-fall-of-states/"
+    },
+    {
       "slug": "shajar-al-durr-history",
       "title": "من هي شجرة الدر؟ كيف حكمت مصر ولماذا قُتلت؟",
       "summary": "من هي شجرة الدر؟ تحقيق في نشأتها وحكمها لمصر وعلاقتها بأيبك، ونقودها ورسالتها إلى قطز، والجدل الفقهي والسياسي حول سلطنتها وأسباب مقتلها.",
