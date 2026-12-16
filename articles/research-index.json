@@ -7,9 +7,22 @@
     "profile": "https://ahmedalhafiz.com/about/"
   },
   "review_register": "https://ahmedalhafiz.com/research-status/",
-  "generated": "2026-12-14",
+  "generated": "2026-12-16",
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
+    {
+      "slug": "mamluk-sultanate-history",
+      "title": "من هم المماليك؟ كيف قامت دولتهم في مصر والشام ولماذا سقطت؟",
+      "summary": "من هم المماليك؟ نشأة دولتهم في مصر والشام، والبحرية والبرجية، ونظام الرق العسكري والإقطاع والوقف والقضاء، وأسباب سقوط السلطنة سنة 1517م.",
+      "type": "تحقيق تاريخي وفقهي واقتصادي",
+      "version": "2.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "author_review_complete_external_review_pending",
+      "book": "kitab-al-kutub",
+      "url": "https://ahmedalhafiz.com/articles/mamluk-sultanate-history/"
+    },
     {
       "slug": "ibn-kathir-al-bidaya-wal-nihaya",
       "title": "كتاب البداية والنهاية لابن كثير: هل كل ما فيه صحيح؟",
