@@ -29,6 +29,23 @@
   },
   "items": [
     {
+      "slug": "shajar-al-durr-history",
+      "url": "https://ahmedalhafiz.com/articles/shajar-al-durr-history/",
+      "class": "supporting_brief",
+      "book_cluster": "kitab-al-kutub",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "من هي شجرة الدر وحكمها لمصر ومقتلها ونقودها ووثائقها",
+      "does_not_target": [
+        "تاريخ الدولة المملوكية",
+        "سيرة الظاهر بيبرس",
+        "تفاصيل سقوط بغداد"
+      ],
+      "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
+      "reason": "Distinct reader question; approved Arabic article with 33 reference groups."
+    },
+    {
       "slug": "mamluk-sultanate-history",
       "url": "https://ahmedalhafiz.com/articles/mamluk-sultanate-history/",
       "class": "supporting_brief",
@@ -1959,7 +1976,7 @@
   "current_counts": {
     "pillar": 4,
     "pillar_candidate": 0,
-    "supporting_brief": 79,
+    "supporting_brief": 80,
     "literary_guide": 2,
     "hold_for_review": 0
   }
