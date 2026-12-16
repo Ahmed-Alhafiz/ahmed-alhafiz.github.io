@@ -6,6 +6,46 @@
   "language": "ar",
   "items": [
     {
+      "id": "https://ahmedalhafiz.com/articles/saved-sect-hadith/",
+      "url": "https://ahmedalhafiz.com/articles/saved-sect-hadith/",
+      "title": "من هي الفرقة الناجية؟ صحة حديث «كلها في النار إلا واحدة» وافتراق الأمة إلى 73 فرقة",
+      "summary": "تحقيق في صحة حديث افتراق الأمة إلى 73 فرقة، وزيادة كلها في النار إلا واحدة، ومعنى الفرقة الناجية والجماعة وحدود الوعيد والتكفير.",
+      "content_text": "تحقيق في صحة حديث افتراق الأمة إلى 73 فرقة، وزيادة كلها في النار إلا واحدة، ومعنى الفرقة الناجية والجماعة وحدود الوعيد والتكفير.",
+      "date_published": "2026-12-16T06:25:00+01:00",
+      "date_modified": "2026-12-16T06:25:00+01:00",
+      "tags": [
+        "author_review_complete_external_review_pending",
+        "juhayman"
+      ],
+      "attachments": [
+        {
+          "url": "https://ahmedalhafiz.com/articles/saved-sect-hadith/article.pdf",
+          "mime_type": "application/pdf",
+          "size_in_bytes": 186016
+        }
+      ]
+    },
+    {
+      "id": "https://ahmedalhafiz.com/articles/duhayma-fitna-hadith/",
+      "url": "https://ahmedalhafiz.com/articles/duhayma-fitna-hadith/",
+      "title": "فتنة الدهيماء: هل نحن فيها؟ وما صحة حديث الأحلاس والسراء؟",
+      "summary": "تحقيق في معنى فتنة الدهيماء والأحلاس والسراء، وخلاف المحدثين في ثبوت حديث ابن عمر، وحدود تنزيل أخبار الفتن على واقعنا.",
+      "content_text": "تحقيق في معنى فتنة الدهيماء والأحلاس والسراء، وخلاف المحدثين في ثبوت حديث ابن عمر، وحدود تنزيل أخبار الفتن على واقعنا.",
+      "date_published": "2026-12-16T06:25:00+01:00",
+      "date_modified": "2026-12-16T06:25:00+01:00",
+      "tags": [
+        "author_review_complete_external_review_pending",
+        "juhayman"
+      ],
+      "attachments": [
+        {
+          "url": "https://ahmedalhafiz.com/articles/duhayma-fitna-hadith/article.pdf",
+          "mime_type": "application/pdf",
+          "size_in_bytes": 188077
+        }
+      ]
+    },
+    {
       "id": "https://ahmedalhafiz.com/articles/ibn-kathir-al-bidaya-wal-nihaya/",
       "url": "https://ahmedalhafiz.com/articles/ibn-kathir-al-bidaya-wal-nihaya/",
       "title": "كتاب البداية والنهاية لابن كثير: هل كل ما فيه صحيح؟",
