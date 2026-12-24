@@ -988,3 +988,7 @@ html[lang=id] .readbar .destination{line-height:1.25}
 .home .selected-reading-list p{font-size:15px;line-height:1.6;color:var(--soft);margin-block:6px}
 .home .home-review-note{font:400 15px/1.7 Sans;color:var(--soft);margin-block:18px}
 .home .home-review-note a{color:var(--gold);text-decoration:underline}
+
+/* Restore the approved independent-evidence and review disclosures. */
+.research-disclosure{font-size:clamp(15px,2.4vw,17px);line-height:1.75;color:var(--soft);border-block-start:1px solid var(--line);padding-block:14px;margin-block:16px;overflow-wrap:anywhere}
+.research-disclosure p{margin-block:4px 10px}.research-disclosure a{color:var(--gold);display:inline-flex;align-items:center;min-height:44px;text-decoration:underline}

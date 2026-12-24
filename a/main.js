@@ -288,7 +288,7 @@ function begin(){
    sorts.textContent=f.sort.value==='0'?sortText:f.sort.selectedOptions[0].textContent;
    bookLabel.hidden=!(f.book.value||f.topic.value);
    bookLabel.textContent=[f.book.value?f.book.selectedOptions[0].textContent:'',f.topic.value?f.topic.selectedOptions[0].textContent:''].filter(Boolean).join(' · ');
-   total.value=w[26]+' · '+num(count);
+   total.value=total.dataset.unit?((lang==='ar'||lang==='id')?num(count)+' / '+num(collection.length)+' '+total.dataset.unit:num(count)+' '+total.dataset.unit):w[26]+' · '+num(count);
    empty.hidden=count!==0;empty.textContent=w[savedOnly&&data.marks.length===0?29:28];
    reset.hidden=!p.toString();
    if(push){try{let dest=page+(p.toString()?'?'+p.toString():'');if(local)local.replace(dest);else history.replaceState(null,'',dest)}catch{}}
