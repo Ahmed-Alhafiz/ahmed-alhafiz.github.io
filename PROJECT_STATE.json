@@ -3,12 +3,12 @@
   "project": "ahmed-alhafiz.github.io",
   "source_of_truth": "GitHub",
   "branch": "review/v13-rc2-20261224",
-  "head_sha": "5c2d2d2ba1f140973b312ea047dfebcab8cf43f6",
-  "head_sha_semantics": "Last fully tested code commit; documentation checkpoint is a descendant.",
-  "status": "v13_rc2_review_blocked_not_ready",
+  "head_sha": "4172775eb5db3c7c359f3781087a22250f1fad97",
+  "head_sha_semantics": "Last fully audited source commit; final documentation-only descendant carries this checkpoint.",
+  "status": "v13_rc2_final_policy_pending",
   "updated_at": "2026-12-24",
-  "current_task": "Finish mandatory RC2 release gates; author authorized publication conditional on successful full verification.",
-  "next_action": "Finish historical content-preservation migration and legacy UX/visual tests; restore footer channels; complete full diff review and rerun required gates before merging. Do not add new features.",
+  "current_task": "Publish author-authorized V13 RC2 via protected PR #305 after all required gates pass.",
+  "next_action": "Confirm six required checks on documentation-only descendant, merge #305, verify Pages deployment and live site.",
   "latest_site_audit_checkpoint": {
     "verified_at": "2026-10-03T20:54:44+02:00",
     "pull_request": 148,
@@ -206,9 +206,8 @@
     "Five missing local overlay assets verified in remote initial tree; original ZIP raw materialization unavailable."
   ],
   "blockers": [
-    "Migrate exact historical markup tests only after strict semantic preservation proof for all protected current editions and source bodies. All 11 originals pass on protected base, and 50 ID reading bodies match sequentially; do not treat these as completion of current historical gates.",
-    "Legacy UX and visual checks still expect old selectors and footer contracts; restore missing official footer channels and migrate only after behavior/geometry validation.",
-    "Full changed-file diff review and PR policy not complete. No production merge or indexing. House101 purchase checkout externally unverified. No real-device Safari or field performance claims."
+    "Final PR policy and checks on documentation-only descendant pending; no bypass.",
+    "External checkout, real-device Safari and field performance not independently verified."
   ],
   "monitoring_runbook": [
     "Wait for new Google crawl data; do not repeat sitemap or indexing submissions without a new reason.",
@@ -1051,5 +1050,33 @@
       "Legacy UX and visual checks still expect old selectors and footer contracts; restore missing official footer channels and migrate only after behavior/geometry validation.",
       "Full changed-file diff review and PR policy not complete. No production merge or indexing. House101 purchase checkout externally unverified. No real-device Safari or field performance claims."
     ]
+  },
+  "v13_rc2_final_review_20261224": {
+    "source_commit": "4172775eb5db3c7c359f3781087a22250f1fad97",
+    "pr": 305,
+    "draft": false,
+    "base": "940d2bd428b51d212ac3300876f185ef3bc64773",
+    "tree_files": 950,
+    "added": 351,
+    "modified": 318,
+    "deleted": 0,
+    "all_blob_digests_match": true,
+    "review": "Complete changed-file inventory and machine-assisted semantic, source, code and asset inspection; not independent fact-check of all article claims.",
+    "pages": 307,
+    "reading_bodies": 264,
+    "baseline_legacy_tests": 11,
+    "source_destinations": 3662,
+    "search_entries": 14735,
+    "browser": {
+      "total": 574,
+      "passed": 574,
+      "failed": 0,
+      "job": 159762606016
+    },
+    "required_checks_passed": 5,
+    "required_checks_total": 6,
+    "independent_compare": "success",
+    "remaining": "PR policy, final documentation-only descendant checks, official merge and Pages deployment verification",
+    "author_authorization": "Immediate publication, no protection bypass."
   }
 }
