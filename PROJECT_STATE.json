@@ -3,12 +3,12 @@
   "project": "ahmed-alhafiz.github.io",
   "source_of_truth": "GitHub",
   "branch": "review/v13-rc2-20261224",
-  "head_sha": "90963b9023ab8317b3f5b5e382101fb9f064889c",
-  "head_sha_semantics": "Last tested code commit; a documentation-only checkpoint may be a descendant.",
+  "head_sha": "e27210e5aaec37134c5adfa52b54bc5adb8021c0",
+  "head_sha_semantics": "Last completed code CI commit. Latest candidate code is recorded in v13_rc2_progress_20261224; documentation checkpoint is a descendant.",
   "status": "v13_rc2_review_blocked_not_ready",
   "updated_at": "2026-12-24",
-  "current_task": "Prepare V13 RC2 for publication without merging or deploying.",
-  "next_action": "Compare protected current content to reviewed originals, restore missing translation-unit mappings and reading paths; migrate visual selectors to the new DOM without weakening behavior; rerun all required checks; finish complete diff review and obtain explicit publication approval.",
+  "current_task": "Finish V13 RC2 protected review and publish only when all required gates and actual interaction tests pass.",
+  "next_action": "Inspect latest independent comparison, restore dynamic catalogue semantics, address actual editorial/metadata/accessibility issues; migrate historical checks to verified content equivalence without weakening; pass actual visual tests and all six required checks; complete diff review. User has authorized release conditional on success.",
   "latest_site_audit_checkpoint": {
     "verified_at": "2026-10-03T20:54:44+02:00",
     "pull_request": 148,
@@ -128,46 +128,59 @@
   },
   "last_verified": {
     "base_sha": "940d2bd428b51d212ac3300876f185ef3bc64773",
-    "code_sha": "90963b9023ab8317b3f5b5e382101fb9f064889c",
+    "code_sha": "e27210e5aaec37134c5adfa52b54bc5adb8021c0",
     "pr": 305,
     "checks": {
       "governance": {
         "status": "success",
-        "run": 51665405839
+        "run": 51670825490
       },
       "citation_metadata": {
         "status": "success",
-        "run": 51665405940
+        "run": 51670825434
       },
       "research_architecture": {
         "status": "success",
-        "run": 51665405866
+        "run": 51670825503
       },
       "site_integrity": {
         "status": "failure",
-        "run": 51665405769
+        "run": 51670825472
       },
       "visual_review": {
         "status": "failure",
-        "run": 51665405777
+        "run": 51670825549
       },
       "pr_policy": {
         "status": "failure",
-        "run": 51665402408
+        "run": 51670822344
+      },
+      "independent_comparison": {
+        "status": "failure",
+        "run": 51670825442
       }
     },
-    "initial_transfer": {
-      "matched_paths": 652,
-      "added": 343,
-      "modified": 309,
-      "deleted": 0,
-      "total_files": 942
-    },
-    "local_static_check": {
-      "scope": "original recovered 307 HTML pages, before subsequent repairs",
+    "evidence": {
+      "comparison_sha": "0793fdc0acec91ec1940c8ceb11ef639e9221e13",
+      "comparison_run": 51669865663,
+      "html_pages_including_nonpublic": 309,
+      "public_pages": 307,
+      "reading_pages": 264,
+      "approved_units": 1251,
+      "exact_units": 1207,
+      "verified_destination_annotation_units": 40,
+      "missing_dynamic_catalogue_counters": 4,
+      "changed_units": 0,
+      "internal_links_checked": 19917,
+      "missing_internal_links": 0,
       "duplicate_ids": 0,
-      "aria_idrefs_checked": 2652,
-      "missing_aria_idrefs": 0
+      "canonical_hreflang_structured_field_drift": 0,
+      "reading_block_differences": 96,
+      "local_classification": {
+        "verified_language_annotations": 66,
+        "missing_section_headings": 27,
+        "title_punctuation": 3
+      }
     }
   },
   "unverified": [
@@ -176,10 +189,12 @@
     "Five missing local overlay assets verified in remote initial tree; original ZIP raw materialization unavailable."
   ],
   "blockers": [
-    "Site integrity: historical multilingual HTML snapshot mismatch; independently prove current approved content parity, do not bypass historical checks.",
-    "Visual review: old header/navigation selectors conflict with new design; preserve behavioral guarantees and run actual browser tests.",
-    "PR policy: full diff review remains unconfirmed; never tick without review.",
-    "Local full clone and localhost browser navigation unavailable in this environment."
+    "Historical translation checks still use old HTML hashes; verify semantic preservation before any migration, never just reset baselines.",
+    "Site and visual gates require semantic repairs and faithful selector migration; actual browser interaction checks not yet passed.",
+    "Four catalogue counters need legitimate mapping; 40 verified language labels should be distinguished from editorial text.",
+    "Complete diff review and PR policy not yet passed; no false checkbox.",
+    "Local direct browser navigation unavailable; use GitHub Actions actual browser.",
+    "No production merge, deployment, indexing or external checkout verification."
   ],
   "monitoring_runbook": [
     "Wait for new Google crawl data; do not repeat sitemap or indexing submissions without a new reason.",
@@ -854,5 +869,84 @@
         "Temporary QA screenshots/scripts are scratch-only and reproducible from GitHub Actions. Required source and preservation report are tracked; final publication evidence is in the PR."
       ]
     }
+  },
+  "v13_rc2_progress_20261224": {
+    "date": "2026-12-24",
+    "base_sha": "940d2bd428b51d212ac3300876f185ef3bc64773",
+    "latest_code_sha": "7c2794e77ccca1e55a0ae5e93dfe79c86f294fc1",
+    "last_completed_test_sha": "e27210e5aaec37134c5adfa52b54bc5adb8021c0",
+    "pr": 305,
+    "draft": true,
+    "published": false,
+    "authorization": "User explicitly authorized automatic publication only after successful full verification. Do not merge while any required gate fails; no additional permission is required once conditions are met.",
+    "evidence": {
+      "comparison_sha": "0793fdc0acec91ec1940c8ceb11ef639e9221e13",
+      "comparison_run": 51669865663,
+      "html_pages_including_nonpublic": 309,
+      "public_pages": 307,
+      "reading_pages": 264,
+      "approved_units": 1251,
+      "exact_units": 1207,
+      "verified_destination_annotation_units": 40,
+      "missing_dynamic_catalogue_counters": 4,
+      "changed_units": 0,
+      "internal_links_checked": 19917,
+      "missing_internal_links": 0,
+      "duplicate_ids": 0,
+      "canonical_hreflang_structured_field_drift": 0,
+      "reading_block_differences": 96,
+      "local_classification": {
+        "verified_language_annotations": 66,
+        "missing_section_headings": 27,
+        "title_punctuation": 3
+      }
+    },
+    "checks": {
+      "governance": {
+        "status": "success",
+        "run": 51670825490
+      },
+      "citation_metadata": {
+        "status": "success",
+        "run": 51670825434
+      },
+      "research_architecture": {
+        "status": "success",
+        "run": 51670825503
+      },
+      "site_integrity": {
+        "status": "failure",
+        "run": 51670825472
+      },
+      "visual_review": {
+        "status": "failure",
+        "run": 51670825549
+      },
+      "pr_policy": {
+        "status": "failure",
+        "run": 51670822344
+      },
+      "independent_comparison": {
+        "status": "failure",
+        "run": 51670825442
+      }
+    },
+    "changes": [
+      "Restored 75 approved translation-unit IDs in nine Indonesian articles and three answer jumps.",
+      "Restored all 94 Indonesian home/about support units, substantive author information in four languages, bilingual author identity and canonical book title.",
+      "Separated excerpt controls from three approved text units.",
+      "Restored 27 reading section headings and three title punctuation marks across 28 pages; commit e27210e5aaec37134c5adfa52b54bc5adb8021c0",
+      "Restored dedicated approved social image metadata in four pages; commit 7c2794e77ccca1e55a0ae5e93dfe79c86f294fc1; rerun pending.",
+      "House101 purchase links in Arabic, English and German book pages retained; external live checkout could not be independently verified.",
+      "Added independent read-only comparison workflow and tracked-source snapshots for diagnostics; remove temporary snapshot export when no longer needed."
+    ],
+    "limits": [
+      "Historical translation checks still use old HTML hashes; verify semantic preservation before any migration, never just reset baselines.",
+      "Site and visual gates require semantic repairs and faithful selector migration; actual browser interaction checks not yet passed.",
+      "Four catalogue counters need legitimate mapping; 40 verified language labels should be distinguished from editorial text.",
+      "Complete diff review and PR policy not yet passed; no false checkbox.",
+      "Local direct browser navigation unavailable; use GitHub Actions actual browser.",
+      "No production merge, deployment, indexing or external checkout verification."
+    ]
   }
 }
