@@ -992,3 +992,11 @@ html[lang=id] .readbar .destination{line-height:1.25}
 /* Restore the approved independent-evidence and review disclosures. */
 .research-disclosure{font-size:clamp(15px,2.4vw,17px);line-height:1.75;color:var(--soft);border-block-start:1px solid var(--line);padding-block:14px;margin-block:16px;overflow-wrap:anywhere}
 .research-disclosure p{margin-block:4px 10px}.research-disclosure a{color:var(--gold);display:inline-flex;align-items:center;min-height:44px;text-decoration:underline}
+
+/* Preserve German home discovery in a compact native disclosure. */
+.restored-german-reading{max-width:760px;margin:20px auto;color:var(--soft)}
+.restored-german-reading summary{min-height:44px}
+.restored-german-reading section{margin:18px 0;scroll-margin-top:100px}
+.restored-german-reading h3{color:var(--gold);font-size:17px}
+.restored-german-reading ul{margin:8px 0;padding-inline-start:22px}
+.restored-german-reading li a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;line-height:1.55}

@@ -20,6 +20,8 @@ import sys
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
+from reader_surface_integrity import parse as parse_surface, language_links, featured_cards, absolute
+from reviewed_source_integrity import normalized as normalized_source
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -177,11 +179,11 @@ def multilingual(item):
         xd = alts.get("x-default")
         if xd not in set(editions.values()): die(f"{rel}: x-default must target one canonical language edition")
         seen_xdefault.append(xd)
-        m = LANGS_RE.search(html)
-        if not m: die(f"{rel}: visible multilingual language switch missing")
-        visible = {lang.lower(): route(href) for href, lang in A_RE.findall(m.group(1)) if lang.lower() in editions}
-        for lang, target in switch_expected.items():
-            if visible.get(lang) != target: die(f"{rel}: visible {lang} switch drift")
+        try:
+            surface = parse_surface(html)
+            language_links(surface, editions)
+        except AssertionError as exc:
+            die(f"{rel}: {exc}")
     if len(set(seen_xdefault)) != 1: die(f"{item['slug']}: language editions disagree on x-default")
 
 def index_data():
@@ -233,9 +235,9 @@ def index_data():
                     citation_graph(x["german_url"], [])
                     german = page_path(x["german_url"]).read_text(encoding="utf-8")
                     visible_body = german.split('<article class="article-body">', 1)[1].split('</article>', 1)[0]
-                    links = set(unescape(v) for v in re.findall(r'href="([^"]+)"', visible_body))
+                    links = {normalized_source(unescape(v)) for v in re.findall(r'href="([^"]+)"', visible_body)}
                     german_citations = article(german, x["german_url"])["citation"]
-                    if not set(german_citations).issubset(links):
+                    if not {normalized_source(v) for v in german_citations}.issubset(links):
                         die(f"{s}: German structured citations not visible in article body")
                 else:
                     if len(expected_citations) < 3: die(f"{s}: multilingual guide lacks primary-source inventory")
@@ -317,13 +319,12 @@ def surfaces(indexed):
             if br not in page_path(iu).read_text(encoding="utf-8"): die(f"{x['slug']}: Indonesian article lost its original Arabic book destination")
 
 def english_homepage(expected):
-    path = ROOT / "en/index.html"
-    html = path.read_text(encoding="utf-8")
-    parser = HomeReading(); parser.feed(html)
-    if '/en/articles/' not in parser.links:
+    p = parse_surface((ROOT / "en/index.html").read_text(encoding="utf-8"))
+    if '/en/articles/' not in p.main_links:
         die('en/index.html: visible route to complete English catalogue missing')
-    if any('https://ahmedalhafiz.com' + href not in expected for href, _ in parser.selected):
+    if any(url not in expected for url, _ in featured_cards(p)):
         die('en/index.html: selected article is not a published English edition')
+
 
 def hub_structured_inventory(indexed):
     """Keep each language hub's visible inventory and ItemList in lockstep."""
@@ -364,72 +365,56 @@ def hub_structured_inventory(indexed):
 
 def homepage_structured_inventory(indexed):
     configs = (
-        ("index.html", "ar", "url", "https://ahmedalhafiz.com/#featured-research"),
-        ("en/index.html", "en", "english_url", "https://ahmedalhafiz.com/en/#featured-research"),
-        ("de/index.html", "de", "german_url", "https://ahmedalhafiz.com/de/#featured-research"),
+        ("index.html", "ar", "url", "https://ahmedalhafiz.com/#featured-research", "/articles/"),
+        ("en/index.html", "en", "english_url", "https://ahmedalhafiz.com/en/#featured-research", "/en/articles/"),
+        ("de/index.html", "de", "german_url", "https://ahmedalhafiz.com/de/#featured-research", "/de/articles/"),
+        ("id/index.html", "id", "indonesian_url", "https://ahmedalhafiz.com/id/#featured-research", "/id/articles/"),
     )
-    for rel, language, url_key, list_id in configs:
+    for rel, language, url_key, list_id, hub in configs:
         html = (ROOT / rel).read_text(encoding="utf-8")
         parser = LD(); parser.feed(html)
-        target = None
-        for raw in parser.blocks:
-            data = json.loads(raw)
-            nodes = data.get("@graph", []) if isinstance(data, dict) else []
-            target = next(
-                (node for node in nodes if isinstance(node, dict) and node.get("@id") == list_id),
-                target,
-            )
-        if target is None:
-            die(f"{rel}: homepage research ItemList missing")
-        expected = {
-            item[url_key]
-            for item in indexed.values()
-            if language in item.get("languages", []) and item.get(url_key)
-        }
-        if language in {'ar', 'en'}:
-            # Homepages show a small selection; hub_structured_inventory still
-            # checks every published edition in the complete article catalogue.
-            visible = HomeReading(); visible.feed(html)
-            hub = '/articles/' if language == 'ar' else '/en/articles/'
-            if hub not in visible.links:
-                die(f'{rel}: visible route to complete article catalogue missing')
-            items = target.get('itemListElement', [])
-            urls = ['https://ahmedalhafiz.com' + href for href, _ in visible.selected]
-            if len(urls) != 3 or len(set(urls)) != 3 or not set(urls) <= expected:
-                die(f'{rel}: expected three distinct published article links')
-            actual = [(item.get('url'), norm(item.get('name', ''))) for item in items]
-            wanted = list(zip(urls, [title for _, title in visible.selected]))
-            if target.get('numberOfItems') != 3 or actual != wanted:
-                die(f'{rel}: homepage schema differs from visible selection/order/titles')
-            if [item.get('position') for item in items] != [1, 2, 3]:
-                die(f'{rel}: selected-article positions drift')
-            continue
-        listed = {
-            item.get("url")
-            for item in target.get("itemListElement", [])
-            if isinstance(item, dict) and item.get("url")
-        }
-        if target.get("numberOfItems") != len(expected) or listed != expected:
-            die(f"{rel}: homepage structured research inventory drift")
-        for url in expected:
-            if route(url) not in html:
-                die(f"{rel}: research URL is structured but not visibly linked: {url}")
+        matches = [node for raw in parser.blocks for node in json.loads(raw).get('@graph', [])
+                   if isinstance(node, dict) and node.get('@id') == list_id]
+        if len(matches) != 1:
+            die(f"{rel}: unique homepage research ItemList missing")
+        target = matches[0]
+        expected = {item[url_key] for item in indexed.values()
+                    if language in item.get('languages', []) and item.get(url_key)}
+        surface = parse_surface(html)
+        try: selection = featured_cards(surface)
+        except AssertionError as exc: die(f'{rel}: {exc}')
+        if hub not in surface.main_links:
+            die(f'{rel}: visible route to complete article catalogue missing')
+        if any(u not in expected for u,_ in selection):
+            die(f'{rel}: featured card is not a published edition in its language')
+        items = target.get('itemListElement', [])
+        actual = [(item.get('url'), norm(item.get('name', ''))) for item in items]
+        if target.get('numberOfItems') != 4 or actual != selection:
+            die(f'{rel}: homepage schema differs from four visible selected cards/order/titles')
+        if [item.get('position') for item in items] != [1,2,3,4]:
+            die(f'{rel}: selected-article positions drift')
+        if language == 'de':
+            # Keep all old German discovery routes as real static links in the
+            # compact disclosure, independent of the four editorial selections.
+            visible_paths = set(surface.main_links)
+            if any(route(u) not in visible_paths for u in expected):
+                die(f'{rel}: full German discovery disclosure incomplete')
+
 
 def indonesian_homepage(indexed, translated):
-    """The faithful homepage has three excerpts; Arabic destinations stay labeled."""
+    """The separately restored original three curated links remain readable."""
     text=(ROOT/"id/index.html").read_text(encoding="utf-8")
     visible=HomeReading();visible.feed(text)
     if '/id/articles/' not in visible.links:die('id/index.html: Indonesian catalogue route missing')
     known=set(indexed)|set(translated)
     selection=[(url if url.startswith('https://') else 'https://ahmedalhafiz.com'+url,title) for url,title in visible.selected]
-    if len(selection)!=3 or len({u for u,_ in selection})!=3 or any(u not in known for u,_ in selection):die('id/index.html: selected article missing from published inventory')
-    if not any(u in translated for u,_ in selection):die('id/index.html: complete Indonesian edition missing from selection')
+    if len(selection)!=3 or len({u for u,_ in selection})!=3 or any(u not in known for u,_ in selection):die('id/index.html: original curated reading missing from published inventory')
+    if not any(u in translated for u,_ in selection):die('id/index.html: complete Indonesian edition missing from original selection')
     for url,_ in selection:
         if url in indexed and not re.search(r'href=["\']'+re.escape(url)+r'["\'][^>]*hreflang=["\']ar["\']',text):die('id/index.html: Arabic destination must retain its language label')
-    ld=LD();ld.feed(text)
-    lists=[n for raw in ld.blocks for n in json.loads(raw).get('@graph',[]) if n.get('@id')=='https://ahmedalhafiz.com/id/#featured-research']
-    if len(lists)!=1 or lists[0].get('numberOfItems')!=3:die('id/index.html: featured ItemList missing')
-    if [(i.get('url'),norm(i.get('name',''))) for i in lists[0].get('itemListElement',[])]!=selection:die('id/index.html: featured ItemList differs from visible excerpts')
+    # The current four-card selection and structured data are verified above;
+    # these original three links remain present in a separate disclosure.
+
 
 def main():
     ar = index_data(); en = {x["english_url"]:{**x,"title":x["english_title"]} for x in ar.values() if x.get("english_url")}
