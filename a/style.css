@@ -936,3 +936,25 @@ html[lang=id] .readbar .destination{line-height:1.25}
 
 /* Publication compatibility: keep old public fragment identifiers. */
 .legacy-anchor{display:block;height:0;min-height:0;scroll-margin-top:100px;overflow:hidden;}
+
+/* Detailed author identity, restored from the approved publication. */
+.biocard #contact-short{display:flex;align-items:center;flex-wrap:wrap;justify-content:center;column-gap:24px;margin-top:19px;color:var(--gold);font:400 15px/1.5 Sans}
+.biocard .profile-latin{color:var(--soft);font-size:15px;margin-top:4px}
+.biocard .actions{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin-block:16px}
+.biocard .actions a{display:inline-flex;align-items:center;min-height:44px;color:var(--gold);text-decoration:underline}
+.profile-details{max-width:760px;margin:42px auto 0;overflow-wrap:anywhere}
+.profile-details .profile-detail{padding-block:26px;border-block-start:1px solid var(--line);scroll-margin-top:96px}
+.profile-details .kicker,.profile-details .track-no{color:var(--gold);font:500 14px/1.6 Sans}
+.profile-details h2{margin-block:8px 16px}
+.profile-details .profile-facts>div,.profile-details .identity-record>div{display:grid;gap:4px;border-block-end:1px solid var(--line);padding-block:12px}
+.profile-details .identity-record{margin-block:18px}
+.profile-details dt,.profile-details .profile-facts span{color:var(--soft);font-size:.85em}
+.profile-details dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.profile-details .track-card{padding-block:8px 14px}
+.profile-details .track-card+.track-card{border-block-start:1px solid var(--line)}
+.profile-details .contact-channels{display:grid;gap:10px}
+.profile-details .contact-channel{display:flex;align-items:center;gap:12px;padding:8px 0;min-height:56px}
+.profile-details .contact-icon svg{width:24px;height:24px;flex-shrink:0}
+.profile-details .contact-text{display:flex;flex-direction:column;min-width:0;overflow-wrap:anywhere}
+.profile-details .contact-text small{color:var(--soft)}
+@media(min-width:650px){.biocard #contact-short,.biocard .actions{justify-content:flex-start}}
