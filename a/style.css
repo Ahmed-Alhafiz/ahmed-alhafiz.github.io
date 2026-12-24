@@ -969,3 +969,8 @@ html[lang=id] .readbar .destination{line-height:1.25}
 .home-author-intro .actions{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:8px 20px}
 .home-author-intro a{display:inline-flex;align-items:center;min-height:44px;color:var(--gold);text-decoration:underline;text-underline-offset:4px}
 .worksGrid .front h3.full-title{font-size:clamp(17px,4.6vw,23px);line-height:1.5;overflow-wrap:anywhere}
+
+/* Preserve the approved Indonesian genre and reading labels on the new cards. */
+.support-card-copy p{font:400 14px/1.6 Sans;color:var(--soft);margin-block:5px}
+.support-card-copy .more{font:500 14px/1.6 Sans;color:var(--gold);display:block;margin-block:6px}
+.author #works>.kicker{color:var(--gold);font:500 14px/1.6 Sans;margin-block-end:6px}
