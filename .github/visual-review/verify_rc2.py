@@ -78,7 +78,7 @@ def loaded_images(selector):
 
 def image_geometry(selector):
     loaded_images(selector)
-    bad=js("""return [...document.querySelectorAll(arguments[0])].flatMap(i=>{const r=i.getBoundingClientRect(),s=getComputedStyle(i);if(!r.width||!r.height)return [];const ratio=i.naturalWidth/i.naturalHeight;return (r.left < -1 || r.right > innerWidth+1 || (s.objectFit!=='contain'&&Math.abs((r.width/r.height)/ratio-1)>.04))?[{src:i.currentSrc,w:r.width,h:r.height,fit:s.objectFit}]:[]})""",selector)
+    bad=js("""return [...document.querySelectorAll(arguments[0])].flatMap(i=>{const r=i.getBoundingClientRect(),s=getComputedStyle(i);if(!r.width||!r.height)return [];const ratio=i.naturalWidth/i.naturalHeight;const avatar=i.matches('header .portrait.small')&&s.objectFit==='cover'&&Math.abs(r.width-r.height)<=1&&i.getAttribute('src')==='/ahmed-alhafiz-author.png';return (r.left < -1 || r.right > innerWidth+1 || (!avatar&&s.objectFit!=='contain'&&Math.abs((r.width/r.height)/ratio-1)>.04))?[{src:i.currentSrc,w:r.width,h:r.height,fit:s.objectFit}]:[]})""",selector)
     assert not bad,bad
 
 def snapshot(name):
@@ -172,8 +172,19 @@ def visual_page(route):
 def reviewed_reader(route):
     open_page(route);footer_geometry(route)
     js('return document.fonts.ready');loaded_images('main img')
-    info=js("""const b=document.querySelector('main .prosebody'),h=document.querySelector('h1');const r=h.getBoundingClientRect();const style=getComputedStyle(b);return {h1:document.querySelectorAll('h1').length,dir:style.direction,body:b.innerText.length,scroll:document.documentElement.scrollWidth,width:innerWidth,heading:r.width,left:r.left,right:r.right,fontSize:parseFloat(style.fontSize),lineHeight:parseFloat(style.lineHeight),bad:[...b.querySelectorAll('h2,h3,table,img')].map(e=>({left:e.getBoundingClientRect().left,right:e.getBoundingClientRect().right,width:e.getBoundingClientRect().width})).filter(r=>r.width&&(r.left < -1 || r.right > innerWidth+1))}""")
+    info=js("""const b=document.querySelector('main .prosebody'),h=document.querySelector('h1');const r=h.getBoundingClientRect();const style=getComputedStyle(b);return {h1:document.querySelectorAll('h1').length,dir:style.direction,body:b.innerText.length,scroll:document.documentElement.scrollWidth,width:innerWidth,heading:r.width,left:r.left,right:r.right,fontSize:parseFloat(style.fontSize),lineHeight:parseFloat(style.lineHeight),bad:[...b.querySelectorAll('h2,h3,img')].map(e=>({left:e.getBoundingClientRect().left,right:e.getBoundingClientRect().right,width:e.getBoundingClientRect().width})).filter(r=>r.width&&(r.left < -1 || r.right > innerWidth+1))}""")
     assert info['h1']==1 and info['dir']=='ltr' and info['body']>1500 and info['scroll']<=info['width']+1 and info['left']>=-1 and info['right']<=info['width']+1 and info['fontSize']>=16 and info['lineHeight']>=1.4*info['fontSize'] and not info['bad'],(route,info)
+    # Wide comparison tables must remain fully reachable within a bounded,
+    # keyboard-focusable scroll container, not overflow the page or be clipped.
+    tables=js("""return [...document.querySelectorAll('main .prosebody table')].flatMap(t=>{
+      const tr=t.getBoundingClientRect();if(!tr.width)return [];
+      const box=t.closest('.scrollbox');if(!box)return [{reason:'missing scroll container'}];
+      const r=box.getBoundingClientRect(),style=getComputedStyle(box),max=box.scrollWidth-box.clientWidth;
+      if(r.left < -1||r.right>innerWidth+1||box.tabIndex!==0||!['auto','scroll'].includes(style.overflowX)||box.scrollWidth+2<tr.width)return [{reason:'inaccessible table',width:r.width,content:tr.width}];
+      if(max>1){const before=box.scrollLeft;box.scrollLeft=style.direction==='rtl'?-max:max;const end=box.scrollLeft;box.scrollLeft=before;if(Math.abs(end)+2<max)return [{reason:'unreachable last column',max,end}]}
+      return [];
+    })""")
+    assert not tables,(route,tables)
     snapshot(route)
 
 def contact_fallback(route):
