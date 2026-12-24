@@ -9,6 +9,7 @@ phrases that either expose internal checking language or overstate review status
 from __future__ import annotations
 
 import re
+from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -53,6 +54,39 @@ BANNED_PATTERNS = {
 # produced. Keep the exact subject phrase narrow; disclosures elsewhere in the
 # same page must still be rejected.
 AI_RESEARCH_SUBJECT_PHRASES = ("real, altered or AI-generated images",)
+
+
+# Mask only the actual attribute name on form controls, not its value or
+# any public text, comments, scripts, or similarly named data attributes.
+ATTRIBUTE_TOKEN = re.compile(r"""\s+([^\s=/<>]+)(?:\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+))?""")
+
+
+def mask_form_hint_attribute_names(text: str) -> str:
+    class Hints(HTMLParser):
+        def __init__(self):
+            super().__init__(convert_charrefs=False)
+            self.offsets = [0]
+            for m in re.finditer(r"\n", text):
+                self.offsets.append(m.end())
+            self.spans = []
+
+        def handle_starttag(self, tag, attrs):
+            if tag not in {"input", "textarea"} or not any(name == "placeholder" for name, _ in attrs):
+                return
+            raw = self.get_starttag_text()
+            line, col = self.getpos()
+            offset = self.offsets[line - 1] + col
+            for token in ATTRIBUTE_TOKEN.finditer(raw, 1 + len(tag)):
+                if token.group(1).lower() == "placeholder":
+                    a, b = token.span(1)
+                    self.spans.append((offset + a, offset + b))
+
+    parser = Hints()
+    parser.feed(text)
+    parser.close()
+    for a, b in reversed(parser.spans):
+        text = text[:a] + " " * (b - a) + text[b:]
+    return text
 
 
 def presentation_match(text: str, label: str, pattern: re.Pattern[str]):
@@ -148,7 +182,8 @@ def main() -> None:
         checked += 1
 
         for label, pattern in BANNED_PATTERNS.items():
-            match = presentation_match(text, label, pattern)
+            scan = mask_form_hint_attribute_names(text) if label == "draft/debug residue" and path.suffix == ".html" else text
+            match = presentation_match(scan, label, pattern)
             if match:
                 snippet = re.sub(r"\s+", " ", match.group(0)).strip()
                 errors.append(f"{rel}: {label}: {snippet!r}")
