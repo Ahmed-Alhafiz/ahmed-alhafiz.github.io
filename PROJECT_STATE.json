@@ -2,13 +2,13 @@
   "schema_version": 1,
   "project": "ahmed-alhafiz.github.io",
   "source_of_truth": "GitHub",
-  "branch": "publish/book-release-details-20261122",
-  "head_sha": "2587461bde5a96a673d6e5ed839e7825ba8d8bb5",
-  "head_sha_semantics": "Verified production base before the book release details update. The pull request and Pages run carry the candidate and deployed SHAs.",
-  "status": "book_release_details_candidate",
-  "updated_at": "2026-11-22",
-  "current_task": "Publish the author-confirmed releases for Umm Abbas and Sirou fi al-Ard with publisher contacts.",
-  "next_action": "Complete required PR and responsive checks, merge, then verify the live book pages and ordering links.",
+  "branch": "review/v13-rc2-20261224",
+  "head_sha": "90963b9023ab8317b3f5b5e382101fb9f064889c",
+  "head_sha_semantics": "Last tested code commit; a documentation-only checkpoint may be a descendant.",
+  "status": "v13_rc2_review_blocked_not_ready",
+  "updated_at": "2026-12-24",
+  "current_task": "Prepare V13 RC2 for publication without merging or deploying.",
+  "next_action": "Compare protected current content to reviewed originals, restore missing translation-unit mappings and reading paths; migrate visual selectors to the new DOM without weakening behavior; rerun all required checks; finish complete diff review and obtain explicit publication approval.",
   "latest_site_audit_checkpoint": {
     "verified_at": "2026-10-03T20:54:44+02:00",
     "pull_request": 148,
@@ -127,18 +127,60 @@
     "owner_authorized": true
   },
   "last_verified": {
-    "source_base_sha": "f6047fee01b36e496392044f9f59f14580a34ee1",
-    "protected_html_byte_identical": 145,
-    "german_unchanged": true,
-    "seo_release": "PR #229 merged, Pages succeeded, all ten titles verified live on f6047fee01b36e496392044f9f59f14580a34ee1; do not repeat.",
-    "audit_report": "audit-reports/author-home-preservation-2026-10-14.json",
-    "schema_negative_checks": 4
+    "base_sha": "940d2bd428b51d212ac3300876f185ef3bc64773",
+    "code_sha": "90963b9023ab8317b3f5b5e382101fb9f064889c",
+    "pr": 305,
+    "checks": {
+      "governance": {
+        "status": "success",
+        "run": 51665405839
+      },
+      "citation_metadata": {
+        "status": "success",
+        "run": 51665405940
+      },
+      "research_architecture": {
+        "status": "success",
+        "run": 51665405866
+      },
+      "site_integrity": {
+        "status": "failure",
+        "run": 51665405769
+      },
+      "visual_review": {
+        "status": "failure",
+        "run": 51665405777
+      },
+      "pr_policy": {
+        "status": "failure",
+        "run": 51665402408
+      }
+    },
+    "initial_transfer": {
+      "matched_paths": 652,
+      "added": 343,
+      "modified": 309,
+      "deleted": 0,
+      "total_files": 942
+    },
+    "local_static_check": {
+      "scope": "original recovered 307 HTML pages, before subsequent repairs",
+      "duplicate_ids": 0,
+      "aria_idrefs_checked": 2652,
+      "missing_aria_idrefs": 0
+    }
   },
   "unverified": [
-    "CI screenshots/publication are pending at this prepublication source checkpoint; the current branch PR carries final evidence.",
-    "No real-device Safari, field Core Web Vitals, ranking/traffic result or AdSense acceptance is claimed."
+    "Full line-by-line diff and content equivalence, particularly reviewed translation units and navigation.",
+    "Complete browser and responsive suite against current candidate; live site deployment, external links and actual analytics submission not verified.",
+    "Five missing local overlay assets verified in remote initial tree; original ZIP raw materialization unavailable."
   ],
-  "blockers": [],
+  "blockers": [
+    "Site integrity: historical multilingual HTML snapshot mismatch; independently prove current approved content parity, do not bypass historical checks.",
+    "Visual review: old header/navigation selectors conflict with new design; preserve behavioral guarantees and run actual browser tests.",
+    "PR policy: full diff review remains unconfirmed; never tick without review.",
+    "Local full clone and localhost browser navigation unavailable in this environment."
+  ],
   "monitoring_runbook": [
     "Wait for new Google crawl data; do not repeat sitemap or indexing submissions without a new reason.",
     "Compare the four branded queries: أحمد الحافظ، الكاتب أحمد الحافظ، Ahmed Alhafiz، and Ahmed Alhafiz author after a meaningful Search Console data window.",
@@ -147,7 +189,7 @@
     "Reassess the historical Dataset and ProfilePage reports after confirmed recrawls and record only observed results."
   ],
   "local_only_items": [
-    "Temporary QA screenshots/scripts are scratch-only and reproducible from GitHub Actions. Required source and preservation report are tracked; final publication evidence is in the PR."
+    "Recovered transfer archive chunks and scratch audit files are not publication content; source tree is on review branch."
   ],
   "notes": "PR #71 is live and technically verified at merge commit 5e13f017364929e4537b14d80c342506cbf7c9d0. No ranking, indexing, traffic, or AI-citation outcome is inferred from checks, deployment, submission, or validation acceptance.",
   "author_editorial_review_gate": {
@@ -734,5 +776,83 @@
       "Pages deployment",
       "post-deploy live functions and Rich Results retest"
     ]
+  },
+  "v13_rc2_review_checkpoint": {
+    "date": "2026-12-24",
+    "base_sha": "940d2bd428b51d212ac3300876f185ef3bc64773",
+    "restoration_sha": "62e1bc3a908ccd1ea0c00afd7f51f521a43e5bbd",
+    "tested_sha": "90963b9023ab8317b3f5b5e382101fb9f064889c",
+    "pr": 305,
+    "draft": true,
+    "published": false,
+    "initial_transfer": {
+      "matched_paths": 652,
+      "added": 343,
+      "modified": 309,
+      "deleted": 0,
+      "total_files": 942
+    },
+    "code_fixes": [
+      "Remove trailing blank whitespace in seven files.",
+      "Publisher analytics test recognizes exactly one ordering aside or section; retains email/telephone checks.",
+      "Branch advanced with one-file restoration of Arabic Umm Abbas reading-guide introduction and ten entries; observed and inspected."
+    ],
+    "ci": {
+      "governance": {
+        "status": "success",
+        "run": 51665405839
+      },
+      "citation_metadata": {
+        "status": "success",
+        "run": 51665405940
+      },
+      "research_architecture": {
+        "status": "success",
+        "run": 51665405866
+      },
+      "site_integrity": {
+        "status": "failure",
+        "run": 51665405769
+      },
+      "visual_review": {
+        "status": "failure",
+        "run": 51665405777
+      },
+      "pr_policy": {
+        "status": "failure",
+        "run": 51665402408
+      }
+    },
+    "local_static_check": {
+      "scope": "original recovered 307 HTML pages, before subsequent repairs",
+      "duplicate_ids": 0,
+      "aria_idrefs_checked": 2652,
+      "missing_aria_idrefs": 0
+    },
+    "previous_state": {
+      "branch": "publish/book-release-details-20261122",
+      "head_sha": "2587461bde5a96a673d6e5ed839e7825ba8d8bb5",
+      "head_sha_semantics": "Verified production base before the book release details update. The pull request and Pages run carry the candidate and deployed SHAs.",
+      "status": "book_release_details_candidate",
+      "updated_at": "2026-11-22",
+      "current_task": "Publish the author-confirmed releases for Umm Abbas and Sirou fi al-Ard with publisher contacts.",
+      "next_action": "Complete required PR and responsive checks, merge, then verify the live book pages and ordering links.",
+      "last_verified": {
+        "source_base_sha": "f6047fee01b36e496392044f9f59f14580a34ee1",
+        "protected_html_byte_identical": 145,
+        "german_unchanged": true,
+        "seo_release": "PR #229 merged, Pages succeeded, all ten titles verified live on f6047fee01b36e496392044f9f59f14580a34ee1; do not repeat.",
+        "audit_report": "audit-reports/author-home-preservation-2026-10-14.json",
+        "schema_negative_checks": 4
+      },
+      "unverified": [
+        "CI screenshots/publication are pending at this prepublication source checkpoint; the current branch PR carries final evidence.",
+        "No real-device Safari, field Core Web Vitals, ranking/traffic result or AdSense acceptance is claimed."
+      ],
+      "blockers": [],
+      "local_only_items": [
+        "Temporary QA screenshots/scripts are scratch-only and reproducible from GitHub Actions. Required source and preservation report are tracked; final publication evidence is in the PR."
+      ]
+    }
   }
 }
