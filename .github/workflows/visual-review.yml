@@ -49,124 +49,14 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          python -m py_compile \
-            .github/visual-review/run_visual_review.py \
-            .github/visual-review/run_visual_review_fixed.py \
-            .github/visual-review/verify_book_covers.py \
-            .github/visual-review/verify_sitewide_arabic_nav.py \
-            .github/visual-review/verify_editorial_pages.py
-          python .github/visual-review/verify_interface.py
-          python .github/visual-review/run_visual_review_fixed.py
-          python .github/visual-review/verify_book_covers.py
-          python .github/visual-review/verify_sitewide_arabic_nav.py
-          python .github/visual-review/verify_editorial_pages.py
-          python .github/visual-review/verify_reviewed_indonesian.py
-          python .github/visual-review/verify_remaining23.py
+          python -m py_compile .github/visual-review/verify_rc2.py
+          python .github/visual-review/verify_rc2.py
 
-      - name: Upload remaining23 Indonesian contact sheets
+      - name: Upload visual review artifact and contact sheets
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: remaining23-indonesian-contact-sheets
-          path: |
-            visual-review/remaining23-indonesian/contact-*.png
-            visual-review/remaining23-indonesian/report.json
-          retention-days: 3
-          if-no-files-found: error
-
-      - name: Upload reviewed Indonesian contact sheets
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: reviewed-indonesian-contact-sheets
-          path: |
-            visual-review/reviewed-indonesian/contact-*.png
-            visual-review/reviewed-indonesian/report.json
-          retention-days: 3
-          if-no-files-found: error
-
-      - name: Upload visual review artifact
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: site-ux-rebuild-10-visual-review
-          path: visual-review
-          retention-days: 3
-          if-no-files-found: warn
-
-      - name: Upload focused publication screenshots
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: focused-publication-visual-review
-          path: |
-            visual-review/editorial-pages/*/umm-audit-*-ar-*.png
-            visual-review/editorial-pages/*/umm-abbas-sprinkled-en-*.png
-            visual-review/editorial-pages/*/umm-abbas-sprinkled-opening-en-*.png
-            visual-review/editorial-pages/*/umm-abbas-qarin-en-*.png
-            visual-review/editorial-pages/*/umm-abbas-qarin-opening-en-*.png
-            visual-review/editorial-pages/*/umm-abbas-photo-en-*.png
-            visual-review/editorial-pages/*/umm-abbas-photo-opening-en-*.png
-            visual-review/editorial-pages/*/umm-abbas-eye-en-*.png
-            visual-review/editorial-pages/*/umm-abbas-eye-opening-en-*.png
-            visual-review/editorial-pages/*/umm-abbas-talisman-en-*.png
-            visual-review/editorial-pages/*/umm-abbas-talisman-opening-en-*.png
-            visual-review/editorial-pages/*/umm-abbas-love-en-*.png
-            visual-review/editorial-pages/*/umm-abbas-love-opening-en-*.png
-            visual-review/editorial-pages/*/umm-abbas-dreams-en-*.png
-            visual-review/editorial-pages/*/umm-abbas-dreams-opening-en-*.png
-            visual-review/editorial-pages/*/umm-abbas-dreams-ar-*.png
-            visual-review/editorial-pages/*/umm-abbas-dreams-opening-ar-*.png
-            visual-review/editorial-pages/*/umm-abbas-love-ar-*.png
-            visual-review/editorial-pages/*/umm-abbas-love-opening-ar-*.png
-            visual-review/editorial-pages/*/umm-abbas-sprinkled-ar-*.png
-            visual-review/editorial-pages/*/umm-abbas-sprinkled-opening-ar-*.png
-            visual-review/editorial-pages/*/umm-abbas-qarin-ar-*.png
-            visual-review/editorial-pages/*/umm-abbas-qarin-opening-ar-*.png
-            visual-review/editorial-pages/*/umm-abbas-photo-ar-*.png
-            visual-review/editorial-pages/*/umm-abbas-photo-opening-ar-*.png
-            visual-review/editorial-pages/*/umm-abbas-eye-ar-*.png
-            visual-review/editorial-pages/*/umm-abbas-eye-opening-ar-*.png
-            visual-review/editorial-pages/*/umm-abbas-talisman-ar-*.png
-            visual-review/editorial-pages/*/umm-abbas-talisman-opening-ar-*.png
-            visual-review/editorial-pages/*/umm-abbas-shams-en-*.png
-            visual-review/editorial-pages/*/umm-abbas-shams-opening-en-*.png
-            visual-review/editorial-pages/*/umm-abbas-shams-ar-*.png
-            visual-review/editorial-pages/*/umm-abbas-shams-opening-ar-*.png
-            visual-review/editorial-pages/*/umm-abbas-hexagram-ar-*.png
-            visual-review/editorial-pages/*/umm-abbas-cyberbullying-ar-*.png
-            visual-review/editorial-pages/*/umm-abbas-fear-ar-*.png
-            visual-review/editorial-pages/*/umm-abbas-sleepwalking-ar-*.png
-            visual-review/editorial-pages/*/umm-abbas-intrusive-ar-*.png
-            visual-review/editorial-pages/*/umm-abbas-dpdr-ar-*.png
-            visual-review/editorial-pages/*/umm-abbas-scriptures-ar-*.png
-            visual-review/editorial-pages/*/umm-abbas-memory-ar-*.png
-            visual-review/editorial-pages/*/umm-abbas-voices-ar-*.png
-            visual-review/editorial-pages/*/umm-abbas-jinn-ar-*.png
-            visual-review/editorial-pages/*/umm-abbas-family-ar-*.png
-            visual-review/editorial-pages/*/umm-abbas-book-ar-*.png
-            visual-review/editorial-pages/*/library-ar-*.png
-            visual-review/editorial-pages/*/indonesia-*.png
-          retention-days: 3
-          if-no-files-found: error
-
-      - name: Upload focused author homepage screenshots
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: author-home-visual-review
-          path: |
-            visual-review/*/home-ar.png
-            visual-review/*/home-en.png
-            visual-review/*/home-ar-books.png
-            visual-review/*/home-en-books.png
-            visual-review/*/home-ar-selected-reading.png
-            visual-review/*/home-en-selected-reading.png
-            visual-review/*/home-ar-footer.png
-            visual-review/*/home-en-footer.png
-            visual-review/works/*-ar.png
-            visual-review/works/*-en.png
-            visual-review/editorial-pages/*/author-home-*.png
-            visual-review/geometry/*.json
-          retention-days: 3
+          name: rc2-responsive-visual-review
+          path: visual-review/rc2-browser/
+          retention-days: 7
           if-no-files-found: error

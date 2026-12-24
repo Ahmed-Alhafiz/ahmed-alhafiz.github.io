@@ -71,9 +71,19 @@
   }
 
   function enableAnalytics() {
-    if (loaderStarted) return;
-    loaderStarted = true;
+    if (!['ahmedalhafiz.com', 'www.ahmedalhafiz.com'].includes(window.location.hostname)) return;
+    window['ga-disable-' + measurementId] = false;
     analyticsEnabled = true;
+    if (loaderStarted) {
+      window.gtag('consent', 'update', {
+        analytics_storage: 'granted',
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied'
+      });
+      return;
+    }
+    loaderStarted = true;
 
     window.dataLayer = window.dataLayer || [];
     window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
@@ -98,6 +108,7 @@
 
   function disableAnalytics() {
     analyticsEnabled = false;
+    window['ga-disable-' + measurementId] = true;
     if (typeof window.gtag === 'function') {
       window.gtag('consent', 'update', {
         analytics_storage: 'denied',

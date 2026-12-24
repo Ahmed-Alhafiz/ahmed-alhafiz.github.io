@@ -15,22 +15,28 @@ from urllib.parse import unquote, urlsplit
 
 BASE='https://ahmedalhafiz.com'
 EXCLUDED={'404.html'}
+VOID_TAGS={'area','base','br','col','embed','hr','img','input','link','meta','param','source','track','wbr'}
+DECORATIVE_ART=re.compile(r'/a/(?:[2-9]|10|11)\.webp\Z')
 
 @dataclass
 class Page:
     path:Path
     lang:str=''; direction:str=''; title:str=''; description:str=''; robots:str=''; canonical:str=''
     h1:int=0; hrefs:list[str]=field(default_factory=list); images:list[dict]=field(default_factory=list)
+    scripts:list[dict]=field(default_factory=list)
     jsonld_raw:list[str]=field(default_factory=list); alternates:dict[str,str]=field(default_factory=dict)
     blank_rel_errors:int=0; heading_errors:int=0; text:list[str]=field(default_factory=list)
     og_title:str=''; og_description:str=''; og_url:str=''
 
 class Parser(HTMLParser):
     def __init__(self,path:Path):
-        super().__init__(convert_charrefs=True); self.p=Page(path); self.title_on=False; self.json_on=False; self.buf=[]; self.ignore=0; self.heading_stack=[]
+        super().__init__(convert_charrefs=True); self.p=Page(path); self.title_on=False; self.json_on=False; self.buf=[]; self.ignore=0; self.heading_stack=[]; self.elements=[]
     def attrs(self,a): return {k.lower():(v or '') for k,v in a}
     def handle_starttag(self,tag,attrs):
         tag=tag.lower(); a=self.attrs(attrs)
+        parent=self.elements[-1] if self.elements else None
+        if tag not in VOID_TAGS:
+            self.elements.append({'tag':tag,'attrs':a,'thumbs':[],'has_heading':False})
         if tag=='html': self.p.lang=a.get('lang',''); self.p.direction=a.get('dir','')
         elif tag=='title': self.title_on=True
         elif tag=='meta':
@@ -49,13 +55,31 @@ class Parser(HTMLParser):
         elif tag=='a':
             if a.get('href'): self.p.hrefs.append(a['href'].strip())
             if a.get('target','').lower()=='_blank' and 'noopener' not in set(a.get('rel','').lower().split()): self.p.blank_rel_errors+=1
-        elif tag=='img': self.p.images.append(a)
+        elif tag=='img':
+            self.p.images.append(a)
+            if a.get('alt')=='' and DECORATIVE_ART.fullmatch(a.get('src','')) and parent:
+                classes=set(parent['attrs'].get('class','').split())
+                # Only the known non-informational reader strip is decorative.
+                if parent['tag']=='div' and 'strip' in classes and any(e['tag']=='main' and 'reader' in e['attrs'].get('class','').split() for e in self.elements[:-1]):
+                    a['_decorative_ok']=True
+                # The thumbnail is redundant only when the surrounding entry
+                # anchor actually has a visible textual heading.
+                elif parent['tag']=='a' and 'entry' in classes and 'thumb' in a.get('class','').split() and parent['attrs'].get('href'):
+                    parent['thumbs'].append(a)
         elif tag=='script':
+            self.p.scripts.append(a)
             if a.get('type','').lower()=='application/ld+json': self.json_on=True; self.buf=[]
             else: self.ignore+=1
         elif tag in {'style','noscript'}: self.ignore+=1
     def handle_endtag(self,tag):
         tag=tag.lower()
+        for i in range(len(self.elements)-1,-1,-1):
+            if self.elements[i]['tag']==tag:
+                for frame in self.elements[i:]:
+                    if frame['has_heading']:
+                        for image in frame['thumbs']: image['_decorative_ok']=True
+                del self.elements[i:]
+                break
         if tag=='title': self.title_on=False
         elif tag in {'h1','h2','h3','h4','h5','h6'}:
             if not self.heading_stack or self.heading_stack.pop()!=tag:self.p.heading_errors+=1
@@ -64,6 +88,12 @@ class Parser(HTMLParser):
             if raw:self.p.jsonld_raw.append(raw)
         elif tag in {'script','style','noscript'} and self.ignore:self.ignore-=1
     def handle_data(self,data):
+        if data.strip() and not self.ignore and not self.json_on:
+            if any(e['tag']=='h3' for e in self.elements):
+                for frame in reversed(self.elements):
+                    if frame['tag']=='a':
+                        frame['has_heading']=True
+                        break
         if self.title_on:self.p.title+=data
         if self.json_on:self.buf.append(data)
         elif not self.ignore and data.strip():self.p.text.append(data.strip())
@@ -165,7 +195,7 @@ def main()->int:
                     errors.append(f'{rel}: mainContentOfPage points to an Article; use mainEntity instead')
         if q.blank_rel_errors:errors.append(f'{rel}: {q.blank_rel_errors} target=_blank links lack noopener')
         for i,img in enumerate(q.images,1):
-            if not img.get('alt','').strip():errors.append(f'{rel}: image {i} missing alt')
+            if not img.get('alt','').strip() and not (img.get('alt')=='' and img.get('_decorative_ok')):errors.append(f'{rel}: image {i} missing alt')
             if not img.get('width') or not img.get('height'):warnings.append(f'{rel}: image {i} missing width/height')
         # Books with publisher contacts do not use checkout or unverified ISBN data.
         if rel.as_posix().startswith(('books/','en/books/','de/books/')):
@@ -371,8 +401,9 @@ def main()->int:
     for p in htmls:
         page_source=p.read_text(encoding='utf-8')
         ga4_asset='assets/analytics-indonesia-pilot.js' if p.relative_to(root).as_posix().startswith('id/') else 'assets/analytics-ga4-28.js'
-        expected_tag='<script defer src="/'+ga4_asset+'"></script>'
-        count=page_source.count(expected_tag)
+        # Attribute order and boolean spelling are not semantic differences.
+        # Require exactly one actual deferred external script, not a string or comment.
+        count=sum(1 for tag in (pages[p.resolve()].scripts if p.resolve() in pages else []) if tag.get('src')=='/'+ga4_asset and 'defer' in tag and 'async' not in tag and tag.get('type','').lower() in {'','text/javascript','application/javascript'})
         if count!=1:errors.append(f'{p.relative_to(root)}: expected one locale-appropriate centralized GA4 loader tag, found {count}')
         total=page_source.count('/assets/analytics-ga4-28.js')+page_source.count('/assets/analytics-indonesia-pilot.js')
         if total!=1:errors.append(f'{p.relative_to(root)}: duplicate or missing Analytics entry points')

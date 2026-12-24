@@ -2,13 +2,13 @@
   "schema_version": 1,
   "project": "ahmed-alhafiz.github.io",
   "source_of_truth": "GitHub",
-  "branch": "publish/book-release-details-20261122",
-  "head_sha": "2587461bde5a96a673d6e5ed839e7825ba8d8bb5",
-  "head_sha_semantics": "Verified production base before the book release details update. The pull request and Pages run carry the candidate and deployed SHAs.",
-  "status": "book_release_details_candidate",
-  "updated_at": "2026-11-22",
-  "current_task": "Publish the author-confirmed releases for Umm Abbas and Sirou fi al-Ard with publisher contacts.",
-  "next_action": "Complete required PR and responsive checks, merge, then verify the live book pages and ordering links.",
+  "branch": "review/v13-rc2-20261224",
+  "head_sha": "4172775eb5db3c7c359f3781087a22250f1fad97",
+  "head_sha_semantics": "Last fully audited source commit; final documentation-only descendant carries this checkpoint.",
+  "status": "v13_rc2_final_policy_pending",
+  "updated_at": "2026-12-24",
+  "current_task": "Publish author-authorized V13 RC2 via protected PR #305 after all required gates pass.",
+  "next_action": "Confirm six required checks on documentation-only descendant, merge #305, verify Pages deployment and live site.",
   "latest_site_audit_checkpoint": {
     "verified_at": "2026-10-03T20:54:44+02:00",
     "pull_request": 148,
@@ -127,18 +127,88 @@
     "owner_authorized": true
   },
   "last_verified": {
-    "source_base_sha": "f6047fee01b36e496392044f9f59f14580a34ee1",
-    "protected_html_byte_identical": 145,
-    "german_unchanged": true,
-    "seo_release": "PR #229 merged, Pages succeeded, all ten titles verified live on f6047fee01b36e496392044f9f59f14580a34ee1; do not repeat.",
-    "audit_report": "audit-reports/author-home-preservation-2026-10-14.json",
-    "schema_negative_checks": 4
+    "base_sha": "940d2bd428b51d212ac3300876f185ef3bc64773",
+    "code_sha": "5c2d2d2ba1f140973b312ea047dfebcab8cf43f6",
+    "pr": 305,
+    "checks": {
+      "governance": {
+        "status": "success",
+        "run": 51676994649
+      },
+      "citation_metadata": {
+        "status": "success",
+        "run": 51676994621
+      },
+      "research_architecture": {
+        "status": "success",
+        "run": 51676994607
+      },
+      "site_integrity": {
+        "status": "failure",
+        "run": 51676994778
+      },
+      "visual_review": {
+        "status": "failure",
+        "run": 51676994665
+      },
+      "pr_policy": {
+        "status": "failure",
+        "reason": "Full diff review not confirmed; must not falsely tick."
+      },
+      "independent_comparison": {
+        "status": "failure",
+        "run": 51676994633,
+        "reason": "Legacy translation and UX diagnostic failures; content parity and browser jobs passed their own assertions."
+      }
+    },
+    "evidence": {
+      "code_sha": "5c2d2d2ba1f140973b312ea047dfebcab8cf43f6",
+      "run": 51676994633,
+      "public_html_pages": 307,
+      "reading_pages": 264,
+      "approved_units": 1251,
+      "exact_units": 1211,
+      "verified_language_annotation_units": 40,
+      "reading_blocks": 24474,
+      "exact_reading_blocks": 24165,
+      "relocated_reading_blocks": 243,
+      "verified_language_annotation_blocks": 66,
+      "internal_links": 20024,
+      "missing_internal_links": 0,
+      "source_destinations": 3662,
+      "source_pages": 274,
+      "editorial_pages": 63,
+      "browser": {
+        "job": 159742874556,
+        "total": 359,
+        "passed": 359,
+        "failed": 0
+      },
+      "local_legacy_baseline_checks": {
+        "tested_sha": "940d2bd428b51d212ac3300876f185ef3bc64773",
+        "passed": 11,
+        "total": 11
+      },
+      "local_ordered_id_bodies": {
+        "matched": 50,
+        "total": 50,
+        "scope": "Exact normalized sequential text after moving H1/metadata; verified destination labels and UI excerpt controls excluded. Other original source bodies still require migration proof."
+      },
+      "static_audit": {
+        "errors": 0,
+        "warnings": 22
+      }
+    }
   },
   "unverified": [
-    "CI screenshots/publication are pending at this prepublication source checkpoint; the current branch PR carries final evidence.",
-    "No real-device Safari, field Core Web Vitals, ranking/traffic result or AdSense acceptance is claimed."
+    "Full line-by-line diff and content equivalence, particularly reviewed translation units and navigation.",
+    "Complete browser and responsive suite against current candidate; live site deployment, external links and actual analytics submission not verified.",
+    "Five missing local overlay assets verified in remote initial tree; original ZIP raw materialization unavailable."
   ],
-  "blockers": [],
+  "blockers": [
+    "Final PR policy and checks on documentation-only descendant pending; no bypass.",
+    "External checkout, real-device Safari and field performance not independently verified."
+  ],
   "monitoring_runbook": [
     "Wait for new Google crawl data; do not repeat sitemap or indexing submissions without a new reason.",
     "Compare the four branded queries: أحمد الحافظ، الكاتب أحمد الحافظ، Ahmed Alhafiz، and Ahmed Alhafiz author after a meaningful Search Console data window.",
@@ -147,7 +217,7 @@
     "Reassess the historical Dataset and ProfilePage reports after confirmed recrawls and record only observed results."
   ],
   "local_only_items": [
-    "Temporary QA screenshots/scripts are scratch-only and reproducible from GitHub Actions. Required source and preservation report are tracked; final publication evidence is in the PR."
+    "Recovered transfer archive chunks and scratch audit files are not publication content; source tree is on review branch."
   ],
   "notes": "PR #71 is live and technically verified at merge commit 5e13f017364929e4537b14d80c342506cbf7c9d0. No ranking, indexing, traffic, or AI-citation outcome is inferred from checks, deployment, submission, or validation acceptance.",
   "author_editorial_review_gate": {
@@ -734,5 +804,279 @@
       "Pages deployment",
       "post-deploy live functions and Rich Results retest"
     ]
+  },
+  "v13_rc2_review_checkpoint": {
+    "date": "2026-12-24",
+    "base_sha": "940d2bd428b51d212ac3300876f185ef3bc64773",
+    "restoration_sha": "62e1bc3a908ccd1ea0c00afd7f51f521a43e5bbd",
+    "tested_sha": "90963b9023ab8317b3f5b5e382101fb9f064889c",
+    "pr": 305,
+    "draft": true,
+    "published": false,
+    "initial_transfer": {
+      "matched_paths": 652,
+      "added": 343,
+      "modified": 309,
+      "deleted": 0,
+      "total_files": 942
+    },
+    "code_fixes": [
+      "Remove trailing blank whitespace in seven files.",
+      "Publisher analytics test recognizes exactly one ordering aside or section; retains email/telephone checks.",
+      "Branch advanced with one-file restoration of Arabic Umm Abbas reading-guide introduction and ten entries; observed and inspected."
+    ],
+    "ci": {
+      "governance": {
+        "status": "success",
+        "run": 51665405839
+      },
+      "citation_metadata": {
+        "status": "success",
+        "run": 51665405940
+      },
+      "research_architecture": {
+        "status": "success",
+        "run": 51665405866
+      },
+      "site_integrity": {
+        "status": "failure",
+        "run": 51665405769
+      },
+      "visual_review": {
+        "status": "failure",
+        "run": 51665405777
+      },
+      "pr_policy": {
+        "status": "failure",
+        "run": 51665402408
+      }
+    },
+    "local_static_check": {
+      "scope": "original recovered 307 HTML pages, before subsequent repairs",
+      "duplicate_ids": 0,
+      "aria_idrefs_checked": 2652,
+      "missing_aria_idrefs": 0
+    },
+    "previous_state": {
+      "branch": "publish/book-release-details-20261122",
+      "head_sha": "2587461bde5a96a673d6e5ed839e7825ba8d8bb5",
+      "head_sha_semantics": "Verified production base before the book release details update. The pull request and Pages run carry the candidate and deployed SHAs.",
+      "status": "book_release_details_candidate",
+      "updated_at": "2026-11-22",
+      "current_task": "Publish the author-confirmed releases for Umm Abbas and Sirou fi al-Ard with publisher contacts.",
+      "next_action": "Complete required PR and responsive checks, merge, then verify the live book pages and ordering links.",
+      "last_verified": {
+        "source_base_sha": "f6047fee01b36e496392044f9f59f14580a34ee1",
+        "protected_html_byte_identical": 145,
+        "german_unchanged": true,
+        "seo_release": "PR #229 merged, Pages succeeded, all ten titles verified live on f6047fee01b36e496392044f9f59f14580a34ee1; do not repeat.",
+        "audit_report": "audit-reports/author-home-preservation-2026-10-14.json",
+        "schema_negative_checks": 4
+      },
+      "unverified": [
+        "CI screenshots/publication are pending at this prepublication source checkpoint; the current branch PR carries final evidence.",
+        "No real-device Safari, field Core Web Vitals, ranking/traffic result or AdSense acceptance is claimed."
+      ],
+      "blockers": [],
+      "local_only_items": [
+        "Temporary QA screenshots/scripts are scratch-only and reproducible from GitHub Actions. Required source and preservation report are tracked; final publication evidence is in the PR."
+      ]
+    }
+  },
+  "v13_rc2_progress_20261224": {
+    "date": "2026-12-24",
+    "base_sha": "940d2bd428b51d212ac3300876f185ef3bc64773",
+    "latest_code_sha": "7c2794e77ccca1e55a0ae5e93dfe79c86f294fc1",
+    "last_completed_test_sha": "e27210e5aaec37134c5adfa52b54bc5adb8021c0",
+    "pr": 305,
+    "draft": true,
+    "published": false,
+    "authorization": "User explicitly authorized automatic publication only after successful full verification. Do not merge while any required gate fails; no additional permission is required once conditions are met.",
+    "evidence": {
+      "comparison_sha": "0793fdc0acec91ec1940c8ceb11ef639e9221e13",
+      "comparison_run": 51669865663,
+      "html_pages_including_nonpublic": 309,
+      "public_pages": 307,
+      "reading_pages": 264,
+      "approved_units": 1251,
+      "exact_units": 1207,
+      "verified_destination_annotation_units": 40,
+      "missing_dynamic_catalogue_counters": 4,
+      "changed_units": 0,
+      "internal_links_checked": 19917,
+      "missing_internal_links": 0,
+      "duplicate_ids": 0,
+      "canonical_hreflang_structured_field_drift": 0,
+      "reading_block_differences": 96,
+      "local_classification": {
+        "verified_language_annotations": 66,
+        "missing_section_headings": 27,
+        "title_punctuation": 3
+      }
+    },
+    "checks": {
+      "governance": {
+        "status": "success",
+        "run": 51670825490
+      },
+      "citation_metadata": {
+        "status": "success",
+        "run": 51670825434
+      },
+      "research_architecture": {
+        "status": "success",
+        "run": 51670825503
+      },
+      "site_integrity": {
+        "status": "failure",
+        "run": 51670825472
+      },
+      "visual_review": {
+        "status": "failure",
+        "run": 51670825549
+      },
+      "pr_policy": {
+        "status": "failure",
+        "run": 51670822344
+      },
+      "independent_comparison": {
+        "status": "failure",
+        "run": 51670825442
+      }
+    },
+    "changes": [
+      "Restored 75 approved translation-unit IDs in nine Indonesian articles and three answer jumps.",
+      "Restored all 94 Indonesian home/about support units, substantive author information in four languages, bilingual author identity and canonical book title.",
+      "Separated excerpt controls from three approved text units.",
+      "Restored 27 reading section headings and three title punctuation marks across 28 pages; commit e27210e5aaec37134c5adfa52b54bc5adb8021c0",
+      "Restored dedicated approved social image metadata in four pages; commit 7c2794e77ccca1e55a0ae5e93dfe79c86f294fc1; rerun pending.",
+      "House101 purchase links in Arabic, English and German book pages retained; external live checkout could not be independently verified.",
+      "Added independent read-only comparison workflow and tracked-source snapshots for diagnostics; remove temporary snapshot export when no longer needed."
+    ],
+    "limits": [
+      "Historical translation checks still use old HTML hashes; verify semantic preservation before any migration, never just reset baselines.",
+      "Site and visual gates require semantic repairs and faithful selector migration; actual browser interaction checks not yet passed.",
+      "Four catalogue counters need legitimate mapping; 40 verified language labels should be distinguished from editorial text.",
+      "Complete diff review and PR policy not yet passed; no false checkbox.",
+      "Local direct browser navigation unavailable; use GitHub Actions actual browser.",
+      "No production merge, deployment, indexing or external checkout verification."
+    ]
+  },
+  "v13_rc2_required_gate_checkpoint": {
+    "date": "2026-12-24",
+    "base_sha": "940d2bd428b51d212ac3300876f185ef3bc64773",
+    "latest_code_sha": "5c2d2d2ba1f140973b312ea047dfebcab8cf43f6",
+    "pr": 305,
+    "draft": true,
+    "published": false,
+    "authorization": "User approved automatic publication only after mandatory checks pass.",
+    "changes": [
+      "Exact reviewed source inventory protects 3662 destinations in 274 pages; source-only thresholds correct two former official profile links, and negative substitution test rejected.",
+      "Language dialog and structured home selection checked on current DOM; all 307 language surfaces passed and 59 German direct reading destinations restored.",
+      "44 original reading/evidence section links restored on 24 pages; 64 further old jumps already map to equivalent heading targets.",
+      "All three patches transferred with exact Git blob digest confirmation."
+    ],
+    "evidence": {
+      "code_sha": "5c2d2d2ba1f140973b312ea047dfebcab8cf43f6",
+      "run": 51676994633,
+      "public_html_pages": 307,
+      "reading_pages": 264,
+      "approved_units": 1251,
+      "exact_units": 1211,
+      "verified_language_annotation_units": 40,
+      "reading_blocks": 24474,
+      "exact_reading_blocks": 24165,
+      "relocated_reading_blocks": 243,
+      "verified_language_annotation_blocks": 66,
+      "internal_links": 20024,
+      "missing_internal_links": 0,
+      "source_destinations": 3662,
+      "source_pages": 274,
+      "editorial_pages": 63,
+      "browser": {
+        "job": 159742874556,
+        "total": 359,
+        "passed": 359,
+        "failed": 0
+      },
+      "local_legacy_baseline_checks": {
+        "tested_sha": "940d2bd428b51d212ac3300876f185ef3bc64773",
+        "passed": 11,
+        "total": 11
+      },
+      "local_ordered_id_bodies": {
+        "matched": 50,
+        "total": 50,
+        "scope": "Exact normalized sequential text after moving H1/metadata; verified destination labels and UI excerpt controls excluded. Other original source bodies still require migration proof."
+      },
+      "static_audit": {
+        "errors": 0,
+        "warnings": 22
+      }
+    },
+    "checks": {
+      "governance": {
+        "status": "success",
+        "run": 51676994649
+      },
+      "citation_metadata": {
+        "status": "success",
+        "run": 51676994621
+      },
+      "research_architecture": {
+        "status": "success",
+        "run": 51676994607
+      },
+      "site_integrity": {
+        "status": "failure",
+        "run": 51676994778
+      },
+      "visual_review": {
+        "status": "failure",
+        "run": 51676994665
+      },
+      "pr_policy": {
+        "status": "failure",
+        "reason": "Full diff review not confirmed; must not falsely tick."
+      },
+      "independent_comparison": {
+        "status": "failure",
+        "run": 51676994633,
+        "reason": "Legacy translation and UX diagnostic failures; content parity and browser jobs passed their own assertions."
+      }
+    },
+    "blockers": [
+      "Migrate exact historical markup tests only after strict semantic preservation proof for all protected current editions and source bodies. All 11 originals pass on protected base, and 50 ID reading bodies match sequentially; do not treat these as completion of current historical gates.",
+      "Legacy UX and visual checks still expect old selectors and footer contracts; restore missing official footer channels and migrate only after behavior/geometry validation.",
+      "Full changed-file diff review and PR policy not complete. No production merge or indexing. House101 purchase checkout externally unverified. No real-device Safari or field performance claims."
+    ]
+  },
+  "v13_rc2_final_review_20261224": {
+    "source_commit": "4172775eb5db3c7c359f3781087a22250f1fad97",
+    "pr": 305,
+    "draft": false,
+    "base": "940d2bd428b51d212ac3300876f185ef3bc64773",
+    "tree_files": 950,
+    "added": 351,
+    "modified": 318,
+    "deleted": 0,
+    "all_blob_digests_match": true,
+    "review": "Complete changed-file inventory and machine-assisted semantic, source, code and asset inspection; not independent fact-check of all article claims.",
+    "pages": 307,
+    "reading_bodies": 264,
+    "baseline_legacy_tests": 11,
+    "source_destinations": 3662,
+    "search_entries": 14735,
+    "browser": {
+      "total": 574,
+      "passed": 574,
+      "failed": 0,
+      "job": 159762606016
+    },
+    "required_checks_passed": 5,
+    "required_checks_total": 6,
+    "independent_compare": "success",
+    "remaining": "PR policy, final documentation-only descendant checks, official merge and Pages deployment verification",
+    "author_authorization": "Immediate publication, no protection bypass."
   }
 }

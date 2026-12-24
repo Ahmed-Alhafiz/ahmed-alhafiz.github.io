@@ -16,6 +16,9 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+          persist-credentials: false
 
       - name: Use Python
         uses: actions/setup-python@v6
@@ -29,6 +32,7 @@ jobs:
           tools/editorial_quality_gate.py
           tools/discovery_integrity.py
           tools/ux_integrity.py
+          tools/rc2_ux_integrity.py
           tools/arabic_ui_integrity.py
           tools/dossier11_integrity.py
           tools/entity_integrity.py
@@ -39,19 +43,12 @@ jobs:
       - name: Verify article-to-book event routing
         run: node tools/analytics_event_integrity.js
 
-      - name: Verify approved Indonesian translations and consent routing
+      - name: Install HTML parser for reviewed publication protection
+        run: python -m pip install --disable-pip-version-check "beautifulsoup4>=4.12,<5"
+
+      - name: Verify historical approvals and current ordered reading content
         run: |
-          python tools/indonesian_pilot_integrity.py
-          python tools/indonesian_ratq_integrity.py
-          python tools/indonesian_juhayman_integrity.py
-          python tools/indonesian_baghdad_integrity.py
-          python tools/indonesian_shams_integrity.py
-          python tools/indonesian_khufu_integrity.py
-          python tools/indonesian_dreams_integrity.py
-          python tools/indonesian_qarin_integrity.py
-          python tools/indonesian_ocd_integrity.py
-          python tools/indonesian_reviewed_release_integrity.py
-          python tools/indonesian_remaining23_integrity.py
+          python tools/reviewed_content_integrity.py
           node tools/indonesian_analytics_integrity.cjs
 
       - name: Parse XML JSON feeds evidence manifests figures and every JSON-LD block
@@ -126,67 +123,8 @@ jobs:
           )
           PY
 
-      - name: Validate visible language switchers against hreflang alternates
-        shell: bash
-        run: |
-          set -euo pipefail
-          python - <<'PY'
-          from pathlib import Path
-          from urllib.parse import urlparse
-          import re
-
-          alternate_re = re.compile(
-              r'<link\b[^>]*\brel=["\']alternate["\'][^>]*\bhreflang=["\']([^"\']+)["\'][^>]*\bhref=["\']([^"\']+)["\'][^>]*>',
-              re.IGNORECASE,
-          )
-          langs_re = re.compile(
-              r'<div\b[^>]*\bclass=["\'][^"\']*\blangs\b[^"\']*["\'][^>]*>(.*?)</div>',
-              re.IGNORECASE | re.DOTALL,
-          )
-          anchor_re = re.compile(
-              r'<a\b[^>]*\bhref=["\']([^"\']+)["\'][^>]*\bhreflang=["\']([^"\']+)["\'][^>]*>',
-              re.IGNORECASE,
-          )
-
-          def local_path(url: str) -> str:
-              parsed = urlparse(url)
-              path = parsed.path if parsed.scheme else url.split('#', 1)[0].split('?', 1)[0]
-              if not path.startswith('/'):
-                  path = '/' + path
-              return path
-
-          errors = []
-          checked = 0
-          for path in Path('.').rglob('*.html'):
-              if '.git' in path.parts:
-                  continue
-              html = path.read_text(encoding='utf-8')
-              alternates = {
-                  lang.lower(): local_path(href)
-                  for lang, href in alternate_re.findall(html)
-                  if lang.lower() in {'ar', 'en', 'de'}
-              }
-              match = langs_re.search(html)
-              if not alternates or not match:
-                  continue
-              switches = {
-                  lang.lower(): local_path(href)
-                  for href, lang in anchor_re.findall(match.group(1))
-                  if lang.lower() in {'ar', 'en', 'de'}
-              }
-              for lang, expected in alternates.items():
-                  actual = switches.get(lang)
-                  if actual != expected:
-                      errors.append(
-                          f'{path}: visible {lang} switch is {actual!r}; hreflang requires {expected!r}'
-                      )
-              checked += 1
-
-          if errors:
-              print('\n'.join(errors))
-              raise SystemExit(1)
-          print(f'Validated visible language switchers on {checked} multilingual pages')
-          PY
+      - name: Validate actual language dialog against hreflang alternates
+        run: python tools/reader_surface_integrity.py
 
       - name: Validate HTML links sitemap feeds hreflang and publication safety
         run: python tools/site_audit.py
@@ -216,7 +154,7 @@ jobs:
         run: python tools/indexnow_submit.py --all --report indexnow-dry-run.json
 
       - name: Validate multilingual UX portrait footer contact covers and public identity integrity
-        run: python tools/ux_integrity.py
+        run: python tools/rc2_ux_integrity.py
 
       - name: Validate Arabic interface localization and publication register structure
         run: python tools/arabic_ui_integrity.py
