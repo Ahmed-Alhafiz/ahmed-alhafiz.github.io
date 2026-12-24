@@ -958,3 +958,14 @@ html[lang=id] .readbar .destination{line-height:1.25}
 .profile-details .contact-text{display:flex;flex-direction:column;min-width:0;overflow-wrap:anywhere}
 .profile-details .contact-text small{color:var(--soft)}
 @media(min-width:650px){.biocard #contact-short,.biocard .actions{justify-content:flex-start}}
+
+/* Compact bilingual author identity within the redesigned literary homepage. */
+.home-author-intro{max-width:760px;margin:34px auto 42px;padding-block:22px;border-block-start:1px solid var(--line);text-align:start}
+.home-author-intro .eyebrow{font:500 14px/1.6 Sans;color:var(--gold);margin-block-end:6px}
+.home-author-intro h1{font:700 clamp(24px,5vw,36px)/1.5 var(--h);text-wrap:balance;overflow-wrap:anywhere}
+.home-author-intro h1 span[lang=en]{font-family:Am,serif}
+.home-author-intro .identity-separator{color:var(--gold)}
+.home-author-intro .hero-statement{color:var(--soft);font-size:clamp(16px,3vw,20px);line-height:1.75;margin-block:12px}
+.home-author-intro .actions{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:8px 20px}
+.home-author-intro a{display:inline-flex;align-items:center;min-height:44px;color:var(--gold);text-decoration:underline;text-underline-offset:4px}
+.worksGrid .front h3.full-title{font-size:clamp(17px,4.6vw,23px);line-height:1.5;overflow-wrap:anywhere}
