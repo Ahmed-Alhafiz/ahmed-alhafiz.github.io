@@ -132,9 +132,33 @@ function anchorTarget(hash){
 function revealAnchor(target){
  for(let node=target.closest('details');node;node=node.parentElement?.closest('details'))node.open=true;
 }
+// Direct official channels; the static author page also exposes all three
+// when JavaScript is unavailable. Repeated local preview navigation is safe.
+function restoreFooter(lang){
+ const footer=document.querySelector('footer#site-footer');if(!footer)return;
+ const labels={ar:['قنوات التواصل الرسمية','البريد الإلكتروني'],en:['Official contact channels','Email'],de:['Offizielle Kontaktkanäle','E-Mail'],id:['Saluran kontak resmi','Surel']}[lang];
+ if(!labels)return;
+ let group=footer.querySelector('.footer-channels');
+ if(!group){
+  group=footer.querySelector('.legacy-contact')||document.createElement('div');
+  group.classList.add('footer-channels');group.setAttribute('role','group');group.setAttribute('aria-label',labels[0]);
+  group.replaceChildren();
+  for(const [name,href] of [['Medium','https://medium.com/@AhmedAlhafiz'],['Instagram','https://www.instagram.com/ahmed_666_8'],[labels[1],'mailto:hhafz9924@gmail.com']]){
+   const link=document.createElement('a');link.textContent=name;link.href=href;link.setAttribute('aria-label',name);
+   if(href.startsWith('https:')){link.target='_blank';link.rel='me noopener noreferrer';link.dir='ltr'}
+   group.append(link)
+  }
+  if(!group.isConnected)footer.insertBefore(group,footer.querySelector('small'));
+ }
+ const copyright=footer.querySelector('small');
+ if(copyright&&!copyright.querySelector('.footer-identity')){
+  const link=document.createElement('a');link.className='footer-identity';link.href=lang==='ar'?'/':'/'+lang+'/';link.textContent=copyright.textContent;copyright.replaceChildren(link)
+ }
+}
 function begin(){
  stop();
  const lang=document.documentElement.lang,w=phrases[lang],page=document.body.dataset.page;
+ restoreFooter(lang);
 
  const ctrl=new AbortController(),listen=(el,k,fn,opt={})=>{if(el)el.addEventListener(k,fn,{...opt,signal:ctrl.signal})};
  const findAll=buildLookup($('#lookup'),lang,w,listen);

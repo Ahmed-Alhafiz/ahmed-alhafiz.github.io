@@ -32,6 +32,7 @@ jobs:
           tools/editorial_quality_gate.py
           tools/discovery_integrity.py
           tools/ux_integrity.py
+          tools/rc2_ux_integrity.py
           tools/arabic_ui_integrity.py
           tools/dossier11_integrity.py
           tools/entity_integrity.py
@@ -153,7 +154,7 @@ jobs:
         run: python tools/indexnow_submit.py --all --report indexnow-dry-run.json
 
       - name: Validate multilingual UX portrait footer contact covers and public identity integrity
-        run: python tools/ux_integrity.py
+        run: python tools/rc2_ux_integrity.py
 
       - name: Validate Arabic interface localization and publication register structure
         run: python tools/arabic_ui_integrity.py

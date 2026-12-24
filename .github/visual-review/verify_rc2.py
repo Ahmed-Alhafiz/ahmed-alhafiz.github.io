@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""Independent real-browser test of RC2 controls; does not replace legacy gates."""
+"""Real-browser responsive and interaction gate for the RC2 interface."""
 from pathlib import Path
 import json
 import time
 import traceback
+from io import BytesIO
+from PIL import Image, ImageDraw
 import xml.etree.ElementTree as ET
 from urllib.parse import unquote, urlsplit
 from selenium import webdriver
@@ -23,6 +25,8 @@ driver = webdriver.Chrome(options=opts)
 wait = WebDriverWait(driver, 10)
 driver.set_page_load_timeout(25)
 results=[]
+CONTACTS={"https://medium.com/@AhmedAlhafiz","https://www.instagram.com/ahmed_666_8","mailto:hhafz9924@gmail.com"}
+THUMBNAILS={}
 
 def find(sel): return driver.find_element(By.CSS_SELECTOR, sel)
 def all_(sel): return driver.find_elements(By.CSS_SELECTOR, sel)
@@ -59,8 +63,33 @@ def case(name,fn):
             except Exception: pass
     if len(results)%50==0:print('RC2_BROWSER_PROGRESS',len(results),flush=True)
 
+def footer_geometry(route):
+    wait.until(lambda _:len(all_('footer .footer-channels a'))==3)
+    footer=find('footer#site-footer'); links=all_('footer .footer-channels a')
+    assert {e.get_attribute('href') for e in links}==CONTACTS,route
+    lang=js('return document.documentElement.lang'); root='/' if lang=='ar' else '/'+lang+'/'
+    assert urlsplit(find('footer .footer-identity').get_attribute('href')).path==root,route
+    assert js("return [...document.querySelectorAll('footer .footer-channels a,footer .footer-identity')].every(e=>{const r=e.getBoundingClientRect();return e.textContent.trim()&&r.width>=43&&r.height>=43&&r.left>=-1&&r.right<=innerWidth+1})"),route
+    assert not all_('footer [data-open=languages],footer [hreflang]'),route
+
+def loaded_images(selector):
+    js("document.querySelectorAll(arguments[0]).forEach(i=>i.loading='eager')",selector)
+    wait.until(lambda _: js("return [...document.querySelectorAll(arguments[0])].every(i=>i.complete&&i.naturalWidth>0)",selector))
+
+def image_geometry(selector):
+    loaded_images(selector)
+    bad=js("""return [...document.querySelectorAll(arguments[0])].flatMap(i=>{const r=i.getBoundingClientRect(),s=getComputedStyle(i);if(!r.width||!r.height)return [];const ratio=i.naturalWidth/i.naturalHeight;return (r.left < -1 || r.right > innerWidth+1 || (s.objectFit!=='contain'&&Math.abs((r.width/r.height)/ratio-1)>.04))?[{src:i.currentSrc,w:r.width,h:r.height,fit:s.objectFit}]:[]})""",selector)
+    assert not bad,bad
+
+def snapshot(name):
+    js('scrollTo(0,0)');js('return document.fonts.ready')
+    im=Image.open(BytesIO(driver.get_screenshot_as_png())).convert('RGB')
+    assert im.getextrema()!=((0,0),(0,0),(0,0)),name
+    im.thumbnail((260,340));THUMBNAILS.setdefault(str(js('return innerWidth')),[]).append((name,im.copy()))
+
 def geometry(route):
     open_page(route)
+    footer_geometry(route)
     info=js('''const h=document.querySelector('header.mast'),ids=[...document.querySelectorAll('[id]')].map(e=>e.id);
       const nav=h?.querySelector('nav');
       const links=[...document.querySelectorAll('#languages a[hreflang]')].map(a=>[a.hreflang,new URL(a.href).pathname]);
@@ -70,6 +99,7 @@ def geometry(route):
     assert info['header'] and info['nav']==4 and info['footer'] and info['h1']==1,info
     assert info['scroll']<=info['width']+1 and not info['dupes'],info
     assert all(x['label'] for x in info['controls']),info
+    assert js("return [...document.querySelectorAll('header.mast nav a,header.mast button')].every(e=>{const r=e.getBoundingClientRect();return !r.width||!r.height||(r.left>=-1&&r.right<=innerWidth+1&&r.height>=43)})"),route
     actual=dict(info['langs'])
     assert all(actual.get(k)==v for k,v in info['alts']),info
     if all_('main.reader'):
@@ -118,14 +148,42 @@ def catalogue(route):
     finally:driver.execute_cdp_cmd('Emulation.setScriptExecutionDisabled',{'value':False})
 
 def cover(route):
-    open_page(route);show('fullcover','main [data-open=fullcover]')
+    open_page(route);footer_geometry(route);image_geometry('main button.displayCover img');show('fullcover','main [data-open=fullcover]')
     wait.until(lambda _:js('return document.querySelector("#fullcover img").naturalWidth>0'))
+    image_geometry('#fullcover img')
+    assert js("return document.querySelector('#fullcover img').getBoundingClientRect().width>0")
     driver.switch_to.active_element.send_keys(Keys.ESCAPE)
     wait.until(lambda _:not js('return document.querySelector("#fullcover").open'))
     if 'sirou-fi-alard' in route:
         links=all_('main a[href^="https://house101.ae/product/"]')
         assert len(links)==2 and len({e.get_attribute('href') for e in links})==1
         assert all_('#ordering a[href^="mailto:info@house101.ae"]') and all_('#ordering a[href^="tel:+971555023671"]')
+
+def visual_page(route):
+    open_page(route);footer_geometry(route)
+    js('return document.fonts.ready')
+    image_geometry('img.portrait,main img.original-cover:not(.full)')
+    assert js('return document.documentElement.scrollWidth<=innerWidth+1'),route
+    assert js("return [...document.querySelectorAll('main h1,main h2,main .contact-channel')].every(e=>{const r=e.getBoundingClientRect();return !r.width||!r.height||(r.left>=-1&&r.right<=innerWidth+1)})"),route
+    if all_('main.author'):
+        contacts=all_('main #contact a.contact-channel');assert {x.get_attribute('href') for x in contacts}==CONTACTS
+    snapshot(route)
+
+def reviewed_reader(route):
+    open_page(route);footer_geometry(route)
+    js('return document.fonts.ready');loaded_images('main img')
+    info=js("""const b=document.querySelector('main .prosebody'),h=document.querySelector('h1');const r=h.getBoundingClientRect();const style=getComputedStyle(b);return {h1:document.querySelectorAll('h1').length,dir:style.direction,body:b.innerText.length,scroll:document.documentElement.scrollWidth,width:innerWidth,heading:r.width,left:r.left,right:r.right,fontSize:parseFloat(style.fontSize),lineHeight:parseFloat(style.lineHeight),bad:[...b.querySelectorAll('h2,h3,table,img')].map(e=>({left:e.getBoundingClientRect().left,right:e.getBoundingClientRect().right,width:e.getBoundingClientRect().width})).filter(r=>r.width&&(r.left < -1 || r.right > innerWidth+1))}""")
+    assert info['h1']==1 and info['dir']=='ltr' and info['body']>1500 and info['scroll']<=info['width']+1 and info['left']>=-1 and info['right']<=info['width']+1 and info['fontSize']>=16 and info['lineHeight']>=1.4*info['fontSize'] and not info['bad'],(route,info)
+    snapshot(route)
+
+def contact_fallback(route):
+    driver.execute_cdp_cmd('Emulation.setScriptExecutionDisabled',{'value':True})
+    try:
+        driver.get(BASE+route+'?no_script_rc2=1')
+        expected=urlsplit(find('footer a[href$="/about/"]').get_attribute('href')).path
+        driver.get(BASE+expected)
+        assert {e.get_attribute('href') for e in all_('main #contact a.contact-channel')}==CONTACTS
+    finally:driver.execute_cdp_cmd('Emulation.setScriptExecutionDisabled',{'value':False})
 
 def privacy(route):
     open_page(route);click(find('[data-analytics-consent-reset]'))
@@ -151,8 +209,33 @@ try:
     for prefix in ('','/en','/de'):
         for slug in ('sirou-fi-alard','umm-abbas','kitab-al-kutub','juhayman'):
             route=f'{prefix}/books/{slug}/';case('cover '+route,lambda route=route:cover(route))
+    # Retain exhaustive reviewed Indonesian rendering at narrow/mobile/desktop
+    # sizes, and visually inspect priority author/book pages at mobile/desktop.
+    readers=[r for r in routes if r.startswith(('/id/articles/','/id/guides/')) and r!='/id/articles/']
+    assert len(readers)==59,readers
+    for w,h in ((360,800),(768,1000),(1440,1000)):
+        viewport(w,h)
+        for route in readers:case(f'{w}px translation rendering {route}',lambda route=route:reviewed_reader(route))
+    for w,h in ((390,844),(1440,1000)):
+        viewport(w,h)
+        for prefix in ('','/en','/de','/id'):
+            for tail in ('/','/about/'):
+                route=prefix+tail;case(f'{w}px author visual {route}',lambda route=route:visual_page(route))
+            if prefix!='/id':
+                route=prefix+'/books/';case(f'{w}px book catalogue visual {route}',lambda route=route:visual_page(route))
+                if w==1440:
+                    for slug in ('sirou-fi-alard','umm-abbas','kitab-al-kutub','juhayman'):
+                        route=prefix+'/books/'+slug+'/';case(f'{w}px original cover {route}',lambda route=route:cover(route))
+    for prefix in ('','/en','/de','/id'):
+        case('no-JS contact '+prefix,lambda prefix=prefix:contact_fallback(prefix+'/'))
 finally:
     driver.quit()
+    for width,items in THUMBNAILS.items():
+        for batch in range(0,len(items),20):
+            group=items[batch:batch+20];canvas=Image.new('RGB',(1040,365*((len(group)+3)//4)), '#e9e9e9');draw=ImageDraw.Draw(canvas)
+            for i,(name,im) in enumerate(group):
+                x=(i%4)*260;y=(i//4)*365;draw.text((x+3,y+3),name[:40],fill='black');canvas.paste(im,(x,y+20))
+            canvas.save(OUT/f'contact-{width}-{batch//20+1}.png')
     summary={'total':len(results),'passed':sum(x['pass'] for x in results),'failed':sum(not x['pass'] for x in results),'results':results}
     (OUT/'report.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2),encoding='utf-8')
     print('RC2_BROWSER_SUMMARY',json.dumps({k:v for k,v in summary.items() if k!='results'}),flush=True)

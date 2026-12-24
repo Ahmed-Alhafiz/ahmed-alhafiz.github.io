@@ -228,6 +228,7 @@ def historical(base):
     for script in scripts:
         subprocess.run([sys.executable,str(script)],cwd=base,check=True)
     print('All 11 original historical release verifiers passed on the immutable published baseline.')
+    subprocess.run([sys.executable,str(base/'tools/ux_integrity.py')],cwd=base,check=True)
 
 
 def main():

@@ -1004,3 +1004,9 @@ html[lang=id] .readbar .destination{line-height:1.25}
 /* Restore direct evidence-section links in the current layout. */
 .evidence-jumps{display:flex;flex-wrap:wrap;gap:4px 16px;margin-block:16px 24px;padding-block:10px;border-block:1px solid var(--line);font-size:15px;line-height:1.55}
 .evidence-jumps a{display:inline-flex;align-items:center;min-height:44px;color:var(--gold);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+
+/* Official footer channels, with the localized static author page as fallback. */
+.end .footer-channels{gap:4px 16px;flex-wrap:wrap;justify-content:flex-start}
+.end .footer-channels a,.end small .footer-identity{min-height:44px;min-width:44px;margin-inline-start:0;white-space:normal;overflow-wrap:anywhere}
+.end .footer-channels a:last-child:before,.end small .footer-identity:before{content:none}
+.end small .footer-identity{font-size:inherit;color:inherit}
