@@ -305,7 +305,7 @@ function begin(){
   if(t.matches('dialog')){const r=t.getBoundingClientRect();if(e.clientY<r.top||e.clientY>r.bottom||e.clientX<r.left||e.clientX>r.right)t.close();return}
   if(t.dataset.open){e.preventDefault();if(t.dataset.open==='menu')recents();pop(t.dataset.open,t);return}
   if(t.hasAttribute('data-close')){close();return}
-  
+
   if(t.dataset.scale){data.size=Math.min(3,Math.max(-2,data.size+Number(t.dataset.scale)));persist('size');updateControls();return}
   if(t.hasAttribute('data-mark')){const has=data.marks.includes(page);if(has)data.marks=data.marks.filter(x=>x!==page);else data.marks.push(page);persist('marks',page);updateControls();notify(w[!persistent?73:has?60:59]);return}
   if(t.hasAttribute('data-clear')){clearTimeout(saveTimer);data.read={};historyPaused=true;persist('read');resumeLink();recents();close();notify(w[71]);return}

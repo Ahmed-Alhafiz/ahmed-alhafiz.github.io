@@ -134,7 +134,9 @@ for (const [lang, prefix] of [['ar', ''], ['en', 'en/'], ['de', 'de/']]) {
   for (const book of ['umm-abbas', 'sirou-fi-alard']) {
     const route = `${prefix}books/${book}/`;
     const html = fs.readFileSync(path.join(__dirname, '..', route, 'index.html'), 'utf8');
-    const ordering = html.match(/<aside[^>]*id="ordering"[^>]*>[\s\S]*?<\/aside>/)[0];
+    const sections = [...html.matchAll(/<(aside|section)\b[^>]*\bid="ordering"[^>]*>[\s\S]*?<\/\1>/g)];
+    assert.equal(sections.length, 1, route + ' must have exactly one publisher ordering section');
+    const ordering = sections[0][0];
     for (const [protocol, method] of [['mailto:', 'email'], ['tel:', 'phone']]) {
       const href = new RegExp(`href="(${protocol}[^"]+)"`).exec(ordering)[1];
       const env = harness(`${origin}/${route}`, lang);
