@@ -3,12 +3,12 @@
   "project": "ahmed-alhafiz.github.io",
   "source_of_truth": "GitHub",
   "branch": "review/v13-rc2-20261224",
-  "head_sha": "e27210e5aaec37134c5adfa52b54bc5adb8021c0",
-  "head_sha_semantics": "Last completed code CI commit. Latest candidate code is recorded in v13_rc2_progress_20261224; documentation checkpoint is a descendant.",
+  "head_sha": "5c2d2d2ba1f140973b312ea047dfebcab8cf43f6",
+  "head_sha_semantics": "Last fully tested code commit; documentation checkpoint is a descendant.",
   "status": "v13_rc2_review_blocked_not_ready",
   "updated_at": "2026-12-24",
-  "current_task": "Finish V13 RC2 protected review and publish only when all required gates and actual interaction tests pass.",
-  "next_action": "Inspect latest independent comparison, restore dynamic catalogue semantics, address actual editorial/metadata/accessibility issues; migrate historical checks to verified content equivalence without weakening; pass actual visual tests and all six required checks; complete diff review. User has authorized release conditional on success.",
+  "current_task": "Finish mandatory RC2 release gates; author authorized publication conditional on successful full verification.",
+  "next_action": "Finish historical content-preservation migration and legacy UX/visual tests; restore footer channels; complete full diff review and rerun required gates before merging. Do not add new features.",
   "latest_site_audit_checkpoint": {
     "verified_at": "2026-10-03T20:54:44+02:00",
     "pull_request": 148,
@@ -128,58 +128,75 @@
   },
   "last_verified": {
     "base_sha": "940d2bd428b51d212ac3300876f185ef3bc64773",
-    "code_sha": "e27210e5aaec37134c5adfa52b54bc5adb8021c0",
+    "code_sha": "5c2d2d2ba1f140973b312ea047dfebcab8cf43f6",
     "pr": 305,
     "checks": {
       "governance": {
         "status": "success",
-        "run": 51670825490
+        "run": 51676994649
       },
       "citation_metadata": {
         "status": "success",
-        "run": 51670825434
+        "run": 51676994621
       },
       "research_architecture": {
         "status": "success",
-        "run": 51670825503
+        "run": 51676994607
       },
       "site_integrity": {
         "status": "failure",
-        "run": 51670825472
+        "run": 51676994778
       },
       "visual_review": {
         "status": "failure",
-        "run": 51670825549
+        "run": 51676994665
       },
       "pr_policy": {
         "status": "failure",
-        "run": 51670822344
+        "reason": "Full diff review not confirmed; must not falsely tick."
       },
       "independent_comparison": {
         "status": "failure",
-        "run": 51670825442
+        "run": 51676994633,
+        "reason": "Legacy translation and UX diagnostic failures; content parity and browser jobs passed their own assertions."
       }
     },
     "evidence": {
-      "comparison_sha": "0793fdc0acec91ec1940c8ceb11ef639e9221e13",
-      "comparison_run": 51669865663,
-      "html_pages_including_nonpublic": 309,
-      "public_pages": 307,
+      "code_sha": "5c2d2d2ba1f140973b312ea047dfebcab8cf43f6",
+      "run": 51676994633,
+      "public_html_pages": 307,
       "reading_pages": 264,
       "approved_units": 1251,
-      "exact_units": 1207,
-      "verified_destination_annotation_units": 40,
-      "missing_dynamic_catalogue_counters": 4,
-      "changed_units": 0,
-      "internal_links_checked": 19917,
+      "exact_units": 1211,
+      "verified_language_annotation_units": 40,
+      "reading_blocks": 24474,
+      "exact_reading_blocks": 24165,
+      "relocated_reading_blocks": 243,
+      "verified_language_annotation_blocks": 66,
+      "internal_links": 20024,
       "missing_internal_links": 0,
-      "duplicate_ids": 0,
-      "canonical_hreflang_structured_field_drift": 0,
-      "reading_block_differences": 96,
-      "local_classification": {
-        "verified_language_annotations": 66,
-        "missing_section_headings": 27,
-        "title_punctuation": 3
+      "source_destinations": 3662,
+      "source_pages": 274,
+      "editorial_pages": 63,
+      "browser": {
+        "job": 159742874556,
+        "total": 359,
+        "passed": 359,
+        "failed": 0
+      },
+      "local_legacy_baseline_checks": {
+        "tested_sha": "940d2bd428b51d212ac3300876f185ef3bc64773",
+        "passed": 11,
+        "total": 11
+      },
+      "local_ordered_id_bodies": {
+        "matched": 50,
+        "total": 50,
+        "scope": "Exact normalized sequential text after moving H1/metadata; verified destination labels and UI excerpt controls excluded. Other original source bodies still require migration proof."
+      },
+      "static_audit": {
+        "errors": 0,
+        "warnings": 22
       }
     }
   },
@@ -189,12 +206,9 @@
     "Five missing local overlay assets verified in remote initial tree; original ZIP raw materialization unavailable."
   ],
   "blockers": [
-    "Historical translation checks still use old HTML hashes; verify semantic preservation before any migration, never just reset baselines.",
-    "Site and visual gates require semantic repairs and faithful selector migration; actual browser interaction checks not yet passed.",
-    "Four catalogue counters need legitimate mapping; 40 verified language labels should be distinguished from editorial text.",
-    "Complete diff review and PR policy not yet passed; no false checkbox.",
-    "Local direct browser navigation unavailable; use GitHub Actions actual browser.",
-    "No production merge, deployment, indexing or external checkout verification."
+    "Migrate exact historical markup tests only after strict semantic preservation proof for all protected current editions and source bodies. All 11 originals pass on protected base, and 50 ID reading bodies match sequentially; do not treat these as completion of current historical gates.",
+    "Legacy UX and visual checks still expect old selectors and footer contracts; restore missing official footer channels and migrate only after behavior/geometry validation.",
+    "Full changed-file diff review and PR policy not complete. No production merge or indexing. House101 purchase checkout externally unverified. No real-device Safari or field performance claims."
   ],
   "monitoring_runbook": [
     "Wait for new Google crawl data; do not repeat sitemap or indexing submissions without a new reason.",
@@ -947,6 +961,95 @@
       "Complete diff review and PR policy not yet passed; no false checkbox.",
       "Local direct browser navigation unavailable; use GitHub Actions actual browser.",
       "No production merge, deployment, indexing or external checkout verification."
+    ]
+  },
+  "v13_rc2_required_gate_checkpoint": {
+    "date": "2026-12-24",
+    "base_sha": "940d2bd428b51d212ac3300876f185ef3bc64773",
+    "latest_code_sha": "5c2d2d2ba1f140973b312ea047dfebcab8cf43f6",
+    "pr": 305,
+    "draft": true,
+    "published": false,
+    "authorization": "User approved automatic publication only after mandatory checks pass.",
+    "changes": [
+      "Exact reviewed source inventory protects 3662 destinations in 274 pages; source-only thresholds correct two former official profile links, and negative substitution test rejected.",
+      "Language dialog and structured home selection checked on current DOM; all 307 language surfaces passed and 59 German direct reading destinations restored.",
+      "44 original reading/evidence section links restored on 24 pages; 64 further old jumps already map to equivalent heading targets.",
+      "All three patches transferred with exact Git blob digest confirmation."
+    ],
+    "evidence": {
+      "code_sha": "5c2d2d2ba1f140973b312ea047dfebcab8cf43f6",
+      "run": 51676994633,
+      "public_html_pages": 307,
+      "reading_pages": 264,
+      "approved_units": 1251,
+      "exact_units": 1211,
+      "verified_language_annotation_units": 40,
+      "reading_blocks": 24474,
+      "exact_reading_blocks": 24165,
+      "relocated_reading_blocks": 243,
+      "verified_language_annotation_blocks": 66,
+      "internal_links": 20024,
+      "missing_internal_links": 0,
+      "source_destinations": 3662,
+      "source_pages": 274,
+      "editorial_pages": 63,
+      "browser": {
+        "job": 159742874556,
+        "total": 359,
+        "passed": 359,
+        "failed": 0
+      },
+      "local_legacy_baseline_checks": {
+        "tested_sha": "940d2bd428b51d212ac3300876f185ef3bc64773",
+        "passed": 11,
+        "total": 11
+      },
+      "local_ordered_id_bodies": {
+        "matched": 50,
+        "total": 50,
+        "scope": "Exact normalized sequential text after moving H1/metadata; verified destination labels and UI excerpt controls excluded. Other original source bodies still require migration proof."
+      },
+      "static_audit": {
+        "errors": 0,
+        "warnings": 22
+      }
+    },
+    "checks": {
+      "governance": {
+        "status": "success",
+        "run": 51676994649
+      },
+      "citation_metadata": {
+        "status": "success",
+        "run": 51676994621
+      },
+      "research_architecture": {
+        "status": "success",
+        "run": 51676994607
+      },
+      "site_integrity": {
+        "status": "failure",
+        "run": 51676994778
+      },
+      "visual_review": {
+        "status": "failure",
+        "run": 51676994665
+      },
+      "pr_policy": {
+        "status": "failure",
+        "reason": "Full diff review not confirmed; must not falsely tick."
+      },
+      "independent_comparison": {
+        "status": "failure",
+        "run": 51676994633,
+        "reason": "Legacy translation and UX diagnostic failures; content parity and browser jobs passed their own assertions."
+      }
+    },
+    "blockers": [
+      "Migrate exact historical markup tests only after strict semantic preservation proof for all protected current editions and source bodies. All 11 originals pass on protected base, and 50 ID reading bodies match sequentially; do not treat these as completion of current historical gates.",
+      "Legacy UX and visual checks still expect old selectors and footer contracts; restore missing official footer channels and migrate only after behavior/geometry validation.",
+      "Full changed-file diff review and PR policy not complete. No production merge or indexing. House101 purchase checkout externally unverified. No real-device Safari or field performance claims."
     ]
   }
 }
