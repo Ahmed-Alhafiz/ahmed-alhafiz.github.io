@@ -55,3 +55,23 @@ jobs:
           path: /tmp/rc2-review/
           retention-days: 7
           if-no-files-found: error
+      - name: Export tracked source snapshots for offline comparison
+        if: always()
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/rc2-source-snapshots
+          git archive --format=tar.gz --output=/tmp/rc2-source-snapshots/base.tar.gz "$BASE_SHA"
+          git archive --format=tar.gz --output=/tmp/rc2-source-snapshots/candidate.tar.gz HEAD
+          git rev-parse "$BASE_SHA" HEAD > /tmp/rc2-source-snapshots/commits.txt
+          sha256sum /tmp/rc2-source-snapshots/*.tar.gz
+      - name: Save tracked source snapshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rc2-tracked-source-snapshots
+          path: /tmp/rc2-source-snapshots/
+          retention-days: 1
+          if-no-files-found: error
+          compression-level: 0
