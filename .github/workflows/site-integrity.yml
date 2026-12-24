@@ -16,6 +16,9 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+          persist-credentials: false
 
       - name: Use Python
         uses: actions/setup-python@v6
@@ -39,19 +42,12 @@ jobs:
       - name: Verify article-to-book event routing
         run: node tools/analytics_event_integrity.js
 
-      - name: Verify approved Indonesian translations and consent routing
+      - name: Install HTML parser for reviewed publication protection
+        run: python -m pip install --disable-pip-version-check "beautifulsoup4>=4.12,<5"
+
+      - name: Verify historical approvals and current ordered reading content
         run: |
-          python tools/indonesian_pilot_integrity.py
-          python tools/indonesian_ratq_integrity.py
-          python tools/indonesian_juhayman_integrity.py
-          python tools/indonesian_baghdad_integrity.py
-          python tools/indonesian_shams_integrity.py
-          python tools/indonesian_khufu_integrity.py
-          python tools/indonesian_dreams_integrity.py
-          python tools/indonesian_qarin_integrity.py
-          python tools/indonesian_ocd_integrity.py
-          python tools/indonesian_reviewed_release_integrity.py
-          python tools/indonesian_remaining23_integrity.py
+          python tools/reviewed_content_integrity.py
           node tools/indonesian_analytics_integrity.cjs
 
       - name: Parse XML JSON feeds evidence manifests figures and every JSON-LD block

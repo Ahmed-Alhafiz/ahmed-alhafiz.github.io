@@ -33,7 +33,7 @@ jobs:
           set -uo pipefail
           mkdir -p /tmp/rc2-review
           failed=0
-          for script in tools/indonesian_*_integrity.py tools/site_audit.py tools/editorial_quality_gate.py tools/discovery_integrity.py tools/ux_integrity.py tools/arabic_ui_integrity.py tools/dossier11_integrity.py tools/entity_integrity.py tools/public_presentation_hygiene.py tools/build_article_styles.py; do
+          for script in tools/reviewed_content_integrity.py tools/site_audit.py tools/editorial_quality_gate.py tools/discovery_integrity.py tools/ux_integrity.py tools/arabic_ui_integrity.py tools/dossier11_integrity.py tools/entity_integrity.py tools/public_presentation_hygiene.py tools/build_article_styles.py; do
             name="$(basename "$script" .py)"
             args=()
             if [[ "$name" == build_article_styles ]]; then args=(--check); fi
