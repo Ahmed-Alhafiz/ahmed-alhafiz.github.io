@@ -75,3 +75,37 @@ jobs:
           retention-days: 1
           if-no-files-found: error
           compression-level: 0
+  interface:
+    if: startsWith(github.head_ref, 'review/v13-rc2-')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install browser driver
+        run: python -m pip install --disable-pip-version-check "selenium>=4.25,<5"
+      - name: Start read-only local preview
+        run: |
+          python -m http.server 4173 --bind 127.0.0.1 >/tmp/rc2-preview-server.log 2>&1 &
+          for attempt in {1..30}; do
+            if curl --fail --silent http://127.0.0.1:4173/ >/dev/null; then exit 0; fi
+            sleep 1
+          done
+          exit 1
+      - name: Verify actual redesign controls across all public routes
+        run: |
+          python -m py_compile .github/visual-review/verify_rc2.py
+          python .github/visual-review/verify_rc2.py
+      - name: Preserve browser review evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rc2-browser-review
+          path: visual-review/rc2-browser/
+          retention-days: 7
+          if-no-files-found: warn

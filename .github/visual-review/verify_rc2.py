@@ -1,0 +1,159 @@
+#!/usr/bin/env python3
+"""Independent real-browser test of RC2 controls; does not replace legacy gates."""
+from pathlib import Path
+import json
+import time
+import traceback
+import xml.etree.ElementTree as ET
+from urllib.parse import unquote, urlsplit
+from selenium import webdriver
+from selenium.webdriver.chrome.options import Options
+from selenium.webdriver.common.by import By
+from selenium.webdriver.common.keys import Keys
+from selenium.webdriver.support.ui import WebDriverWait
+
+BASE = 'http://127.0.0.1:4173'
+OUT = Path('visual-review/rc2-browser'); OUT.mkdir(parents=True, exist_ok=True)
+opts = Options()
+for flag in ('--headless=new','--no-sandbox','--disable-dev-shm-usage','--hide-scrollbars'):
+    opts.add_argument(flag)
+opts.set_capability('goog:loggingPrefs', {'browser':'ALL'})
+opts.page_load_strategy = 'eager'
+driver = webdriver.Chrome(options=opts)
+wait = WebDriverWait(driver, 10)
+driver.set_page_load_timeout(25)
+results=[]
+
+def find(sel): return driver.find_element(By.CSS_SELECTOR, sel)
+def all_(sel): return driver.find_elements(By.CSS_SELECTOR, sel)
+def js(code,*args): return driver.execute_script(code,*args)
+def viewport(w,h):
+    driver.execute_cdp_cmd('Emulation.setDeviceMetricsOverride', {'width':w,'height':h,'deviceScaleFactor':1,'mobile':False})
+def click(el):
+    js('arguments[0].scrollIntoView({block:"center",inline:"nearest",behavior:"instant"})',el)
+    el.click()
+def show(name, trigger=None):
+    el=find(trigger or f'button[data-open="{name}"]');click(el)
+    wait.until(lambda _: js('return document.getElementById(arguments[0]).open',name))
+    return el
+
+def open_page(route):
+    driver.get(BASE+route)
+    wait.until(lambda _: js('return document.readyState') in ('interactive','complete'))
+    js("document.documentElement.style.setProperty('scroll-behavior','auto','important')")
+    # Reject actual consent UI, never accept or contact analytics services.
+    reject=all_('#analytics-consent button[data-consent=denied]')
+    if reject:
+        click(reject[0]);wait.until(lambda _:not all_('#analytics-consent'))
+    assert not all_('script[src*="googletagmanager"]'), 'Analytics loaded without consent'
+
+def case(name,fn):
+    try:
+        fn();results.append({'name':name,'pass':True})
+    except Exception as exc:
+        results.append({'name':name,'pass':False,'error':str(exc)[:1200]})
+        print('RC2_BROWSER_FAIL',name,str(exc)[:300],flush=True)
+        failures=sum(not r['pass'] for r in results)
+        if failures<=15:
+            try: driver.save_screenshot(str(OUT/f'failure-{failures:02}.png'))
+            except Exception: pass
+    if len(results)%50==0:print('RC2_BROWSER_PROGRESS',len(results),flush=True)
+
+def geometry(route):
+    open_page(route)
+    info=js('''const h=document.querySelector('header.mast'),ids=[...document.querySelectorAll('[id]')].map(e=>e.id);
+      const nav=h?.querySelector('nav');
+      const links=[...document.querySelectorAll('#languages a[hreflang]')].map(a=>[a.hreflang,new URL(a.href).pathname]);
+      const alts=[...document.querySelectorAll('link[rel=alternate][hreflang]')].filter(a=>a.hreflang!=='x-default'&&a.hreflang!==document.documentElement.lang).map(a=>[a.hreflang,new URL(a.href).pathname]);
+      return {width:innerWidth,scroll:document.documentElement.scrollWidth,header:!!h,nav:nav?.querySelectorAll('a').length||0,footer:!!document.querySelector('footer#site-footer'),h1:document.querySelectorAll('h1').length,dupes:ids.filter((x,i)=>ids.indexOf(x)!==i),langs:links,alts,
+       controls:[...h.querySelectorAll('button')].map(e=>({label:e.getAttribute('aria-label')||e.innerText,visible:e.getBoundingClientRect().width>0}))};''')
+    assert info['header'] and info['nav']==4 and info['footer'] and info['h1']==1,info
+    assert info['scroll']<=info['width']+1 and not info['dupes'],info
+    assert all(x['label'] for x in info['controls']),info
+    actual=dict(info['langs'])
+    assert all(actual.get(k)==v for k,v in info['alts']),info
+    if all_('main.reader'):
+        show('contents','main .readbar [data-open=contents]')
+        dims=js('''const d=document.querySelector('#contents');const b=d.getBoundingClientRect();const links=[...d.querySelectorAll('a.jump')];return {n:links.length,width:d.clientWidth,scroll:d.scrollWidth,outside:links.filter(a=>{const r=a.getBoundingClientRect();return r.left<b.left-1||r.right>b.right+1}).length,missing:links.filter(a=>{try{return !document.getElementById(decodeURIComponent(a.hash.slice(1)))}catch{return true}}).map(a=>a.hash)}''')
+        assert dims['n']>0 and dims['scroll']<=dims['width']+1 and not dims['outside'] and not dims['missing'],(route,dims)
+        last=all_('#contents a.jump')[-1];target=unquote(urlsplit(last.get_attribute('href')).fragment)
+        click(last)
+        wait.until(lambda _:not js('return document.querySelector("#contents").open'))
+        assert unquote(urlsplit(driver.current_url).fragment)==target,(route,target,driver.current_url)
+        assert js('return document.activeElement===document.getElementById(arguments[0])',target),(route,'focus drift',target)
+    errors=[x for x in driver.get_log('browser') if x['level']=='SEVERE' and x.get('source')=='javascript']
+    assert not errors,errors[:5]
+
+def language_and_menu(route):
+    open_page(route)
+    menu=show('menu','header [data-open=menu]')
+    assert len(all_('#menu nav a'))==4
+    driver.switch_to.active_element.send_keys(Keys.ESCAPE)
+    wait.until(lambda _:not js('return document.querySelector("#menu").open'))
+    assert js('return document.activeElement===arguments[0]',menu)
+    trigger=show('languages','header [data-open=languages]')
+    options=all_('#languages a[hreflang]');assert len(options)==3
+    link=options[0];lang=link.get_attribute('hreflang');target=urlsplit(link.get_attribute('href')).path
+    # Rewrite only the origin of absolute links to the local CI fixture.
+    js('arguments[0].href=new URL(arguments[0].href).pathname',link)
+    click(link)
+    wait.until(lambda _:js('return document.documentElement.lang')==lang)
+    assert urlsplit(driver.current_url).path==target
+
+def catalogue(route):
+    open_page(route)
+    field=find('#filters input[name=q]');counter=find('#library-results')
+    total=int(counter.get_attribute('data-total'));assert total==len(all_('.items a.entry'))
+    field.send_keys('zzzxxyy-no-match-999')
+    wait.until(lambda _: (find('[data-empty]').is_displayed() and not all_('.flatlist a.entry')))
+    click(find('[data-reset]'))
+    wait.until(lambda _:not find('[data-empty]').is_displayed())
+    assert field.get_attribute('value')=='' and js('return document.activeElement===arguments[0]',field)
+    assert len([e for e in all_('.items a.entry') if e.get_attribute('href')])==total
+    # Every linked catalogue item must remain present with JavaScript disabled.
+    driver.execute_cdp_cmd('Emulation.setScriptExecutionDisabled',{'value':True})
+    try:
+        driver.get(BASE+route+'?no_script_rc2=1')
+        assert len(all_('.items a.entry'))==total
+    finally:driver.execute_cdp_cmd('Emulation.setScriptExecutionDisabled',{'value':False})
+
+def cover(route):
+    open_page(route);show('fullcover','main [data-open=fullcover]')
+    wait.until(lambda _:js('return document.querySelector("#fullcover img").naturalWidth>0'))
+    driver.switch_to.active_element.send_keys(Keys.ESCAPE)
+    wait.until(lambda _:not js('return document.querySelector("#fullcover").open'))
+    if 'sirou-fi-alard' in route:
+        links=all_('main a[href^="https://house101.ae/product/"]')
+        assert len(links)==2 and len({e.get_attribute('href') for e in links})==1
+        assert all_('#ordering a[href^="mailto:info@house101.ae"]') and all_('#ordering a[href^="tel:+971555023671"]')
+
+def privacy(route):
+    open_page(route);click(find('[data-analytics-consent-reset]'))
+    wait.until(lambda _:bool(all_('#analytics-consent')))
+    assert not all_('script[src*="googletagmanager"]')
+    click(find('#analytics-consent button[data-consent=denied]'))
+    wait.until(lambda _:not all_('#analytics-consent'))
+
+try:
+    routes=[urlsplit(e.text).path for e in ET.parse('sitemap.xml').findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
+    viewport(360,800)
+    for route in routes:case('360px '+route,lambda route=route:geometry(route))
+    for w,h in ((320,800),(390,844),(390,430),(1440,1000)):
+        viewport(w,h)
+        for prefix in ('','/en','/de','/id'):
+            case(f'{w}x{h} menu/language {prefix}/',lambda prefix=prefix:language_and_menu(prefix+'/'))
+        for route in ('/articles/ratq-fatq-big-bang/','/en/articles/sleep-paralysis-jathoom/','/de/articles/umm-abbas-family-fear/','/id/articles/ketindihan-melihat-sosok/'):
+            case(f'{w}x{h} reader {route}',lambda route=route:geometry(route))
+    viewport(390,844)
+    for prefix in ('','/en','/de','/id'):
+        case('catalogue '+prefix,lambda prefix=prefix:catalogue(prefix+'/articles/'))
+        case('privacy '+prefix,lambda prefix=prefix:privacy(prefix+'/privacy/'))
+    for prefix in ('','/en','/de'):
+        for slug in ('sirou-fi-alard','umm-abbas','kitab-al-kutub','juhayman'):
+            route=f'{prefix}/books/{slug}/';case('cover '+route,lambda route=route:cover(route))
+finally:
+    driver.quit()
+    summary={'total':len(results),'passed':sum(x['pass'] for x in results),'failed':sum(not x['pass'] for x in results),'results':results}
+    (OUT/'report.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2),encoding='utf-8')
+    print('RC2_BROWSER_SUMMARY',json.dumps({k:v for k,v in summary.items() if k!='results'}),flush=True)
+if any(not r['pass'] for r in results):raise SystemExit(1)
