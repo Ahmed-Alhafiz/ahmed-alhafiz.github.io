@@ -6,6 +6,7 @@ metadata drift, and link/anchor issues. It never rewrites approved hashes.
 import argparse
 import collections
 import hashlib
+from functools import lru_cache
 import json
 from pathlib import Path
 import re
@@ -50,9 +51,28 @@ def units(soup, path, side):
             out[key] = el
     return out
 
-def annotated_text(el):
-    # Only a precise, separately validated destination annotation can be
-    # excluded from the editorial text; report these differences explicitly.
+@lru_cache(maxsize=None)
+def arabic_destination(href):
+    u = urlsplit(urljoin(ORIGIN, href))
+    if u.scheme != "https" or u.netloc != "ahmedalhafiz.com":
+        return False
+    if re.match(r"^/(?:id|de|en)(?:/|$)", u.path):
+        return False
+    target = ROOT / unquote(u.path).lstrip("/")
+    if target.is_dir():
+        target = target / "index.html"
+    try:
+        if not target.resolve().is_relative_to(ROOT.resolve()) or target.suffix != ".html":
+            return False
+        page = BeautifulSoup(target.read_bytes(), "html.parser")
+        return page.html is not None and page.html.get("lang") == "ar"
+    except (OSError, ValueError):
+        return False
+
+
+def annotation_copy(el):
+    # Exclude only the approved localized label on a real Arabic destination.
+    # All other content and links remain subject to the original comparisons.
     copy = BeautifulSoup(str(el), "html.parser")
     for marker in copy.select("span.destination"):
         if marker.get_text(strip=True) != "Dalam bahasa Arab":
@@ -60,12 +80,16 @@ def annotated_text(el):
         if marker.get("lang") != "id" or marker.get("dir") != "ltr":
             continue
         link = marker.find_parent("a")
-        if link is None:
+        if link is None or link.get("hreflang") != "ar":
             continue
-        u = urlsplit(urljoin(ORIGIN, link.get("href", "")))
-        if u.netloc == "ahmedalhafiz.com" and not re.match(r"^/(?:id|de|en)(?:/|$)", u.path):
+        if arabic_destination(link.get("href", "")):
             marker.decompose()
-    return copy.get_text()
+    return copy
+
+
+def annotated_text(el):
+    return annotation_copy(el).get_text()
+
 
 def blocks(soup, old):
     if old:
@@ -153,13 +177,20 @@ def main():
             # Exact matching across the whole page is a separate, weaker test.
             all_visible = compact(new.get_text())
             new_counter = collections.Counter(t for _, t in after)
+            without_labels = collections.Counter(t for _, t in blocks(annotation_copy(new), False))
             COUNTS["old_reading_blocks"] += len(before)
             for tag, t in before:
                 if new_counter[t]:
                     new_counter[t] -= 1
+                    without_labels[t] -= 1
                     COUNTS["same_reading_blocks"] += 1
                 elif t in all_visible:
                     COUNTS["relocated_or_restructured_blocks"] += 1
+                elif without_labels[t] > 0:
+                    # Consume the exact old block from the candidate block
+                    # inventory after only verified destination labels were removed.
+                    without_labels[t] -= 1
+                    COUNTS["reading_blocks_with_destination_annotation"] += 1
                 else:
                     issue("reading_block_difference", path, tag=tag, chars=len(t), sha=digest(t))
         for name in ("canonical",):
