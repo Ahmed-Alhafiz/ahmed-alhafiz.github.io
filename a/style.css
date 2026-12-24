@@ -1000,3 +1000,7 @@ html[lang=id] .readbar .destination{line-height:1.25}
 .restored-german-reading h3{color:var(--gold);font-size:17px}
 .restored-german-reading ul{margin:8px 0;padding-inline-start:22px}
 .restored-german-reading li a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;line-height:1.55}
+
+/* Restore direct evidence-section links in the current layout. */
+.evidence-jumps{display:flex;flex-wrap:wrap;gap:4px 16px;margin-block:16px 24px;padding-block:10px;border-block:1px solid var(--line);font-size:15px;line-height:1.55}
+.evidence-jumps a{display:inline-flex;align-items:center;min-height:44px;color:var(--gold);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
