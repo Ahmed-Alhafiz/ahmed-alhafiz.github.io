@@ -1,0 +1,57 @@
+name: Independent redesign parity review
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  compare:
+    if: startsWith(github.head_ref, 'review/v13-rc2-')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install HTML parser
+        run: python -m pip install --disable-pip-version-check "beautifulsoup4>=4.12,<5"
+      - name: Compare original and candidate without modifying source
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          python -m py_compile tools/content_parity_review.py
+          python tools/content_parity_review.py --base "$BASE_SHA" --output /tmp/rc2-review/parity.json
+      - name: Run existing integrity checks independently for diagnosis
+        if: always()
+        shell: bash
+        run: |
+          set -uo pipefail
+          mkdir -p /tmp/rc2-review
+          failed=0
+          for script in tools/indonesian_*_integrity.py tools/site_audit.py tools/editorial_quality_gate.py tools/discovery_integrity.py tools/ux_integrity.py tools/arabic_ui_integrity.py tools/dossier11_integrity.py tools/entity_integrity.py tools/public_presentation_hygiene.py tools/build_article_styles.py; do
+            name="$(basename "$script" .py)"
+            args=()
+            if [[ "$name" == build_article_styles ]]; then args=(--check); fi
+            if timeout 90s python "$script" "${args[@]}" > "/tmp/rc2-review/$name.log" 2>&1; then
+              echo "DIAGNOSTIC PASS $name"
+            else
+              failed=1
+              echo "DIAGNOSTIC FAIL $name"
+              head -n 8 "/tmp/rc2-review/$name.log"
+              tail -n 4 "/tmp/rc2-review/$name.log"
+            fi
+          done
+          exit "$failed"
+      - name: Save independent evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rc2-parity-evidence
+          path: /tmp/rc2-review/
+          retention-days: 7
+          if-no-files-found: error
