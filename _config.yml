@@ -27,3 +27,5 @@ exclude:
   - "vendor/cache"
   - "vendor/gems"
   - "vendor/ruby"
+  - "indexnow-dry-run.json"
+  - "visibility-audit-local.json"

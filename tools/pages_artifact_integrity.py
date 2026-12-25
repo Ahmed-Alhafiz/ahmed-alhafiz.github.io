@@ -12,7 +12,7 @@ from xml.etree import ElementTree as ET
 ROOT=Path(__file__).resolve().parents[1]
 PUBLIC_DIRS=set("a about articles assets books data de en guides id privacy research-status".split())
 PUBLIC_ROOT=set("404.html CITATION.cff CNAME ads.txt ae4f1b69f173ae5ba5583e5d1e9298e367b3c8cb9911a9ec.txt ahmed-alhafiz-author.png ahmed-alhafiz-social-card.png author.json favicon.ico favicon.png favicon.svg google904951439b331720.html index.html juhayman-cover.webp kitab-al-kutub-cover.webp llms.txt robots.txt search-ar.json search-de.json search-en.json search-id.json sirou-fi-alard-cover.webp site.webmanifest sitemap.xml umm-abbas-cover.webp".split())
-INTERNAL_ROOT=set(json.loads(r'''["AGENTS.md","BRANCH_PROTECTION.md","DECISIONS.md","DEVICE_HANDOFF_PROTOCOL.md","HANDOFF.md","HANDOFF_TEMPLATE.md","LAPTOP_CREDIT_POLICY.md","PRODUCT_SPEC.md","PROJECT_CONSTITUTION.md","PROJECT_OS.json","PROJECT_STATE.json","PROJECT_STATE_TEMPLATE.json","QUALITY_GATES.md","README.md"]'''))|{'.gitignore','_config.yml'}
+INTERNAL_ROOT=set(json.loads(r'''["AGENTS.md","BRANCH_PROTECTION.md","DECISIONS.md","DEVICE_HANDOFF_PROTOCOL.md","HANDOFF.md","HANDOFF_TEMPLATE.md","LAPTOP_CREDIT_POLICY.md","PRODUCT_SPEC.md","PROJECT_CONSTITUTION.md","PROJECT_OS.json","PROJECT_STATE.json","PROJECT_STATE_TEMPLATE.json","QUALITY_GATES.md","README.md"]'''))|{'.gitignore','_config.yml','indexnow-dry-run.json','visibility-audit-local.json'}
 INTERNAL_DIRS={'.github','tools','audit-reports'}
 # GitHub Pages may transform a Markdown license/readme in a public asset directory.
 MARKDOWN_LICENSE='assets/fonts/amiri-quran/README.md'
