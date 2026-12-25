@@ -23,6 +23,7 @@ from book_synopsis_integrity import allowed_id_synopsis
 from author_surface_integrity import approved_contact_change
 from reviewed_source_integrity import normalized, verify as verify_sources
 from manuscript_withdrawal_integrity import historical_page, verify_search_derivatives
+from edition_dates import expected_articles, expected_record, review_event
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = '940d2bd428b51d212ac3300876f185ef3bc64773'
@@ -184,7 +185,8 @@ def compare(base, candidate, rel):
         old = [x.get('content') for x in a.select(f'meta[name="{key}"]')]
         new = [x.get('content') for x in b.select(f'meta[name="{key}"]')]
         assert old == new, (rel,'metadata changed',key)
-    assert article_schema(a) == article_schema(b), (rel,'complete Article structured data changed')
+    expected = expected_articles(rel, article_schema(a))
+    assert expected == article_schema(b), (rel, 'complete Article structured data changed')
     # A moved author/review/date/section note must still be represented in the
     # actual main document (including its openable notes dialog), not JSON-LD.
     current_main = text(b.main)
@@ -212,7 +214,8 @@ def verify(base, candidate=ROOT):
         protected.update(p for p in (base/name).rglob('*') if p.is_file() and p.suffix != '.html')
     for p in protected:
         rel=p.relative_to(base)
-        assert (candidate/rel).is_file() and p.read_bytes() == (candidate/rel).read_bytes(), (str(rel),'protected publication record changed')
+        expected = expected_record(rel, p.read_bytes())
+        assert (candidate/rel).is_file() and expected == (candidate/rel).read_bytes(), (str(rel),'protected publication record changed')
     paths=sorted(str(p.relative_to(base)) for p in base.rglob('*.html') if p.name not in {'404.html','google904951439b331720.html'})
     count=0
     for rel in paths:
@@ -227,6 +230,7 @@ def verify(base, candidate=ROOT):
         assert len(s.select('script[src="/assets/analytics-indonesia-pilot.js?v=13.6"]'))==1, str(p)
     verify_sources(candidate)
     verify_search_derivatives(candidate)
+    review_event(candidate)
     print(f'Reviewed content integrity passed: {count} ordered complete reading bodies; {len(paths)} approved page/unit surfaces; source targets, metadata, tables, quotations, links and images preserved.')
 
 

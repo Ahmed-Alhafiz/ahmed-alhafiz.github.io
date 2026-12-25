@@ -422,7 +422,7 @@ def main():
     indonesian = {x["indonesian_url"]:{**x,"title":x["indonesian_title"]} for x in ar.values() if x.get("indonesian_url")}
     atom(ROOT/"articles/feed.xml", ar); json_feed(ROOT/"articles/feed.json", ar)
     atom(ROOT/"en/articles/feed.xml", en); json_feed(ROOT/"en/articles/feed.json", en)
-    atom(ROOT/"de/articles/feed.xml", de)
+    atom(ROOT/"de/articles/feed.xml", de); json_feed(ROOT/"de/articles/feed.json", de)
     atom(ROOT/"id/articles/feed.xml", indonesian); json_feed(ROOT/"id/articles/feed.json", indonesian)
     surfaces(ar); english_homepage(en); hub_structured_inventory(ar); homepage_structured_inventory(ar)
     indonesian_homepage(ar, indonesian)
