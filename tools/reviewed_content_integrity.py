@@ -22,6 +22,7 @@ from content_parity_review import arabic_destination
 from book_synopsis_integrity import allowed_id_synopsis
 from author_surface_integrity import approved_contact_change
 from reviewed_source_integrity import normalized, verify as verify_sources
+from manuscript_withdrawal_integrity import historical_page, verify_search_derivatives
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = '940d2bd428b51d212ac3300876f185ef3bc64773'
@@ -168,7 +169,7 @@ def units(soup):
 
 
 def compare(base, candidate, rel):
-    a,b = parse(base/rel),annotations(parse(candidate/rel))
+    a,b = historical_page(base,rel),annotations(parse(candidate/rel))
     assert a.html.get('lang') == b.html.get('lang') and a.html.get('dir') == b.html.get('dir'), (rel,'locale/direction')
     old_units, new_units = units(a), units(b)
     assert not (new_units.keys()-old_units.keys()), (rel,'unexpected new translation units')
@@ -225,6 +226,7 @@ def verify(base, candidate=ROOT):
         assert not any('noindex' in (x.get('content') or '').lower() for x in s.select('meta[name=robots]')), str(p)
         assert len(s.select('script[src="/assets/analytics-indonesia-pilot.js?v=13.6"]'))==1, str(p)
     verify_sources(candidate)
+    verify_search_derivatives(candidate)
     print(f'Reviewed content integrity passed: {count} ordered complete reading bodies; {len(paths)} approved page/unit surfaces; source targets, metadata, tables, quotations, links and images preserved.')
 
 
