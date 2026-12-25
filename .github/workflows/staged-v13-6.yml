@@ -29,7 +29,8 @@ jobs:
           set -euo pipefail
           test "$REF_NAME" = "review/v13-6-gen-20261225"
           test "$(git rev-parse HEAD)" = "$EXPECTED_SHA"
-          test "$(git rev-parse HEAD^)" = "7d8e19b127a7ee381ce7bfa7f3f777ade8dface3"
+          git merge-base --is-ancestor "7d8e19b127a7ee381ce7bfa7f3f777ade8dface3" HEAD
+          test "$(git diff --name-only 7d8e19b127a7ee381ce7bfa7f3f777ade8dface3 HEAD | sort)" = "$(printf '%s\n' .github/staging/v13_6_generate.py .github/workflows/staged-v13-6.yml tools/analytics_consent_sync_integrity.js tools/document_security_integrity.py | sort)"
           python .github/staging/v13_6_generate.py
           git rm .github/staging/v13_6_generate.py
           git add -A
@@ -72,6 +73,42 @@ jobs:
               rows=json.loads((p/(name+'.json')).read_text()) or []
               counts=collections.Counter(r.get('RuleID','unknown') for r in rows)
               pairs=sorted({(r.get('RuleID','unknown'),r.get('File','').replace(str(p/'tree')+'/', '')) for r in rows})
+              # Classify using only the source context; never emit match values.
+              import subprocess,re
+              details=[]
+              for r in rows:
+                  f=r.get('File','').replace(str(p/'tree')+'/', '')
+                  n=r.get('StartLine',0); rev=r.get('Commit') or '7d8e19b127a7ee381ce7bfa7f3f777ade8dface3'
+                  def gitread(path):
+                      q=subprocess.run(['git','show',rev+':'+path],capture_output=True,text=True)
+                      return q.stdout if q.returncode==0 else ''
+                  raw=(p/'tree'/f).read_text(errors='replace') if name=='tree' and (p/'tree'/f).is_file() else gitread(f)
+                  line=raw.splitlines()[n-1] if n and n<=len(raw.splitlines()) else ''
+                  kind='requires_manual_review'
+                  if f=='data/indexnow-config.json':
+                      try:
+                          cfg=json.loads(raw); key=cfg['key']; keyfile=cfg['key_file'].lstrip('/')
+                          pub=(p/'tree'/keyfile).read_text().strip() if name=='tree' and (p/'tree'/keyfile).is_file() else gitread(keyfile).strip()
+                          if key and key in line and (pub==key or (cfg.get('key_location','').endswith('/'+keyfile) and keyfile==key+'.txt')):
+                              kind='public_indexnow_ownership_key'
+                      except Exception:pass
+                  elif f.endswith('indonesian-remaining23-release-2026-11-02.json'):
+                      try:
+                          obj=json.loads(raw)
+                          for item in obj.get('new_articles',[]):
+                              v=item.get('key','')
+                              if v and re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)+',v) and re.search(r'"key"\s*:\s*"'+re.escape(v)+r'"',line):
+                                  kind='editorial_article_slug'
+                      except Exception:pass
+                  elif f.endswith('finalize-discovery-release-06.yml'):
+                      # An old workflow may embed a deliberately public IndexNow
+                      # verification value. Require the exact tracked public file.
+                      for v in re.findall(r'(?<![A-Za-z0-9])[A-Fa-f0-9]{32,64}(?![A-Za-z0-9])',line):
+                          if gitread(v+'.txt').strip()==v:
+                              kind='public_indexnow_ownership_key'
+                              break
+                  details.append({'path':f,'line':n,'commit':rev,'classification':kind})
+              print('SECRET_SCAN_CLASSIFICATION',json.dumps({'scope':name,'details':details}),flush=True)
               # No secret, match text, line contents, or credentials in logs or artifacts.
               print('SECRET_SCAN_SUMMARY',json.dumps({'scope':name,'scanner':'gitleaks 8.30.1','matches':len(rows),'rules':dict(counts),'distinct_rule_paths':len(pairs),'rule_paths':pairs[:30]}),flush=True)
           PY

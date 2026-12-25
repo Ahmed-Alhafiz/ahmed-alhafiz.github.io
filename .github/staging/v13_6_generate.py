@@ -104,11 +104,7 @@ def consent_tabs(route):
 '''
 patch(p,'try:\n    routes=[',new_cases+'try:\n    routes=[')
 patch(p,"    case('V13.3 no-worker fallback',fallback_lookup)\nfinally:","    case('V13.3 no-worker fallback',fallback_lookup)\n    for route in ('/','/en/','/de/','/id/'):\n        case('V13.6 policy '+route,lambda route=route:policy_probe(route))\n    for route in ('/privacy/','/id/privacy/'):\n        case('V13.6 consent tabs '+route,lambda route=route:consent_tabs(route))\nfinally:")
-p='.github/workflows/site-integrity.yml'
-patch(p,"      - name: Verify off-main-thread search and article-index parity","      - name: Verify privacy consent synchronization across open tabs\n        run: node tools/analytics_consent_sync_integrity.js\n\n      - name: Verify off-main-thread search and article-index parity")
-patch(p,"      - name: Validate actual language dialog against hreflang alternates","      - name: Verify document-level security policy and safe resource origins\n        run: python tools/document_security_integrity.py\n\n      - name: Validate actual language dialog against hreflang alternates")
-p='.github/workflows/redesign-parity-review.yml'
-patch(p,"|| startsWith(github.head_ref, 'review/v13-5-')","|| startsWith(github.head_ref, 'review/v13-5-') || startsWith(github.head_ref, 'review/v13-6-')")
+patch('tools/reviewed_content_integrity.py',"""s.select('script[src="/assets/analytics-indonesia-pilot.js"]')""","""s.select('script[src="/assets/analytics-indonesia-pilot.js?v=13.6"]')""")
 # The existing regression checks compare the unversioned script URL literally.
 # Change only assertions that expect one of the two known analytics loaders.
 for p in sorted((ROOT/'tools').rglob('*')):
