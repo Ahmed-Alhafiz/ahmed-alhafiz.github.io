@@ -6,7 +6,7 @@ permissions:
   contents: read
 jobs:
   compare:
-    if: startsWith(github.head_ref, 'review/v13-rc2-') || startsWith(github.head_ref, 'review/v13-1-') || startsWith(github.head_ref, 'review/v13-2-') || startsWith(github.head_ref, 'review/v13-3-') || startsWith(github.head_ref, 'review/v13-4-') || startsWith(github.head_ref, 'review/v13-5-')
+    if: startsWith(github.head_ref, 'review/v13-rc2-') || startsWith(github.head_ref, 'review/v13-1-') || startsWith(github.head_ref, 'review/v13-2-') || startsWith(github.head_ref, 'review/v13-3-') || startsWith(github.head_ref, 'review/v13-4-') || startsWith(github.head_ref, 'review/v13-5-') || startsWith(github.head_ref, 'review/v13-6-')
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -40,6 +40,13 @@ jobs:
         run: |
           git diff --check "$BASE_SHA" HEAD
           python tools/v13_3_editorial_links.py --base "$BASE_SHA"
+      - name: Verify only approved document security metadata and analytics cache references changed
+        if: startsWith(github.head_ref, 'review/v13-6-')
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          git diff --check "$BASE_SHA" HEAD
+          python tools/document_security_integrity.py --base "$BASE_SHA"
       - name: Run existing integrity checks independently for diagnosis
         if: always()
         shell: bash

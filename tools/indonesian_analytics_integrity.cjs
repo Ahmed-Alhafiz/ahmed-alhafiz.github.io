@@ -35,7 +35,7 @@ function harness(page, lang = 'id', consent = null, blockedStorage = false) {
     setItem(k,v) { if (blockedStorage) throw Error('Storage blocked'); storage.set(k,v); },
     removeItem(k) { if (blockedStorage) throw Error('Storage blocked'); storage.delete(k); }
   };
-  const window = { location: new URL(page), localStorage };
+  const window = { location: new URL(page), localStorage, addEventListener() {} };
   vm.runInNewContext(source, { window, document, URL, Date, encodeURIComponent });
   const events = () => Array.from(window.dataLayer || []).filter(e => e[0] === 'event').map(e => JSON.parse(JSON.stringify({name:e[1], ...e[2]})));
   const click = href => handlers.click({target:{closest() { return {href:new URL(href, page).href, dataset:{}}; }}});

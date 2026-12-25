@@ -223,7 +223,7 @@ def verify(base, candidate=ROOT):
         s=parse(p)
         assert s.html.get('lang')=='id' and s.html.get('dir')=='ltr', str(p)
         assert not any('noindex' in (x.get('content') or '').lower() for x in s.select('meta[name=robots]')), str(p)
-        assert len(s.select('script[src="/assets/analytics-indonesia-pilot.js"]'))==1, str(p)
+        assert len(s.select('script[src="/assets/analytics-indonesia-pilot.js?v=13.6"]'))==1, str(p)
     verify_sources(candidate)
     print(f'Reviewed content integrity passed: {count} ordered complete reading bodies; {len(paths)} approved page/unit surfaces; source targets, metadata, tables, quotations, links and images preserved.')
 

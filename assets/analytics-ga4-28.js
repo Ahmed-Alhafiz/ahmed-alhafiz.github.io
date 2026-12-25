@@ -213,6 +213,25 @@
     });
   });
 
+
+  function syncConsentFromStorage(event) {
+    if (event.key !== consentKey && event.key !== null) return;
+    try {
+      if (event.storageArea !== window.localStorage) return;
+    } catch (_) { return; }
+    const value = readConsent();
+    if (value === 'granted') {
+      if (!analyticsEnabled) enableAnalytics();
+      document.getElementById('analytics-consent')?.remove();
+    } else {
+      disableAnalytics();
+      if (value === 'denied') document.getElementById('analytics-consent')?.remove();
+      else showBanner();
+    }
+  }
+
+  window.addEventListener('storage', syncConsentFromStorage);
+
   function boot() {
     installStyles();
     addPrivacyLink();

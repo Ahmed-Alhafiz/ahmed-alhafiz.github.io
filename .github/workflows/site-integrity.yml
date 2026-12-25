@@ -43,6 +43,9 @@ jobs:
       - name: Verify article-to-book event routing
         run: node tools/analytics_event_integrity.js
 
+      - name: Verify privacy consent synchronization across open tabs
+        run: node tools/analytics_consent_sync_integrity.js
+
       - name: Verify off-main-thread search and article-index parity
         run: node tools/search_worker_integrity.js
 
@@ -125,6 +128,9 @@ jobs:
               f"{len(xml_files)} XML/SVG outputs and {len(json_files)} JSON outputs"
           )
           PY
+
+      - name: Verify document-level security policy and safe resource origins
+        run: python tools/document_security_integrity.py
 
       - name: Validate actual language dialog against hreflang alternates
         run: python tools/reader_surface_integrity.py

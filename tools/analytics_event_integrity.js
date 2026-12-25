@@ -56,7 +56,7 @@ function harness(page, lang, consent = 'granted') {
     removeItem(key) { storage.delete(key); }
   };
 
-  const window = { location, localStorage };
+  const window = { location, localStorage, addEventListener() {} };
   vm.runInNewContext(source, { window, document, URL, Date, encodeURIComponent });
 
   return { window, document, appended, clickHandler, resetConsent };
