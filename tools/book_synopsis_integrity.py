@@ -23,11 +23,15 @@ def verify():
         hero = page.select_one("main .opening .heroacts")
         assert hero is not None, prefix
         assert not page.select('[data-open="passage"], dialog#passage'), (prefix, "home excerpt survived")
-        link = hero.select("a.novel-link")
-        target = "/" + (prefix if prefix != "id/" else "") + "books/kitab-al-kutub/"
-        assert len(link)==1 and link[0]["href"]==target, (prefix, "novel link")
+        # V14 explicitly replaces the former single-novel promotion. Preserve
+        # the no-excerpt check above and require the strongest localized
+        # question's real no-JS link; the entire 30-question pool is verified
+        # separately in question_hero_integrity.py.
+        link = hero.select("a.question-link[data-hero-link]")
+        target = "/" + prefix + "articles/" + ("sebelum-big-bang/" if prefix == "id/" else "before-big-bang-science-limits/")
+        assert len(link)==1 and link[0]["href"]==target, (prefix, "question fallback")
+        assert link[0]["data-question-id"]=="q01" and page.select_one("main .opening[data-question-hero]"), prefix
         if prefix == "id/":
-            assert link[0].get("hreflang")=="ar" and "Dalam bahasa Arab" in link[0].get_text(), "destination disclosure"
             for unit, (_, new) in ID_CHANGES.items():
                 els = page.select(f'[data-support-unit="{unit}"]')
                 assert len(els)==1 and els[0].get_text()==new, (unit,"teaser drift")
@@ -47,7 +51,7 @@ def verify():
         assert len(books)==1 and books[0]["description"]==want["meta"], path
         assert not page.select('[data-open="passage"], dialog#passage, .bookinfo figure'), (path,"manuscript excerpt survived")
         assert page.select_one(".bookacts a[href]") and page.select_one("dialog#fullcover"), (path,"book actions or cover lost")
-    print("BOOK_SYNOPSIS_INTEGRITY: 4 home openings, 4 Indonesian teasers, 12 localized synopses and metadata passed.")
+    print("BOOK_SYNOPSIS_INTEGRITY: 4 localized question openings, 4 Indonesian teasers, 12 localized synopses and metadata passed.")
 
 if __name__ == "__main__":
     verify()
