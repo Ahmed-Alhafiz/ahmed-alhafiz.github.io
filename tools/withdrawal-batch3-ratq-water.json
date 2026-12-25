@@ -1,0 +1,180 @@
+{
+  "articles/ratq-fatq-big-bang/index.html": {
+    "current": {
+      "blob": "5f670124af71e1b73c074b1a20211d41bedbea96",
+      "patches": [
+        [
+          26293,
+          26383,
+          "لكن قراءة الرتق والفتق باعتبارهما مبدأً كونيًا تحتاج، عند تحويلها إلى حجة منشورة، إلى بيان أن"
+        ],
+        [
+          27220,
+          27336,
+          "وفي الصفحة 34 يربط الكتاب بين دوافع السير والمعرفة اللازمة للنظر والمسؤولية عن قصد الباحث وطلب الهداية."
+        ]
+      ]
+    },
+    "historical": {
+      "blob": "b4e05fea386201338c2cd0bee224b06225396d6e",
+      "patches": [
+        [
+          21863,
+          21953,
+          "لكن قراءة الرتق والفتق باعتبارهما مبدأً كونيًا تحتاج، عند تحويلها إلى حجة منشورة، إلى بيان أن"
+        ],
+        [
+          22686,
+          22802,
+          "وفي الصفحة 34 يربط الكتاب بين دوافع السير والمعرفة اللازمة للنظر والمسؤولية عن قصد الباحث وطلب الهداية."
+        ]
+      ]
+    },
+    "expected_search_changes": 2
+  },
+  "en/articles/ratq-fatq-big-bang/index.html": {
+    "current": {
+      "blob": "e05422e69d6efb1dfd90709480809170c22a83ab",
+      "patches": [
+        [
+          30544,
+          30664,
+          "But presenting ratq and fatq as a cosmic principle in a published argument requires stating"
+        ],
+        [
+          31721,
+          31879,
+          "On p. 34 the book connects the motives for exploring with the knowledge needed for observation, the responsibility of intention and the search for guidance."
+        ]
+      ]
+    },
+    "historical": {
+      "blob": "0528318b203fd1097fb0c62dec8000ed67670fb4",
+      "patches": [
+        [
+          26133,
+          26253,
+          "But presenting ratq and fatq as a cosmic principle in a published argument requires stating"
+        ],
+        [
+          27206,
+          27364,
+          "On p. 34 the book connects the motives for exploring with the knowledge needed for observation, the responsibility of intention and the search for guidance."
+        ]
+      ]
+    },
+    "expected_search_changes": 2
+  },
+  "de/articles/ratq-fatq-big-bang/index.html": {
+    "current": {
+      "blob": "48f8f04979a562b4d5c0d1a4e9075b0e16e8c1b1",
+      "patches": [
+        [
+          27503,
+          27674,
+          "Wer Zusammengefügtsein und Öffnung als kosmisches Prinzip deutet, muss in einem veröffentlichten Argument aber präzisieren:"
+        ],
+        [
+          28613,
+          28744,
+          "Auf S. 34 verbindet das Buch die Gründe für das Erkunden mit dem Wissen, das die Beobachtung braucht, sowie mit verantwortlicher Absicht und der Suche nach Rechtleitung."
+        ]
+      ]
+    },
+    "historical": {
+      "blob": "a9fa27e91a2ed060bf1f2d49dcd325dcef06b1ce",
+      "patches": [
+        [
+          22753,
+          22924,
+          "Wer Zusammengefügtsein und Öffnung als kosmisches Prinzip deutet, muss in einem veröffentlichten Argument aber präzisieren:"
+        ],
+        [
+          23759,
+          23890,
+          "Auf S. 34 verbindet das Buch die Gründe für das Erkunden mit dem Wissen, das die Beobachtung braucht, sowie mit verantwortlicher Absicht und der Suche nach Rechtleitung."
+        ]
+      ]
+    },
+    "expected_search_changes": 2
+  },
+  "id/articles/big-bang-dalam-al-quran/index.html": {
+    "current": {
+      "blob": "028bcf193573fb211ddcb3db84022c9c963f2746",
+      "patches": [
+        [
+          36150,
+          36254,
+          "ketika pemaknaan ratq dan fatq sebagai prinsip kosmis dijadikan hujah yang diterbitkan"
+        ],
+        [
+          37716,
+          37892,
+          "Pada halaman 34 buku menghubungkan alasan melakukan pengamatan dengan ilmu yang dibutuhkan, tanggung jawab atas niat, dan pencarian petunjuk."
+        ]
+      ]
+    },
+    "historical": {
+      "blob": "993a5f080188fdb05a8195afe0c56045cb2f7f1f",
+      "patches": [
+        [
+          31972,
+          32076,
+          "ketika pemaknaan ratq dan fatq sebagai prinsip kosmis dijadikan hujah yang diterbitkan"
+        ],
+        [
+          33434,
+          33610,
+          "Pada halaman 34 buku menghubungkan alasan melakukan pengamatan dengan ilmu yang dibutuhkan, tanggung jawab atas niat, dan pencarian petunjuk."
+        ]
+      ]
+    },
+    "expected_search_changes": 2
+  },
+  "articles/water-life-molecular-properties/index.html": {
+    "current": {
+      "blob": "96a9c94ff7c87a298cee2e1b4ca694b11f45bfb7",
+      "patches": [
+        [
+          17186,
+          17253,
+          "ويربط الكتاب في ص 125 تدبر فعل ﴿جعلنا﴾ بفكرة إعداد الخلق على قدر معلوم؛"
+        ]
+      ]
+    },
+    "historical": {
+      "blob": "6d1891939408a932742c91af2b5876e91db12916",
+      "patches": [
+        [
+          13713,
+          13780,
+          "ويربط الكتاب في ص 125 تدبر فعل ﴿جعلنا﴾ بفكرة إعداد الخلق على قدر معلوم؛"
+        ]
+      ]
+    },
+    "expected_search_changes": 1
+  },
+  "id/articles/air-penting-bagi-kehidupan/index.html": {
+    "current": {
+      "blob": "71300e213ccbac25afaabf59944d1f2f94ba03d2",
+      "patches": [
+        [
+          19201,
+          19289,
+          "Pada halaman 125, buku menghubungkan penyiapan dan pengaturan ciptaan dengan perenungan terhadap kata"
+        ]
+      ]
+    },
+    "historical": {
+      "blob": "3df69ecb9b2c61df99a92a31465d720cd70a3373",
+      "patches": [
+        [
+          15615,
+          15703,
+          "Pada halaman 125, buku menghubungkan penyiapan dan pengaturan ciptaan dengan perenungan terhadap kata"
+        ]
+      ]
+    },
+    "expected_search_changes": 1
+  }
+}
