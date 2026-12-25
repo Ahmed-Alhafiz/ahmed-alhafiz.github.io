@@ -27,7 +27,8 @@ jobs:
           set -euo pipefail
           test "$REF_NAME" = "review/v13-2-20261225"
           test "$(git rev-parse HEAD)" = "$EXPECTED_SHA"
-          test "$(git rev-parse HEAD^)" = "5a9ccebcb0b89112f8a412f953dd32984279b4f6"
+          git merge-base --is-ancestor "5a9ccebcb0b89112f8a412f953dd32984279b4f6" HEAD
+          test "$(git diff --name-only 5a9ccebcb0b89112f8a412f953dd32984279b4f6 HEAD | sort)" = "$(printf '%s\n' .github/staging/remove_book_excerpts.py .github/workflows/staged-excerpt-removal.yml | sort)"
           python .github/staging/remove_book_excerpts.py
           git rm .github/staging/remove_book_excerpts.py .github/workflows/staged-excerpt-removal.yml
           git add -A
