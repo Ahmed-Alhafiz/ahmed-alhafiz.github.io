@@ -403,7 +403,7 @@ def main()->int:
         ga4_asset='assets/analytics-indonesia-pilot.js' if p.relative_to(root).as_posix().startswith('id/') else 'assets/analytics-ga4-28.js'
         # Attribute order and boolean spelling are not semantic differences.
         # Require exactly one actual deferred external script, not a string or comment.
-        count=sum(1 for tag in (pages[p.resolve()].scripts if p.resolve() in pages else []) if tag.get('src')=='/'+ga4_asset and 'defer' in tag and 'async' not in tag and tag.get('type','').lower() in {'','text/javascript','application/javascript'})
+        count=sum(1 for tag in (pages[p.resolve()].scripts if p.resolve() in pages else []) if tag.get('src')=='/'+ga4_asset+'?v=13.6' and 'defer' in tag and 'async' not in tag and tag.get('type','').lower() in {'','text/javascript','application/javascript'})
         if count!=1:errors.append(f'{p.relative_to(root)}: expected one locale-appropriate centralized GA4 loader tag, found {count}')
         total=page_source.count('/assets/analytics-ga4-28.js')+page_source.count('/assets/analytics-indonesia-pilot.js')
         if total!=1:errors.append(f'{p.relative_to(root)}: duplicate or missing Analytics entry points')

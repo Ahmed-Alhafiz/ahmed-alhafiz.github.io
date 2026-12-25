@@ -92,4 +92,3 @@ if __name__=='__main__':
     args=parser.parse_args()
     verify()
     if args.base:verify_delta(args.base)
-
