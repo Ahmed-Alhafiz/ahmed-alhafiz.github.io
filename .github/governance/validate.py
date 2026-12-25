@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -162,6 +163,19 @@ if os_path.is_file():
                 errors.append(f"PROJECT_OS.json governance policy does not protect {required_path}")
     except json.JSONDecodeError as exc:
         errors.append(f"PROJECT_OS.json is invalid JSON: {exc}")
+
+# Pin third-party and official actions by immutable commit; local actions
+# remain tied to the checked-out tree. Require an exact full SHA for remote uses.
+for workflow in sorted((ROOT / ".github/workflows").glob("*.y*ml")):
+    for number, line in enumerate(workflow.read_text(encoding="utf-8").splitlines(), 1):
+        m = re.match(r"^\s*(?:-\s*)?uses:\s*([^\s#]+)", line)
+        if not m:
+            continue
+        ref = m.group(1).strip(chr(39) + chr(34))
+        if ref.startswith("./"):
+            continue
+        if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.\-/]+@[0-9a-f]{40}", ref):
+            errors.append(f"{workflow.relative_to(ROOT)}:{number}: remote action must use an immutable full commit SHA")
 
 if errors:
     print("Governance integrity FAILED")
