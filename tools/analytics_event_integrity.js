@@ -171,4 +171,52 @@ assert.deepEqual(events(articleEnv).map((entry) => entry[1]), ['article_to_book'
 clickLink(articleEnv, publisher, {}, true);
 assert.equal(events(articleEnv).length, 1);
 
-console.log('GA4 consent, article routing, and publisher email/phone clicks passed for Arabic, English, and German.');
+// Purchase CTAs: exercise actual marked anchors from all three book pages.
+for (const [lang, prefix] of [['ar', ''], ['en', 'en/'], ['de', 'de/']]) {
+  const route = `${prefix}books/sirou-fi-alard/`;
+  const html = fs.readFileSync(path.join(__dirname, '..', route, 'index.html'), 'utf8');
+  const ordering = [...html.matchAll(/<(aside|section)\b[^>]*\bid="ordering"[^>]*>[\s\S]*?<\/\1>/g)];
+  assert.equal(ordering.length, 1, route);
+  const ctas = [...html.matchAll(/<a\b[^>]*\bdata-publisher-cta="(hero|ordering)"[^>]*>/g)];
+  assert.equal(ctas.length, 2, route);
+  assert.deepEqual(ctas.map(m => m[1]).sort(), ['hero', 'ordering']);
+  for (const [anchor, position] of ctas) {
+    const href = /\bhref="([^"]+)"/.exec(anchor)[1];
+    const url = new URL(href);
+    assert.equal(url.protocol, 'https:');
+    assert.equal(url.hostname, 'house101.ae');
+    assert.ok(url.pathname.startsWith('/product/'));
+    assert.equal(ordering[0][0].includes(anchor), position === 'ordering');
+    const page = `${origin}/${route}`;
+    const marker = { publisherCta: position };
+    const inOrdering = position === 'ordering';
+    const env = harness(page, lang);
+    clickLink(env, href, marker, inOrdering);
+    assert.deepEqual(events(env).map(entry => [entry[1], { ...entry[2] }]), [
+      ['publisher_purchase_click', { book_slug: 'sirou-fi-alard', lang, cta_position: position }]
+    ]);
+    env.resetConsent();
+    clickLink(env, href, marker, inOrdering);
+    assert.equal(events(env).length, 1, 'reset suppresses another purchase event');
+    for (const consent of [null, 'denied']) {
+      const refused = harness(page, lang, consent);
+      clickLink(refused, href, marker, inOrdering);
+      assert.deepEqual(events(refused), []);
+    }
+    const excluded = harness(page, lang);
+    clickLink(excluded, href, {}, inOrdering);
+    clickLink(excluded, href, { publisherCta: 'unknown' }, inOrdering);
+    clickLink(excluded, href, marker, !inOrdering);
+    clickLink(excluded, '#ordering', marker, inOrdering);
+    clickLink(excluded, 'https://www.ahmedalhafiz.com/books/umm-abbas/', marker, inOrdering);
+    clickLink(excluded, 'https://example.test/unrelated', {}, inOrdering);
+    clickLink(excluded, 'mailto:publisher@example.test', marker, false);
+    clickLink(excluded, 'tel:+431234567', marker, false);
+    assert.deepEqual(events(excluded), []);
+    const nonBook = harness(`${origin}/`, lang);
+    clickLink(nonBook, href, marker, inOrdering);
+    assert.deepEqual(events(nonBook), []);
+  }
+}
+
+console.log('GA4 consent, article routing, publisher email/phone, and six purchase CTAs passed for Arabic, English, and German.');
