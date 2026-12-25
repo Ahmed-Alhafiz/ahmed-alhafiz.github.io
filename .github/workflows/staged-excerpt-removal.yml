@@ -18,7 +18,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install HTML parser
-        run: python -m pip install --disable-pip-version-check "beautifulsoup4>=4.12,<5"
+        run: python -m pip install --disable-pip-version-check "beautifulsoup4>=4.12,<5" "pypdf>=5,<7"
       - name: Generate and verify changes only on review branch
         env:
           REF_NAME: ${{ github.ref_name }}
@@ -30,7 +30,7 @@ jobs:
           git merge-base --is-ancestor "5a9ccebcb0b89112f8a412f953dd32984279b4f6" HEAD
           test "$(git diff --name-only 5a9ccebcb0b89112f8a412f953dd32984279b4f6 HEAD | sort)" = "$(printf '%s\n' .github/staging/remove_book_excerpts.py .github/workflows/staged-excerpt-removal.yml | sort)"
           python .github/staging/remove_book_excerpts.py
-          git rm .github/staging/remove_book_excerpts.py .github/workflows/staged-excerpt-removal.yml
+          git rm .github/staging/remove_book_excerpts.py
           git add -A
           git diff --cached --check
           git diff --cached --stat
