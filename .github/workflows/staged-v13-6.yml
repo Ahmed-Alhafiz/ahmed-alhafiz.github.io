@@ -1,0 +1,77 @@
+name: Stage V13.6 security and privacy hardening
+on:
+  push:
+    branches: [review/v13-6-gen-20261225]
+permissions:
+  contents: read
+jobs:
+  generate:
+    permissions:
+      contents: write
+    if: github.repository == 'Ahmed-Alhafiz/ahmed-alhafiz.github.io' && github.ref == 'refs/heads/review/v13-6-gen-20261225'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install HTML parser
+        run: python -m pip install --disable-pip-version-check "beautifulsoup4>=4.12,<5"
+      - name: Generate the exact review candidate
+        env:
+          REF_NAME: ${{ github.ref_name }}
+          EXPECTED_SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          test "$REF_NAME" = "review/v13-6-gen-20261225"
+          test "$(git rev-parse HEAD)" = "$EXPECTED_SHA"
+          test "$(git rev-parse HEAD^)" = "7d8e19b127a7ee381ce7bfa7f3f777ade8dface3"
+          python .github/staging/v13_6_generate.py
+          git rm .github/staging/v13_6_generate.py
+          git add -A
+          git diff --cached --check
+          git diff --cached --stat
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add document security policy and synchronize consent across tabs"
+          git push origin HEAD:refs/heads/review/v13-6-gen-20261225
+          echo "GENERATED_SHA=$(git rev-parse HEAD)"
+  secret-audit:
+    if: github.repository == 'Ahmed-Alhafiz/ahmed-alhafiz.github.io' && github.ref == 'refs/heads/review/v13-6-gen-20261225'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: "7d8e19b127a7ee381ce7bfa7f3f777ade8dface3"
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Scan production tree and history with pinned, redacted Gitleaks
+        shell: bash
+        run: |
+          set -euo pipefail
+          tmp="$(mktemp -d)"
+          trap 'rm -rf "$tmp"' EXIT
+          curl --fail --silent --show-error --location --retry 2 -o "$tmp/gitleaks.tar.gz" "https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz"
+          echo "551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb  $tmp/gitleaks.tar.gz" | sha256sum --check
+          tar -xzf "$tmp/gitleaks.tar.gz" -C "$tmp" gitleaks
+          "$tmp/gitleaks" version
+          mkdir "$tmp/tree"
+          git archive "7d8e19b127a7ee381ce7bfa7f3f777ade8dface3" | tar -xf - -C "$tmp/tree"
+          "$tmp/gitleaks" dir "$tmp/tree" --redact=100 --report-format json --report-path "$tmp/tree.json" --exit-code 0 --no-banner --log-level error >"$tmp/tree.log" 2>&1 || { echo "Gitleaks tree scanner failed; no clean result claimed"; exit 1; }
+          "$tmp/gitleaks" git . --log-opts="7d8e19b127a7ee381ce7bfa7f3f777ade8dface3" --redact=100 --report-format json --report-path "$tmp/history.json" --exit-code 0 --no-banner --log-level error >"$tmp/history.log" 2>&1 || { echo "Gitleaks history scanner failed; no clean result claimed"; exit 1; }
+          TMP_SCAN="$tmp" python - <<'PY'
+          import json,os,collections
+          from pathlib import Path
+          p=Path(os.environ['TMP_SCAN'])
+          for name in ('tree','history'):
+              rows=json.loads((p/(name+'.json')).read_text()) or []
+              counts=collections.Counter(r.get('RuleID','unknown') for r in rows)
+              pairs=sorted({(r.get('RuleID','unknown'),r.get('File','').replace(str(p/'tree')+'/', '')) for r in rows})
+              # No secret, match text, line contents, or credentials in logs or artifacts.
+              print('SECRET_SCAN_SUMMARY',json.dumps({'scope':name,'scanner':'gitleaks 8.30.1','matches':len(rows),'rules':dict(counts),'distinct_rule_paths':len(pairs),'rule_paths':pairs[:30]}),flush=True)
+          PY
