@@ -1,0 +1,74 @@
+name: Read-only manuscript attribution audit
+on:
+  push:
+    branches: [audit/manuscript-attribution-20261225]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - run: python -m pip install --disable-pip-version-check 'beautifulsoup4>=4.12,<5' 'pypdf>=5,<7'
+      - name: Identify direct attributed quotations without printing their text
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import html,json,pathlib,re,unicodedata,xml.etree.ElementTree as ET
+          from bs4 import BeautifulSoup
+          from pypdf import PdfReader
+          root=pathlib.Path('.')
+          origin='https://ahmedalhafiz.com/'
+          paths=[root/u.text.removeprefix(origin)/'index.html' for u in ET.parse('sitemap.xml').getroot().findall('.//{*}loc')]
+          paths=[p for p in paths if '/articles/' in '/'+p.as_posix() or '/guides/' in '/'+p.as_posix()]
+          quote=re.compile(r'«([^»]{2,350})»|“([^”]{2,350})”|„([^“]{2,350})“|&quot;(.{2,350}?)&quot;')
+          marker=re.compile(r'الرواية|الفصل|روايتي|الراوي|مريم|رنا|الكتاب|من كتابي|the novel|in the book|the narrator|chapter|Maryam|Mariam|Rana|Roman|Kapitel|Erzähler|novel|bab|tokoh|buku',re.I)
+          attrib=re.compile(r'تكتب|كتب[ت]?|يقول|تقول|قال[ت]?|عبارة|رسالة|اقتباس|نصّ|نص الرواية|تردّ|يجيب|تجيب|يصف|يقرأ|writes?|wrote|says?|said|reads?|quote|quotation|replies?|tells?|schreibt|sagt|Zitat|lautet|menulis|berkata|kutipan|ucap',re.I)
+          titles=re.compile(r'أم عباس|كتاب الكتب|سيروا في الأرض|جهيمان|Umm Abbas|Kitab al.Kutub|Siru fi al.Ard|Juhayman|Dschuhaiman|Juhaiman',re.I)
+          def norm(s):
+              s=unicodedata.normalize('NFKC',html.unescape(s))
+              s=''.join(c for c in s if unicodedata.category(c)!='Mn').casefold()
+              return ' '.join(re.findall(r'[^\W_]+',s))
+          known=[]
+          suspected=[]
+          for p in paths:
+              if not p.is_file():continue
+              soup=BeautifulSoup(p.read_text(encoding='utf-8'),'html.parser')
+              main=soup.main
+              if not main:continue
+              matches=[]
+              for n in main.select('p,li,h2,h3,blockquote,figcaption'):
+                  t=n.get_text(' ',strip=True)
+                  for m in quote.finditer(t):
+                      val=next(g for g in m.groups() if g is not None)
+                      if titles.search(val) or len(norm(val).split())<3:continue
+                      prefix=t[max(0,m.start()-160):m.start()]
+                      context=t[max(0,m.start()-200):m.end()+100]
+                      if marker.search(context) and attrib.search(prefix):
+                          matches.append((n.get('id') or n.find_parent(id=True).get('id') if n.find_parent(id=True) else n.name, len(norm(val).split())))
+                      if p.as_posix()=='articles/found-talisman-paper-what-to-do/index.html' and re.search(r'تكتب\s+رنا\s+لمريم',prefix) and not titles.search(val):
+                          known.append(norm(val))
+              if matches:suspected.append({'path':p.as_posix(),'candidate_count':len(matches)})
+          known=list(set(known))
+          assert known, 'explicitly attributed example not detected'
+          files=[]
+          scanned=0
+          for p in root.rglob('*'):
+              if not p.is_file() or any(x in ('.git','.github','tools','audit-reports','node_modules') for x in p.parts):continue
+              if p.suffix.lower() not in ('.html','.json','.js','.xml','.txt','.md','.pdf'):continue
+              try:
+                  if p.suffix.lower()=='.pdf':
+                      t=' '.join(page.extract_text() or '' for page in PdfReader(p).pages)
+                  else:
+                      t=p.read_text(encoding='utf-8')
+                      if p.suffix.lower() in ('.html','.xml'):t=BeautifulSoup(t,'html.parser').get_text(' ',strip=True)
+                      else:t=re.sub(r'\\u([0-9a-fA-F]{4})',lambda m:chr(int(m[1],16)),t)
+              except (UnicodeError,ValueError):continue
+              scanned+=1
+              x=' '+norm(t)+' '
+              if any(' '+k+' ' in x for k in known):files.append(p.as_posix())
+          print('ATTRIBUTION_AUDIT',json.dumps({'reading_pages':sum(p.is_file() for p in paths),'candidate_pages':len(suspected),'candidates':suspected,'confirmed_attribution_examples':len(known),'files_with_example':sorted(files),'files_scanned':scanned},ensure_ascii=False),flush=True)
+          PY
