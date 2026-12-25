@@ -3,12 +3,12 @@
   "project": "ahmed-alhafiz.github.io",
   "source_of_truth": "GitHub",
   "branch": "main",
-  "head_sha": "7d8e19b127a7ee381ce7bfa7f3f777ade8dface3",
-  "head_sha_semantics": "Last independently verified production V13.5; V13.6 candidate is a separate review branch.",
-  "status": "v13_5_live_verified_v13_6_security_candidate",
+  "head_sha": "04075ebe8ccdee16b77a085e035472f9ceacbe3e",
+  "head_sha_semantics": "Last independently verified production code revision (not subsequent documentation-only commits).",
+  "status": "v13_6_and_medium_cleanup_live_verified",
   "updated_at": "2026-12-25",
-  "current_task": "Document CSP and consent synchronization; verify with protected release gates.",
-  "next_action": "Inspect secret-scan summary and run all candidate gates before merge. Reauthorize Google privately and inspect authenticated AdSense reason.",
+  "current_task": "Production verification complete; follow-up manuscript attribution review and account-dependent SEO/AdSense diagnosis.",
+  "next_action": "Review flagged editorial quotations across languages and derived search assets before any approved article body edits. Reauthorize Google privately and read exact AdSense dashboard reason. Review host security header options without changing DNS automatically.",
   "latest_site_audit_checkpoint": {
     "verified_at": "2026-10-03T20:54:44+02:00",
     "pull_request": 148,
@@ -127,53 +127,64 @@
     "owner_authorized": true
   },
   "last_verified": {
-    "code_sha": "7d8e19b127a7ee381ce7bfa7f3f777ade8dface3",
-    "pr": 310,
+    "code_sha": "04075ebe8ccdee16b77a085e035472f9ceacbe3e",
+    "pr": 312,
     "checks": {
-      "premerge": "6/6 completed successfully",
+      "premerge": "6 applicable required checks passed",
       "policy": {
         "status": "success",
-        "run": 51806602879
+        "run": 51812137962
       },
       "postmerge": {
         "status": "success",
         "runs": [
-          51806680001,
-          51806679986,
-          51806679989,
-          51806680004,
-          51806678689
+          51812203669,
+          51812203597,
+          51812203561,
+          51812203664,
+          51812202064
         ]
       },
       "live_audit": {
         "status": "success",
-        "run": 51806859441,
+        "run": 51812822416,
         "routes": 307,
         "http200": 307,
         "byte_equal": 307,
-        "internal_probes_404": 10,
-        "browser_passed": 16,
-        "browser_total": 16
+        "csp_present": 307,
+        "known_medium_links": 0,
+        "internal_probes_404": 3
       }
     },
     "evidence": {
-      "browser_release_tests": 702,
-      "protected_reading_pages": 264,
       "public_sitemap_urls": 307,
-      "public_artifact_files_byte_equal": 830,
-      "technical_warnings": 22
+      "verified_auxiliary": [
+        "robots.txt",
+        "ads.txt",
+        "sitemap.xml"
+      ],
+      "host_security_headers_missing": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-content-type-options",
+        "x-frame-options",
+        "referrer-policy",
+        "permissions-policy"
+      ]
     }
   },
   "unverified": [
     "Full independent specialized vulnerability scan and repository admin security settings.",
     "Actual physical-device Safari/field Core Web Vitals, Google indexed count and traffic after the latest finalized private report.",
-    "Complete disappearance of previously published copies from Git history, search-engine caches and external archives."
+    "Complete disappearance of previously published copies from Git history, search-engine caches and external archives.",
+    "Complete absence of verbatim manuscript quotations within approved literary research articles and translated or derived assets; the existing fingerprint gate covers only previously removed standalone excerpts."
   ],
   "blockers": [
     "Direct Search Console connector subscription ended; existing private reporting script requires reauthorization.",
     "AdSense exact rejection reason requires authenticated dashboard.",
     "GitHub Pages does not offer general custom HTTP response-header configuration; DNS/proxy/hosting change would require separate planning and authorization.",
-    "The source repository is public; Pages exclusion does not hide the source or historical commits."
+    "The source repository is public; Pages exclusion does not hide the source or historical commits.",
+    "Full manuscript text was not located in the accessible project/library search; exact exhaustive attribution requires manuscript reference or deliberate manual editorial review."
   ],
   "monitoring_runbook": [
     "Wait for new Google crawl data; do not repeat sitemap or indexing submissions without a new reason.",
@@ -1161,7 +1172,7 @@
   },
   "v13_6_checkpoint": {
     "base": "7d8e19b127a7ee381ce7bfa7f3f777ade8dface3",
-    "status": "candidate_pending",
+    "status": "merged",
     "scope": "Early CSP and explicit referrer policy on canonical pages plus 404; synchronize cross-tab consent; local and simulated browser tests; no edits to article bodies, original images, CSS, publisher links, SEO metadata, or GA4 configuration.",
     "csp_limitations": [
       "HTML meta policy cannot set frame-ancestors or HSTS, nosniff, Permissions-Policy response headers.",
@@ -1187,6 +1198,41 @@
       "locales": 4,
       "real_network_requests": 0,
       "status": "passed"
-    }
+    },
+    "pr": 311,
+    "merge_sha": "359bf25cff2b33da10268b1bdb52e14812c04aee",
+    "browser_tests": {
+      "passed": 708,
+      "total": 708
+    },
+    "postmerge_runs": [
+      51809707471,
+      51809707552,
+      51809707444,
+      51809707529,
+      51809707515,
+      51809707465
+    ]
+  },
+  "medium_link_cleanup_checkpoint": {
+    "pr": 312,
+    "merge_sha": "04075ebe8ccdee16b77a085e035472f9ceacbe3e",
+    "status": "deployed_live_verified",
+    "scope": "Four duplicate legacy promotional links removed from Arabic Sirou detail page; original internal article links retained. Regression guard covers promotional links on author/catalogue surfaces and shared chrome; third-party research citations preserved."
+  },
+  "manuscript_attribution_audit": {
+    "run": 51813342896,
+    "scope": "Read-only heuristic scan; no manuscript wording logged or committed by the audit.",
+    "reading_routes": 278,
+    "candidate_pages": 49,
+    "confirmed_example_occurrences": [
+      "articles/found-talisman-paper-what-to-do/index.html",
+      "id/articles/menemukan-kertas-rajah/index.html",
+      "search-ar.json",
+      "search-id.json"
+    ],
+    "text_assets_scanned": 377,
+    "manual_review": "Additional direct attributed literary quotations confirmed in several approved Umm Abbas readings and translations. Candidate list includes possible non-manuscript references. Full manuscript comparison unavailable; no article bodies modified in this checkpoint.",
+    "next": "Precisely separate verbatim literary passages and translated equivalents from titles, independent literary commentary, scholarly and religious citations. Prepare narrow author-directed editorial changes with derivative-index and baseline tests; preserve publication records and history."
   }
 }
