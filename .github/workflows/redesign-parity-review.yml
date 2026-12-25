@@ -6,7 +6,7 @@ permissions:
   contents: read
 jobs:
   compare:
-    if: startsWith(github.head_ref, 'review/v13-rc2-') || startsWith(github.head_ref, 'review/v13-1-')
+    if: startsWith(github.head_ref, 'review/v13-rc2-') || startsWith(github.head_ref, 'review/v13-1-') || startsWith(github.head_ref, 'review/v13-2-')
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -19,7 +19,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install HTML parser
-        run: python -m pip install --disable-pip-version-check "beautifulsoup4>=4.12,<5"
+        run: python -m pip install --disable-pip-version-check "beautifulsoup4>=4.12,<5" "pypdf>=5,<7"
       - name: Compare original and candidate without modifying source
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}

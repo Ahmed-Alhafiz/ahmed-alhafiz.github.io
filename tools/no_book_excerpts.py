@@ -83,8 +83,8 @@ def verify(root=ROOT, scan_history_documents=True):
             else:
                 try:
                     from pypdf import PdfReader
-                except ImportError:
-                    continue
+                except ImportError as exc:
+                    raise RuntimeError("PDF text audit requires pdftotext or pypdf") from exc
                 raw='\n'.join(page.extract_text() or '' for page in PdfReader(path).pages)
             pdfs+=1
             if len(words(raw))<30:

@@ -104,6 +104,7 @@ def geometry(route):
     actual=dict(info['langs'])
     assert all(actual.get(k)==v for k,v in info['alts']),info
     if all_('main.reader'):
+        assert js("""return [...document.querySelectorAll('main .closing > a.cta')].every(e=>{const r=e.getBoundingClientRect(),s=getComputedStyle(e);return !r.width||!r.height||(r.width>=44&&r.height>=44&&r.left>=-1&&r.right<=innerWidth+1&&parseFloat(s.borderRadius)>=7)})"""),route
         show('contents','main .readbar [data-open=contents]')
         dims=js('''const d=document.querySelector('#contents');const b=d.getBoundingClientRect();const links=[...d.querySelectorAll('a.jump')];return {n:links.length,width:d.clientWidth,scroll:d.scrollWidth,outside:links.filter(a=>{const r=a.getBoundingClientRect();return r.left<b.left-1||r.right>b.right+1}).length,missing:links.filter(a=>{try{return !document.getElementById(decodeURIComponent(a.hash.slice(1)))}catch{return true}}).map(a=>a.hash)}''')
         assert dims['n']>0 and dims['scroll']<=dims['width']+1 and not dims['outside'] and not dims['missing'],(route,dims)
@@ -239,6 +240,7 @@ def home_novel_link(route):
     target=urlsplit(a.get_attribute('href')).path
     expected=(route if route in ('/en/','/de/') else '/')+'books/kitab-al-kutub/'
     assert target==expected and a.is_displayed(),(route,target,expected)
+    assert js("return parseFloat(getComputedStyle(arguments[0]).borderRadius)>=7",a),route
     assert js('''const r=arguments[0].getBoundingClientRect();return r.width>0&&r.height>=43&&r.left>=-1&&r.right<=innerWidth+1''',a),route
     if route=='/id/':
         assert 'Dalam bahasa Arab' in a.text and a.get_attribute('hreflang')=='ar'
@@ -262,6 +264,10 @@ def book_synopsis(route):
     links=all_('main .bookacts a[href]')
     assert links,route
     assert js("""return [...document.querySelectorAll('main .bookacts a')].every(e=>{const r=e.getBoundingClientRect(),s=getComputedStyle(e);return r.width>=44&&r.height>=44&&r.left>=-1&&r.right<=innerWidth+1&&parseFloat(s.borderRadius)>=7})"""),route
+    if route=='/books/umm-abbas/' and js('return innerWidth') in (390,1440):
+        js('arguments[0].scrollIntoView({block:"center",behavior:"instant"})',links[0])
+        js('return document.fonts.ready')
+        driver.save_screenshot(str(OUT/f'v13-2-book-actions-{js("return innerWidth")}.png'))
     action=next(e for e in links if urlsplit(e.get_attribute('href')).fragment in ('ordering','research'))
     fragment=urlsplit(action.get_attribute('href')).fragment
     click(action)

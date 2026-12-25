@@ -3,8 +3,8 @@
   "project": "ahmed-alhafiz.github.io",
   "source_of_truth": "GitHub",
   "branch": "review/v13-2-20261225",
-  "head_sha": "5a9ccebcb0b89112f8a412f953dd32984279b4f6",
-  "head_sha_semantics": "Published V13.1 baseline; V13.2 candidate requires fresh release gates.",
+  "head_sha": "a494f21e17aeebc5812373c3da74c7901c67935a",
+  "head_sha_semantics": "Generated candidate checkpoint; final verification/cleanup descendant must pass protected gates.",
   "status": "v13_2_candidate_verification_pending",
   "updated_at": "2026-12-25",
   "current_task": "Remove all manuscript excerpt surfaces and refine buttons.",
@@ -1111,6 +1111,15 @@
       "live deployment verification",
       "known excerpt fingerprint sweep",
       "external caches and historical Git history not erased"
-    ]
+    ],
+    "generation_evidence": {
+      "run": 51782650082,
+      "html_pages": 309,
+      "text_files": 538,
+      "pdf_files": 11,
+      "fingerprints": 9,
+      "known_matches": 0,
+      "generated_sha": "a494f21e17aeebc5812373c3da74c7901c67935a"
+    }
   }
 }
