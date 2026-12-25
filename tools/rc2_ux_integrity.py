@@ -78,7 +78,7 @@ def main():
             f=s.footer;check({base+'/about/',base+'/privacy/','#top'}<=links(f),rel+' static footer destinations')
             check(f.select_one('small') and f.select_one('small').get_text(strip=True),rel+' footer identity missing')
             check(f.select_one('[data-open=settings]') is not None and not f.select('[data-open=languages], .langs, [hreflang]'),rel+' footer controls drift')
-            check(len(s.select('script[src="/a/main.js"][defer]'))==1,rel+' footer controller missing')
+            check(len(s.select('script[src="/a/main.js?v=13.4"][defer]'))==1,rel+' footer controller missing or stale')
             check('https://github.com/Ahmed-Alhafiz' not in raw,rel+' GitHub public identity')
             check(not s.select('.identity-links,.shell.nav-wrap,.skip-link'),rel+' legacy layout')
             for block in s.select('script[type="application/ld+json"]'):json.loads(block.get_text())
@@ -109,8 +109,8 @@ def main():
                 check(not b.select('[data-open=passage],dialog#passage,.bookinfo figure'),route+' manuscript excerpt remains')
                 check(b.select_one('.bookacts a[href]') is not None,route+' book action missing')
         except (AssertionError,AttributeError,ValueError) as e:errors.append(str(e))
-    check(cards>=44,'book card count incomplete')
     if errors:raise SystemExit('\n'.join(errors))
+    check(cards>=44,'book card count incomplete')
     print(f'RC2 static UX passed: {len(pages)} localized public surfaces, {cards} original-artwork responsive cards, 12 cover/detail pages, 4 static contact fallbacks. Dynamic footer and geometry verified in browser gate.')
 
 if __name__=='__main__':main()
