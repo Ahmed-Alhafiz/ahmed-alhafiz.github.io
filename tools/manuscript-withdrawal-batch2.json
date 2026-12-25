@@ -506,19 +506,347 @@
   "search": {
     "search-ar.json": {
       "blob": "a0027d1b17483f832bdc1225c4c03405c356b091",
-      "routes": []
+      "routes": [
+        {
+          "route": "/articles/cyberbullying-university-rumor-stigma/",
+          "expected": [
+            {
+              "id": "line-v13-16",
+              "text": "لذلك لا تكمن المشكلة في أن الطلاب يسمّون مريم باسم مستعار فقط. المشكلة أن الكلمة تبدأ في منافسة شهادتها عن نفسها. هي تصرّح بأنها لا تعرف ما حدث، فيحوّل بعض من حولها نقص المعرفة إلى مادة للضحك أو إلى يقين بأنها تكذب أو أنها مصابة بشيء محدد. كل مرة يُستعمل فيها اللقب بدل اسمها تُختصر مريم في حادثة لم يُعرف تفسيرها. وتزداد الخسارة عندما يخاف الإنسان من أن طلب المساعدة سيمنح اللقب سلطة أكبر عليه."
+            }
+          ]
+        },
+        {
+          "route": "/articles/evil-eye-envy-signs/",
+          "expected": [
+            {
+              "id": "line-v13-21",
+              "text": "وعندما تسخر مريم، يقول الرجل إن الذي فيها يحب الضحك. فيربط الأب سخريتها بخوفها. الجملتان تتناولان السلوك نفسه، لكنهما تمنحانه معنيين مختلفين: يراه الأب استجابةً لخوفها، وينسبه الآخر إلى ما يزعم وجوده فيها."
+            }
+          ]
+        },
+        {
+          "route": "/articles/fear-physical-symptoms-umm-abbas/",
+          "expected": [
+            {
+              "id": "line-v13-24",
+              "text": "وفي المشهد نفسه تعترض مريم على تحوّل معاناتها إلى صراع بين الطبيب والشيخ. ليس موقفها اعتراضًا على الطب ولا على الدين؛ بل اعتراض على أن يغيب صوت صاحبة الجسد عندما يتسابق الآخرون لامتلاك معنى ما حدث له. يستطيع الأب أن يقترح تقييمًا طبيًا، وتستطيع الأم أن تعبّر عن خوفها الديني، لكن لا يملك أي منهما من مجرد تعداد الأعراض دليلًا كاملًا على تفسيره. [5]"
+            }
+          ]
+        },
+        {
+          "route": "/articles/hearing-voices-in-head/",
+          "expected": [
+            {
+              "id": "line-v13-50",
+              "text": "يأتي الهامش في ص184–185 بعد مشهد النوبة والأصوات. يطرح احتمالات تتعلق بالنوبات والتفكك والهلاوس والأفكار الاقتحامية، ويبيّن أن المشهد بمفرده لا يقدّم دليلًا كافيًا على المسّ. ثم يعود إلى سؤال روائي عن الصوت الذي يعرف موضع ألم مريم."
+            }
+          ]
+        },
+        {
+          "route": "/articles/umm-abbas-family-fear/",
+          "expected": [
+            {
+              "id": "line-v13-21",
+              "text": "في المقابل، يضع الشيخ أحمد حدودًا للممارسة، ويحفظ الاستمرار مع الطبيب. يؤكد في ص194 ضرورة استمرار هذه الرعاية. ليست أهمية هذه الإشارة أنها تحسم ما يحدث لمريم، بل أنها تمنع السؤال الديني من ابتلاع مسؤولية الرعاية."
+            },
+            {
+              "id": "line-v13-22",
+              "text": "وفي ص200 يعيد ترتيب الاهتمام بأن يقدّم رعاية مريم على حسم سبب ما يحدث لها. قد تستمر الحيرة في السبب، لكن الحيرة لا تجعل إنسانيتها معلقة. تستطيع الرواية بذلك نقد الاستغلال الذي يتلبس بالدين، وإظهار موقف ديني يحمي الحدود في الوقت نفسه."
+            }
+          ]
+        }
+      ],
+      "patches": [
+        [
+          1243687,
+          1244048,
+          "[\"line-v13-24\",\"وفي المشهد نفسه تعترض مريم على تحوّل معاناتها إلى صراع بين الطبيب والشيخ. ليس موقفها اعتراضًا على الطب ولا على الدين؛ بل اعتراض على أن يغيب صوت صاحبة الجسد عندما يتسابق الآخرون لامتلاك معنى ما حدث له. يستطيع الأب أن يقترح تقييمًا طبيًا، وتستطيع الأم أن تعبّر عن خوفها الديني، لكن لا يملك أي منهما من مجرد تعداد الأعراض دليلًا كاملًا على تفسيره. [5]\"]"
+        ],
+        [
+          1324235,
+          1324474,
+          "[\"line-v13-50\",\"يأتي الهامش في ص184–185 بعد مشهد النوبة والأصوات. يطرح احتمالات تتعلق بالنوبات والتفكك والهلاوس والأفكار الاقتحامية، ويبيّن أن المشهد بمفرده لا يقدّم دليلًا كافيًا على المسّ. ثم يعود إلى سؤال روائي عن الصوت الذي يعرف موضع ألم مريم.\"]"
+        ],
+        [
+          1385610,
+          1385842,
+          "[\"line-v13-21\",\"وعندما تسخر مريم، يقول الرجل إن الذي فيها يحب الضحك. فيربط الأب سخريتها بخوفها. الجملتان تتناولان السلوك نفسه، لكنهما تمنحانه معنيين مختلفين: يراه الأب استجابةً لخوفها، وينسبه الآخر إلى ما يزعم وجوده فيها.\"]"
+        ],
+        [
+          1468037,
+          1468439,
+          "[\"line-v13-16\",\"لذلك لا تكمن المشكلة في أن الطلاب يسمّون مريم باسم مستعار فقط. المشكلة أن الكلمة تبدأ في منافسة شهادتها عن نفسها. هي تصرّح بأنها لا تعرف ما حدث، فيحوّل بعض من حولها نقص المعرفة إلى مادة للضحك أو إلى يقين بأنها تكذب أو أنها مصابة بشيء محدد. كل مرة يُستعمل فيها اللقب بدل اسمها تُختصر مريم في حادثة لم يُعرف تفسيرها. وتزداد الخسارة عندما يخاف الإنسان من أن طلب المساعدة سيمنح اللقب سلطة أكبر عليه.\"]"
+        ],
+        [
+          1490684,
+          1490910,
+          "[\"line-v13-21\",\"في المقابل، يضع الشيخ أحمد حدودًا للممارسة، ويحفظ الاستمرار مع الطبيب. يؤكد في ص194 ضرورة استمرار هذه الرعاية. ليست أهمية هذه الإشارة أنها تحسم ما يحدث لمريم، بل أنها تمنع السؤال الديني من ابتلاع مسؤولية الرعاية.\"]"
+        ],
+        [
+          1490911,
+          1491158,
+          "[\"line-v13-22\",\"وفي ص200 يعيد ترتيب الاهتمام بأن يقدّم رعاية مريم على حسم سبب ما يحدث لها. قد تستمر الحيرة في السبب، لكن الحيرة لا تجعل إنسانيتها معلقة. تستطيع الرواية بذلك نقد الاستغلال الذي يتلبس بالدين، وإظهار موقف ديني يحمي الحدود في الوقت نفسه.\"]"
+        ]
+      ]
     },
     "search-en.json": {
       "blob": "88b9c124b5c6e1e25740575a4d985bf71401afb9",
-      "routes": []
+      "routes": [
+        {
+          "route": "/en/articles/cyberbullying-university-rumor-stigma/",
+          "expected": [
+            {
+              "id": "line-v13-16",
+              "text": "The problem is not merely that students give Maryam a nickname. The word begins to compete with her own account. She explains that she does not know what happened, and some turn that gap into a joke or certainty that she is lying or has a particular condition. Each use of the nickname instead of her name reduces her to an unexplained incident. The loss grows if seeking help seems likely to give the label more power."
+            }
+          ]
+        },
+        {
+          "route": "/en/articles/evil-eye-envy-signs/",
+          "expected": [
+            {
+              "id": "line-v13-21",
+              "text": "When Maryam mocks him, the man says that what is inside her likes to laugh. The father attributes her mockery to fear. Both statements address the same behaviour but give it different meanings: the father sees a response to her fear; the other man attributes it to what he claims is inside her."
+            }
+          ]
+        },
+        {
+          "route": "/en/articles/fear-physical-symptoms-umm-abbas/",
+          "expected": [
+            {
+              "id": "line-v13-24",
+              "text": "In the same scene, Maryam objects to her suffering becoming a dispute between the doctor and the sheikh. Her position is not a rejection of medicine or religion; it is a rejection of the person whose body is being discussed disappearing from the conversation while others compete to own the meaning of what happened to her. Her father can propose medical assessment, and her mother can express religious fear, but neither one gains complete proof for an interpretation merely by listing symptoms. [5]"
+            }
+          ]
+        },
+        {
+          "route": "/en/articles/hearing-voices-in-head/",
+          "expected": [
+            {
+              "id": "line-v13-50",
+              "text": "The dark margin on pages 184–185 comes after the scene of the episode and the voices. It raises possibilities involving seizures, dissociation, hallucinations and intrusive thoughts, while stressing that the scene itself cannot establish possession. It then returns to a literary question about a voice that knows where Maryam hurts."
+            }
+          ]
+        },
+        {
+          "route": "/en/articles/umm-abbas-family-fear/",
+          "expected": [
+            {
+              "id": "line-v13-21",
+              "text": "Sheikh Ahmad, by contrast, sets limits on the practice and insists that care with the doctor continue. On manuscript page 194, he reiterates the need for continued medical care. This stance matters not because it settles what is happening to Maryam, but because it prevents the religious question from swallowing the duty of care."
+            },
+            {
+              "id": "line-v13-22",
+              "text": "On page 200, he puts Maryam’s welfare ahead of settling the question of its cause. He resets the order of concern. The cause may remain uncertain; Maryam’s humanity does not. The novel can therefore criticise exploitation dressed in religious language while showing a religious stance that protects boundaries."
+            }
+          ]
+        }
+      ],
+      "patches": [
+        [
+          592207,
+          592721,
+          "[\"line-v13-24\",\"In the same scene, Maryam objects to her suffering becoming a dispute between the doctor and the sheikh. Her position is not a rejection of medicine or religion; it is a rejection of the person whose body is being discussed disappearing from the conversation while others compete to own the meaning of what happened to her. Her father can propose medical assessment, and her mother can express religious fear, but neither one gains complete proof for an interpretation merely by listing symptoms. [5]\"]"
+        ],
+        [
+          707527,
+          707886,
+          "[\"line-v13-50\",\"The dark margin on pages 184–185 comes after the scene of the episode and the voices. It raises possibilities involving seizures, dissociation, hallucinations and intrusive thoughts, while stressing that the scene itself cannot establish possession. It then returns to a literary question about a voice that knows where Maryam hurts.\"]"
+        ],
+        [
+          793804,
+          794135,
+          "[\"line-v13-21\",\"When Maryam mocks him, the man says that what is inside her likes to laugh. The father attributes her mockery to fear. Both statements address the same behaviour but give it different meanings: the father sees a response to her fear; the other man attributes it to what he claims is inside her.\"]"
+        ],
+        [
+          910211,
+          910623,
+          "[\"line-v13-16\",\"The problem is not merely that students give Maryam a nickname. The word begins to compete with her own account. She explains that she does not know what happened, and some turn that gap into a joke or certainty that she is lying or has a particular condition. Each use of the nickname instead of her name reduces her to an unexplained incident. The loss grows if seeking help seems likely to give the label more power.\"]"
+        ],
+        [
+          940922,
+          941296,
+          "[\"line-v13-21\",\"Sheikh Ahmad, by contrast, sets limits on the practice and insists that care with the doctor continue. On manuscript page 194, he reiterates the need for continued medical care. This stance matters not because it settles what is happening to Maryam, but because it prevents the religious question from swallowing the duty of care.\"]"
+        ],
+        [
+          941297,
+          941650,
+          "[\"line-v13-22\",\"On page 200, he puts Maryam’s welfare ahead of settling the question of its cause. He resets the order of concern. The cause may remain uncertain; Maryam’s humanity does not. The novel can therefore criticise exploitation dressed in religious language while showing a religious stance that protects boundaries.\"]"
+        ]
+      ]
     },
     "search-de.json": {
       "blob": "ae7d187f1ae65d5908f6b8666277004b6ca14bd6",
-      "routes": []
+      "routes": [
+        {
+          "route": "/de/articles/cyberbullying-university-rumor-stigma/",
+          "expected": [
+            {
+              "id": "line-v13-18",
+              "text": "Das Problem liegt also nicht nur darin, dass Mariam einen Spitznamen bekommt. Das Etikett beginnt, mit ihrer eigenen Aussage zu konkurrieren. Sie erklärt, dass sie nicht weiß, was geschehen ist. Andere machen aus diesem Nichtwissen einen Witz oder halten es für den Beweis, dass sie lügt oder dass mit ihr eindeutig etwas Bestimmtes nicht stimmt. Jedes Mal, wenn der Spitzname ihren Namen verdrängt, wird Mariam auf einen Vorfall reduziert, dessen Erklärung niemand kennt. Der Verlust wiegt umso schwerer, wenn sie fürchtet, dass die Suche nach Hilfe dem Etikett noch mehr Macht verleiht."
+            }
+          ]
+        },
+        {
+          "route": "/de/articles/evil-eye-envy-signs/",
+          "expected": [
+            {
+              "id": "line-v13-22",
+              "text": "Als Maryam sich darüber lustig macht, sagt der Mann, das, was in ihr sei, lache gern. Der Vater führt ihren Spott auf ihre Angst zurück. Beide reden über dasselbe Lachen. Der Vater hört darin ihre Angst; für den anderen ist es eine Bestätigung dessen, was er bereits in ihr zu finden meint."
+            }
+          ]
+        },
+        {
+          "route": "/de/articles/fear-physical-symptoms-umm-abbas/",
+          "expected": [
+            {
+              "id": "line-v13-27",
+              "text": "In derselben Szene wehrt sich Maryam dagegen, dass ihr Leiden zum Streit zwischen Arzt und Scheich wird. Sie wendet sich damit weder gegen die Medizin noch gegen die Religion. Ihr Einwand ist, dass die Stimme der Person, deren Körper betroffen ist, untergeht, wenn andere um die Bedeutung des Geschehenen ringen. Der Vater kann eine ärztliche Abklärung vorschlagen und die Mutter ihre religiös geprägte Sorge aussprechen. Allein eine Aufzählung von Beschwerden gibt keinem von beiden einen vollständigen Beleg für die eigene Deutung. 5"
+            }
+          ]
+        },
+        {
+          "route": "/de/articles/hearing-voices-in-head/",
+          "expected": [
+            {
+              "id": "line-v13-54",
+              "text": "Die Randnotiz auf S. 184–185 folgt auf die Szene mit dem Anfall und den Stimmen. Sie erwägt Anfälle, Dissoziation, Halluzinationen und aufdringliche Gedanken und macht deutlich, dass die Szene für sich genommen keine Besessenheit belegt. Danach kehrt sie zur Frage zurück, woher die Stimme weiß, was Maryam schmerzt."
+            }
+          ]
+        },
+        {
+          "route": "/de/articles/umm-abbas-family-fear/",
+          "expected": [
+            {
+              "id": "line-v13-21",
+              "text": "Scheich Ahmad dagegen setzt der Praxis Grenzen und beharrt darauf, dass die Betreuung durch den Arzt weitergeht. Auf Manuskriptseite 194 unterstreicht er, dass die medizinische Betreuung fortgesetzt werden muss. Diese Haltung entscheidet nicht, was mit Maryam geschieht. Er verhindert, dass die religiöse Frage die Pflicht zur Fürsorge verdrängt."
+            },
+            {
+              "id": "line-v13-22",
+              "text": "Auf Seite 200 stellt er Maryams Wohlergehen über die Frage nach der Ursache. Damit ordnet er die Sorge neu. Die Ursache mag unklar bleiben; Maryams Menschlichkeit steht nicht zur Disposition. So kann der Roman Ausbeutung unter religiösem Vorzeichen kritisieren und zugleich eine religiöse Haltung zeigen, die Grenzen schützt."
+            }
+          ]
+        }
+      ],
+      "patches": [
+        [
+          585632,
+          586183,
+          "[\"line-v13-27\",\"In derselben Szene wehrt sich Maryam dagegen, dass ihr Leiden zum Streit zwischen Arzt und Scheich wird. Sie wendet sich damit weder gegen die Medizin noch gegen die Religion. Ihr Einwand ist, dass die Stimme der Person, deren Körper betroffen ist, untergeht, wenn andere um die Bedeutung des Geschehenen ringen. Der Vater kann eine ärztliche Abklärung vorschlagen und die Mutter ihre religiös geprägte Sorge aussprechen. Allein eine Aufzählung von Beschwerden gibt keinem von beiden einen vollständigen Beleg für die eigene Deutung. 5\"]"
+        ],
+        [
+          721698,
+          722041,
+          "[\"line-v13-54\",\"Die Randnotiz auf S. 184–185 folgt auf die Szene mit dem Anfall und den Stimmen. Sie erwägt Anfälle, Dissoziation, Halluzinationen und aufdringliche Gedanken und macht deutlich, dass die Szene für sich genommen keine Besessenheit belegt. Danach kehrt sie zur Frage zurück, woher die Stimme weiß, was Maryam schmerzt.\"]"
+        ],
+        [
+          821025,
+          821338,
+          "[\"line-v13-22\",\"Als Maryam sich darüber lustig macht, sagt der Mann, das, was in ihr sei, lache gern. Der Vater führt ihren Spott auf ihre Angst zurück. Beide reden über dasselbe Lachen. Der Vater hört darin ihre Angst; für den anderen ist es eine Bestätigung dessen, was er bereits in ihr zu finden meint.\"]"
+        ],
+        [
+          961885,
+          962468,
+          "[\"line-v13-18\",\"Das Problem liegt also nicht nur darin, dass Mariam einen Spitznamen bekommt. Das Etikett beginnt, mit ihrer eigenen Aussage zu konkurrieren. Sie erklärt, dass sie nicht weiß, was geschehen ist. Andere machen aus diesem Nichtwissen einen Witz oder halten es für den Beweis, dass sie lügt oder dass mit ihr eindeutig etwas Bestimmtes nicht stimmt. Jedes Mal, wenn der Spitzname ihren Namen verdrängt, wird Mariam auf einen Vorfall reduziert, dessen Erklärung niemand kennt. Der Verlust wiegt umso schwerer, wenn sie fürchtet, dass die Suche nach Hilfe dem Etikett noch mehr Macht verleiht.\"]"
+        ],
+        [
+          996427,
+          996798,
+          "[\"line-v13-21\",\"Scheich Ahmad dagegen setzt der Praxis Grenzen und beharrt darauf, dass die Betreuung durch den Arzt weitergeht. Auf Manuskriptseite 194 unterstreicht er, dass die medizinische Betreuung fortgesetzt werden muss. Diese Haltung entscheidet nicht, was mit Maryam geschieht. Er verhindert, dass die religiöse Frage die Pflicht zur Fürsorge verdrängt.\"]"
+        ],
+        [
+          996799,
+          997199,
+          "[\"line-v13-22\",\"Auf Seite 200 stellt er Maryams Wohlergehen über die Frage nach der Ursache. Damit ordnet er die Sorge neu. Die Ursache mag unklar bleiben; Maryams Menschlichkeit steht nicht zur Disposition. So kann der Roman Ausbeutung unter religiösem Vorzeichen kritisieren und zugleich eine religiöse Haltung zeigen, die Grenzen schützt.\"]"
+        ]
+      ]
     },
     "search-id.json": {
       "blob": "eaeae99a2dc23756918e537c93d176d22fb746fe",
-      "routes": []
+      "routes": [
+        {
+          "route": "/id/articles/ciri-ciri-ain-hasad/",
+          "expected": [
+            {
+              "id": "line-v13-22",
+              "text": "Ketika Maryam menyindir, lelaki itu berkata bahwa sesuatu di dalam dirinya senang tertawa. Sang ayah mengaitkan sindirannya dengan rasa takut. Dua kalimat itu berbicara tentang perilaku yang sama, tetapi memberinya dua makna berlainan: ayah melihatnya sebagai reaksi terhadap rasa takut, sedangkan lelaki itu mengaitkannya dengan sesuatu yang menurut klaimnya ada di dalam diri Maryam."
+            }
+          ]
+        },
+        {
+          "route": "/id/articles/cyberbullying-di-kampus/",
+          "expected": [
+            {
+              "id": "line-v13-12",
+              "text": "Karena itu, persoalannya bukan hanya mahasiswa memanggil Maryam dengan nama samaran. Masalahnya adalah kata tersebut mulai bersaing dengan kesaksiannya mengenai dirinya sendiri. Maryam menyatakan bahwa ia tidak mengetahui apa yang terjadi; sebagian orang di sekitarnya mengubah kurangnya pengetahuan itu menjadi bahan tertawaan atau kepastian bahwa ia berbohong atau menderita gangguan tertentu. Setiap kali julukan digunakan menggantikan namanya, Maryam direduksi menjadi kejadian yang belum dipahami. Kerugian bertambah ketika seseorang khawatir bahwa mencari pertolongan justru memperkuat kuasa label tersebut atas dirinya."
+            }
+          ]
+        },
+        {
+          "route": "/id/articles/gejala-fisik-karena-takut/",
+          "expected": [
+            {
+              "id": "line-v13-23",
+              "text": "Dalam adegan yang sama, Maryam menolak jika penderitaannya dijadikan pertentangan antara dokter dan syekh. Sikap itu bukan penolakan terhadap kedokteran maupun agama. Ia menolak hilangnya suara pemilik tubuh ketika orang-orang lain berlomba menguasai makna apa yang terjadi padanya. Ayah dapat mengusulkan pemeriksaan medis, dan ibu dapat mengutarakan ketakutan agamanya. Namun, tidak satu pun memiliki bukti lengkap atas penafsirannya hanya dari daftar gejala. [5]"
+            }
+          ]
+        },
+        {
+          "route": "/id/articles/mendengar-suara-di-kepala/",
+          "expected": [
+            {
+              "id": "line-v13-48",
+              "text": "Catatan di halaman 184–185 muncul sesudah adegan episode kejang dan suara-suara. Catatan itu mengangkat kemungkinan berkaitan dengan kejang, disosiasi, halusinasi, serta pikiran intrusif, sekaligus menegaskan bahwa adegan tersebut tidak membuktikan kerasukan. Sesudahnya, catatan kembali ke pertanyaan novel tentang suara yang mengetahui tempat luka batin Maryam."
+            }
+          ]
+        },
+        {
+          "route": "/id/articles/novel-umm-abbas/",
+          "expected": [
+            {
+              "id": "line-v13-20",
+              "text": "Sebaliknya, Syekh Ahmad menetapkan batas bagi praktik tersebut dan menjaga agar perawatan bersama dokter tetap berlanjut. Pada halaman 194 ia menegaskan perlunya melanjutkan perawatan medis. Pentingnya pernyataan ini bukan karena ia memastikan apa yang sedang terjadi pada Maryam, melainkan karena ia mencegah pertanyaan keagamaan menelan tanggung jawab untuk merawatnya."
+            },
+            {
+              "id": "line-v13-21",
+              "text": "Pada halaman 200 ia menata kembali prioritas dengan mendahulukan kesejahteraan Maryam daripada kepastian mengenai penyebabnya. Kebingungan mengenai sebab mungkin terus ada, tetapi kebingungan itu tidak membuat martabat kemanusiaannya boleh ditangguhkan. Dengan demikian, novel dapat mengkritik eksploitasi yang mengenakan pakaian agama, sekaligus menampilkan sikap keagamaan yang menjaga batas."
+            }
+          ]
+        }
+      ],
+      "patches": [
+        [
+          704978,
+          705500,
+          "[\"line-v13-23\",\"Dalam adegan yang sama, Maryam menolak jika penderitaannya dijadikan pertentangan antara dokter dan syekh. Sikap itu bukan penolakan terhadap kedokteran maupun agama. Ia menolak hilangnya suara pemilik tubuh ketika orang-orang lain berlomba menguasai makna apa yang terjadi padanya. Ayah dapat mengusulkan pemeriksaan medis, dan ibu dapat mengutarakan ketakutan agamanya. Namun, tidak satu pun memiliki bukti lengkap atas penafsirannya hanya dari daftar gejala. [5]\"]"
+        ],
+        [
+          828422,
+          828859,
+          "[\"line-v13-48\",\"Catatan di halaman 184–185 muncul sesudah adegan episode kejang dan suara-suara. Catatan itu mengangkat kemungkinan berkaitan dengan kejang, disosiasi, halusinasi, serta pikiran intrusif, sekaligus menegaskan bahwa adegan tersebut tidak membuktikan kerasukan. Sesudahnya, catatan kembali ke pertanyaan novel tentang suara yang mengetahui tempat luka batin Maryam.\"]"
+        ],
+        [
+          917235,
+          917664,
+          "[\"line-v13-22\",\"Ketika Maryam menyindir, lelaki itu berkata bahwa sesuatu di dalam dirinya senang tertawa. Sang ayah mengaitkan sindirannya dengan rasa takut. Dua kalimat itu berbicara tentang perilaku yang sama, tetapi memberinya dua makna berlainan: ayah melihatnya sebagai reaksi terhadap rasa takut, sedangkan lelaki itu mengaitkannya dengan sesuatu yang menurut klaimnya ada di dalam diri Maryam.\"]"
+        ],
+        [
+          1046514,
+          1047130,
+          "[\"line-v13-12\",\"Karena itu, persoalannya bukan hanya mahasiswa memanggil Maryam dengan nama samaran. Masalahnya adalah kata tersebut mulai bersaing dengan kesaksiannya mengenai dirinya sendiri. Maryam menyatakan bahwa ia tidak mengetahui apa yang terjadi; sebagian orang di sekitarnya mengubah kurangnya pengetahuan itu menjadi bahan tertawaan atau kepastian bahwa ia berbohong atau menderita gangguan tertentu. Setiap kali julukan digunakan menggantikan namanya, Maryam direduksi menjadi kejadian yang belum dipahami. Kerugian bertambah ketika seseorang khawatir bahwa mencari pertolongan justru memperkuat kuasa label tersebut atas dirinya.\"]"
+        ],
+        [
+          1081414,
+          1081828,
+          "[\"line-v13-20\",\"Sebaliknya, Syekh Ahmad menetapkan batas bagi praktik tersebut dan menjaga agar perawatan bersama dokter tetap berlanjut. Pada halaman 194 ia menegaskan perlunya melanjutkan perawatan medis. Pentingnya pernyataan ini bukan karena ia memastikan apa yang sedang terjadi pada Maryam, melainkan karena ia mencegah pertanyaan keagamaan menelan tanggung jawab untuk merawatnya.\"]"
+        ],
+        [
+          1081829,
+          1082289,
+          "[\"line-v13-21\",\"Pada halaman 200 ia menata kembali prioritas dengan mendahulukan kesejahteraan Maryam daripada kepastian mengenai penyebabnya. Kebingungan mengenai sebab mungkin terus ada, tetapi kebingungan itu tidak membuat martabat kemanusiaannya boleh ditangguhkan. Dengan demikian, novel dapat mengkritik eksploitasi yang mengenakan pakaian agama, sekaligus menampilkan sikap keagamaan yang menjaga batas.\"]"
+        ]
+      ]
     }
   }
 }
