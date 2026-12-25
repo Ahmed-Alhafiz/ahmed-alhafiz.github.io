@@ -1,0 +1,361 @@
+{
+  "base": "4c4826944550533bb7b0e6ecf834f456cc2f2257",
+  "history": "940d2bd428b51d212ac3300876f185ef3bc64773",
+  "pages": {
+    "articles/found-talisman-paper-what-to-do/index.html": {
+      "current": {
+        "blob": "b6fc8853cde9202cefa4ec4800e86f81d5a03036",
+        "patches": [
+          [
+            16945,
+            16988,
+            "القرار الذي تؤجله مريم"
+          ],
+          [
+            17116,
+            17164,
+            "تنصح رنا مريم بالتخلص من الورقة والخلود إلى النوم."
+          ],
+          [
+            25097,
+            25132,
+            "رسالة رنا وتردد"
+          ],
+          [
+            30659,
+            30702,
+            "القرار الذي تؤجله مريم"
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "60fd6b0aed61ffda0f2b4e008161b735aa3181b7",
+        "patches": [
+          [
+            13085,
+            13128,
+            "القرار الذي تؤجله مريم"
+          ],
+          [
+            13249,
+            13297,
+            "تنصح رنا مريم بالتخلص من الورقة والخلود إلى النوم."
+          ],
+          [
+            19989,
+            20024,
+            "رسالة رنا وتردد"
+          ],
+          [
+            21086,
+            21129,
+            "القرار الذي تؤجله مريم"
+          ]
+        ]
+      }
+    },
+    "en/articles/found-talisman-paper-what-to-do/index.html": {
+      "current": {
+        "blob": "97bd1d852575c92af419a11bfb5934486681974e",
+        "patches": [
+          [
+            4662,
+            4723,
+            "The Decision Maryam Postpones"
+          ],
+          [
+            20789,
+            20848,
+            "The Decision Maryam Postpones"
+          ],
+          [
+            21022,
+            21098,
+            "Rana advises Maryam to dispose of the paper and go to sleep."
+          ],
+          [
+            31025,
+            31074,
+            "Rana's message and"
+          ],
+          [
+            37061,
+            37120,
+            "The Decision Maryam Postpones"
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "1a623fa1d3fda283bdb17ebcdad8126dd0681c8e",
+        "patches": [
+          [
+            3129,
+            3190,
+            "The Decision Maryam Postpones"
+          ],
+          [
+            17052,
+            17111,
+            "The Decision Maryam Postpones"
+          ],
+          [
+            17254,
+            17330,
+            "Rana advises Maryam to dispose of the paper and go to sleep."
+          ],
+          [
+            26274,
+            26323,
+            "Rana's message and"
+          ],
+          [
+            27563,
+            27632,
+            "The Decision Maryam Postpones"
+          ]
+        ]
+      }
+    },
+    "de/articles/found-talisman-paper-what-to-do/index.html": {
+      "current": {
+        "blob": "d2d5841287da3dc8b05db6e8baaec461acc18078",
+        "patches": [
+          [
+            20665,
+            20736,
+            "Maryams aufgeschobene Entscheidung"
+          ],
+          [
+            20856,
+            20936,
+            "rät Rana Maryam, den Zettel zu entsorgen und schlafen zu gehen."
+          ],
+          [
+            30841,
+            30896,
+            "Ranas Nachricht und"
+          ],
+          [
+            37497,
+            37568,
+            "Maryams aufgeschobene Entscheidung"
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "8a3a99bc3404216a28fa6f10e06ff12b89c986dd",
+        "patches": [
+          [
+            16801,
+            16872,
+            "Maryams aufgeschobene Entscheidung"
+          ],
+          [
+            16961,
+            17041,
+            "rät Rana Maryam, den Zettel zu entsorgen und schlafen zu gehen."
+          ],
+          [
+            25813,
+            25868,
+            "Ranas Nachricht und"
+          ],
+          [
+            27637,
+            27708,
+            "Maryams aufgeschobene Entscheidung"
+          ]
+        ]
+      }
+    },
+    "id/articles/menemukan-kertas-rajah/index.html": {
+      "current": {
+        "blob": "a50cff3ba5c88bec447c7774c8ace70d625790d9",
+        "patches": [
+          [
+            24646,
+            24701,
+            "Keputusan yang ditunda Maryam"
+          ],
+          [
+            25057,
+            25224,
+            "Rana menyarankan Maryam untuk membuang kertas itu dan beristirahat."
+          ],
+          [
+            37444,
+            37485,
+            "Pesan Rana dan"
+          ],
+          [
+            44223,
+            44278,
+            "Keputusan yang ditunda Maryam"
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "8288fb60f2e047ba1649abfd4662225ae26fce7e",
+        "patches": [
+          [
+            20914,
+            20969,
+            "Keputusan yang ditunda Maryam"
+          ],
+          [
+            21177,
+            21344,
+            "Rana menyarankan Maryam untuk membuang kertas itu dan beristirahat."
+          ],
+          [
+            32520,
+            32561,
+            "Pesan Rana dan"
+          ]
+        ]
+      }
+    }
+  },
+  "search": {
+    "search-ar.json": {
+      "blob": "6a16c151dcfd28e8978c53b8192337320bb7feb5",
+      "patches": [
+        [
+          1396767,
+          1396812,
+          "\"القرار الذي تؤجله مريم\""
+        ],
+        [
+          1396829,
+          1397062,
+          "\"في الفصل الثاني من «أم عباس لجلب الحبيب وردّ المطلّقة»، تنصح رنا مريم بالتخلص من الورقة والخلود إلى النوم. تبدو النصيحة قصيرة بما يكفي لإغلاق الحديث. لكن مريم تبقى بين احتمال أن تفتح دفترها فتجد شيئًا، واحتمال أن تتركه فلا تطمئن. [٨]\""
+        ],
+        [
+          1400099,
+          1400233,
+          "\"رواية رعب نفسي لأحمد الحافظ، صادرة عن دار غراب للنشر والتوزيع. رسالة رنا وتردد مريم أمام دفترها في الفصل الثاني.\""
+        ]
+      ],
+      "route": "/articles/found-talisman-paper-what-to-do/",
+      "expected": [
+        {
+          "id": "section-6",
+          "text": "القرار الذي تؤجله مريم"
+        },
+        {
+          "id": "line-v13-30",
+          "text": "في الفصل الثاني من «أم عباس لجلب الحبيب وردّ المطلّقة»، تنصح رنا مريم بالتخلص من الورقة والخلود إلى النوم. تبدو النصيحة قصيرة بما يكفي لإغلاق الحديث. لكن مريم تبقى بين احتمال أن تفتح دفترها فتجد شيئًا، واحتمال أن تتركه فلا تطمئن. [٨]"
+        },
+        {
+          "id": "line-v13-46",
+          "text": "رواية رعب نفسي لأحمد الحافظ، صادرة عن دار غراب للنشر والتوزيع. رسالة رنا وتردد مريم أمام دفترها في الفصل الثاني."
+        }
+      ]
+    },
+    "search-en.json": {
+      "blob": "42a7d6ecb9361d7c2ae5a192add0ec62058d63ca",
+      "patches": [
+        [
+          809738,
+          809801,
+          "\"The Decision Maryam Postpones\""
+        ],
+        [
+          809818,
+          810197,
+          "\"In chapter two of Umm Abbas: Bringing the Beloved and Reuniting a Divorced Woman with Her Husband, Rana advises Maryam to dispose of the paper and go to sleep. The advice seems short enough to end the conversation. But Maryam remains caught between the possibility of opening her notebook and finding something, and leaving it alone without finding peace. [8]\""
+        ],
+        [
+          814505,
+          814661,
+          "\"A psychological horror novel by Ahmed Alhafiz. Rana's message and Maryam's hesitation before her notebook in chapter two.\""
+        ]
+      ],
+      "route": "/en/articles/found-talisman-paper-what-to-do/",
+      "expected": [
+        {
+          "id": "section-6",
+          "text": "The Decision Maryam Postpones"
+        },
+        {
+          "id": "line-v13-30",
+          "text": "In chapter two of Umm Abbas: Bringing the Beloved and Reuniting a Divorced Woman with Her Husband, Rana advises Maryam to dispose of the paper and go to sleep. The advice seems short enough to end the conversation. But Maryam remains caught between the possibility of opening her notebook and finding something, and leaving it alone without finding peace. [8]"
+        },
+        {
+          "id": "line-v13-46",
+          "text": "A psychological horror novel by Ahmed Alhafiz. Rana's message and Maryam's hesitation before her notebook in chapter two."
+        }
+      ]
+    },
+    "search-de.json": {
+      "blob": "9d7a6fcbb30337531372f6eddb2f6e7d776abf42",
+      "patches": [
+        [
+          841075,
+          841148,
+          "\"Maryams aufgeschobene Entscheidung\""
+        ],
+        [
+          841165,
+          841500,
+          "\"Im zweiten Kapitel meines Romans „Umm Abbas“ rät Rana Maryam, den Zettel zu entsorgen und schlafen zu gehen. Der Rat ist kurz genug, um das Gespräch zu beenden. Maryam aber bleibt zwischen zwei Möglichkeiten stecken: das Heft öffnen und vielleicht etwas darin finden, oder es liegen lassen und keine Ruhe finden. [8]\""
+        ],
+        [
+          848572,
+          848772,
+          "\"Psychologischer Horrorroman von Ahmed Alhafiz, erschienen bei Dar Ghorab. Ranas Nachricht und Maryams Zögern vor ihrem Heft in Kapitel 2. Zum Roman · Alle Artikel\""
+        ]
+      ],
+      "route": "/de/articles/found-talisman-paper-what-to-do/",
+      "expected": [
+        {
+          "id": "section-6-und-morgen-zerreit-du-den-zettel-maryams-aufgeschobene-entscheidung",
+          "text": "Maryams aufgeschobene Entscheidung"
+        },
+        {
+          "id": "line-v13-30",
+          "text": "Im zweiten Kapitel meines Romans „Umm Abbas“ rät Rana Maryam, den Zettel zu entsorgen und schlafen zu gehen. Der Rat ist kurz genug, um das Gespräch zu beenden. Maryam aber bleibt zwischen zwei Möglichkeiten stecken: das Heft öffnen und vielleicht etwas darin finden, oder es liegen lassen und keine Ruhe finden. [8]"
+        },
+        {
+          "id": "line-v13-56",
+          "text": "Psychologischer Horrorroman von Ahmed Alhafiz, erschienen bei Dar Ghorab. Ranas Nachricht und Maryams Zögern vor ihrem Heft in Kapitel 2. Zum Roman · Alle Artikel"
+        }
+      ]
+    },
+    "search-id.json": {
+      "blob": "5cf9c73a58ad1a4a07bbd68970089240718377ae",
+      "patches": [
+        [
+          936315,
+          936372,
+          "\"Keputusan yang ditunda Maryam\""
+        ],
+        [
+          936389,
+          936814,
+          "\"Dalam bab kedua novel «أم عباس لجلب الحبيب وردّ المطلّقة» Dalam bahasa Arab, Rana menyarankan Maryam untuk membuang kertas itu dan beristirahat. Nasihat itu tampak cukup singkat untuk mengakhiri percakapan. Tetapi Maryam masih bimbang antara kemungkinan membuka buku catatannya dan menemukan sesuatu di dalamnya, atau membiarkannya tertutup namun tetap tidak merasa tenang. [8]\""
+        ],
+        [
+          942637,
+          942818,
+          "\"Novel horor psikologis karya Ahmed Alhafiz yang sedang dalam proses penerbitan. Pesan Rana dan keraguan Maryam di depan buku catatannya dalam bab kedua.\""
+        ]
+      ],
+      "route": "/id/articles/menemukan-kertas-rajah/",
+      "expected": [
+        {
+          "id": "sub-6",
+          "text": "Keputusan yang ditunda Maryam"
+        },
+        {
+          "id": "line-v13-29",
+          "text": "Dalam bab kedua novel «أم عباس لجلب الحبيب وردّ المطلّقة» Dalam bahasa Arab, Rana menyarankan Maryam untuk membuang kertas itu dan beristirahat. Nasihat itu tampak cukup singkat untuk mengakhiri percakapan. Tetapi Maryam masih bimbang antara kemungkinan membuka buku catatannya dan menemukan sesuatu di dalamnya, atau membiarkannya tertutup namun tetap tidak merasa tenang. [8]"
+        },
+        {
+          "id": "line-v13-49",
+          "text": "Novel horor psikologis karya Ahmed Alhafiz yang sedang dalam proses penerbitan. Pesan Rana dan keraguan Maryam di depan buku catatannya dalam bab kedua."
+        }
+      ]
+    }
+  }
+}
