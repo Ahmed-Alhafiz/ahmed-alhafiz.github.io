@@ -1,0 +1,81 @@
+name: Focused literary question portal visual audit
+on:
+  push:
+    branches: [audit/question-portal-final-20261225]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --disable-pip-version-check --quiet "selenium>=4.25,<5" "pillow>=11,<12"
+      - name: Render all question states at additional screen sizes
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m http.server 4173 --bind 127.0.0.1 >/tmp/hero-server.log 2>&1 &
+          for i in {1..20}; do curl --fail --silent http://127.0.0.1:4173/ >/dev/null && break; sleep 1; done
+          python - <<'PY'
+          import base64,io,json
+          from PIL import Image,ImageDraw
+          from selenium import webdriver
+          from selenium.webdriver.chrome.options import Options
+          from selenium.webdriver.support.ui import WebDriverWait
+          opts=Options()
+          for f in ('--headless=new','--no-sandbox','--disable-dev-shm-usage','--disable-gpu','--hide-scrollbars'):
+              opts.add_argument(f)
+          driver=webdriver.Chrome(options=opts)
+          wait=WebDriverWait(driver,8,poll_frequency=.05)
+          base='http://127.0.0.1:4173'
+          results=[];failures=[];screens={}
+          try:
+              for width,height in ((320,800),(360,800),(390,844),(430,932),(768,1024),(800,1000),(1024,768),(1440,1000),(390,430)):
+                  driver.execute_cdp_cmd('Emulation.setDeviceMetricsOverride',{'width':width,'height':height,'deviceScaleFactor':1,'mobile':False})
+                  for lang in ('ar','en','de','id'):
+                      route='/' if lang=='ar' else '/'+lang+'/'
+                      driver.get(base+route)
+                      wait.until(lambda _:driver.execute_script("return !!document.querySelector('[data-hero-controls]:not([hidden])')"))
+                      driver.execute_script("document.querySelector('#analytics-consent [data-consent=denied]')?.click()")
+                      data=driver.execute_script("return JSON.parse(document.getElementById('question-hero-data').textContent).questions")
+                      seen=set();sizes=[]
+                      for n in range(30):
+                          d=driver.execute_script("""const h=document.querySelector('[data-question-hero]'),a=h.querySelector('[data-hero-link]'),q=h.querySelector('[data-hero-question]'),p=h.querySelector('[data-hero-controls]'),c=h.querySelector('[data-hero-category]'),im=h.querySelector('img');
+                            const bounds=e=>{let b=e.getBoundingClientRect();return {left:b.left,right:b.right,top:b.top,bottom:b.bottom,width:b.width,height:b.height}};
+                            return {id:a.dataset.questionId,href:a.getAttribute('href'),q:q.textContent,category:c.textContent,cta:a.querySelector('[data-hero-cta]').textContent,
+                              art:im.getAttribute('src'),width:innerWidth,scroll:document.documentElement.scrollWidth,hero:bounds(h),text:bounds(q),link:bounds(a),control:bounds(p),
+                              buttons:[...p.querySelectorAll('button')].map(bounds),count:h.querySelector('[data-hero-count]').textContent};""")
+                          q=data[int(d['id'][1:])-1];seen.add(d['id']);sizes.append(d['hero']['height'])
+                          ok=d['href']==q['href'] and d['q']==q['question'] and d['category']==q['category'] and d['cta']==q['cta'] and d['art']==f"/a/{q['art']}-s.webp"
+                          ok=ok and d['scroll']<=width+1 and d['text']['left']>=-1 and d['text']['right']<=width+1 and d['text']['bottom']<=d['link']['top']+1 and d['link']['bottom']<=d['control']['top']+1
+                          ok=ok and all(r['width']>=43.9 and r['height']>=43 and r['left']>=-1 and r['right']<=width+1 for r in [d['link'],*d['buttons']])
+                          if not ok:failures.append({'locale':lang,'viewport':width,'height':height,'id':d['id'],'geometry':d})
+                          if (width,height) in ((390,844),(1440,1000)) and lang=='ar' and d['id'] in ('q01','q02','q05','q10'):
+                              wait.until(lambda _:driver.execute_script("const e=document.querySelector('.question-hero img');return e.complete&&e.naturalWidth>0"))
+                              driver.execute_script("scrollTo(0,0);return document.fonts.ready")
+                              im=Image.open(io.BytesIO(driver.get_screenshot_as_png())).convert('RGB')
+                              if width==1440:im.thumbnail((1040,780))
+                              screens[(width,d['id'])]=im.copy()
+                          driver.execute_script("document.querySelector('[data-hero-next]').click()")
+                      if max(sizes)-min(sizes)>2:failures.append({'route':route,'viewport':width,'height':height,'height_shift':round(max(sizes)-min(sizes),1)})
+                      if len(seen)!=30:failures.append({'route':route,'viewport':width,'missing_questions':30-len(seen)})
+                      results.append({'locale':lang,'width':width,'height':height,'questions':len(seen),'height_range':[round(min(sizes),1),round(max(sizes),1)]})
+              print('FOCUSED_QUESTION_AUDIT',json.dumps({'states':sum(x['questions'] for x in results),'configurations':len(results),'failures':failures[:8],'geometry':results},ensure_ascii=False),flush=True)
+              for width,ids in ((390,('q01','q02','q05','q10')),(1440,('q01',))):
+                  pics=[screens[(width,i)] for i in ids]
+                  if width==390:
+                      sheet=Image.new('RGB',(sum(i.width for i in pics),max(i.height for i in pics)), '#101113')
+                      x=0
+                      for i in pics:sheet.paste(i,(x,0));x+=i.width
+                  else:sheet=pics[0]
+                  buf=io.BytesIO();sheet.save(buf,format='JPEG',quality=69,optimize=True)
+                  print('HERO_PREVIEW_'+str(width)+' '+base64.b64encode(buf.getvalue()).decode(),flush=True)
+              assert not failures, f'{len(failures)} responsive failures'
+          finally:driver.quit()
+          PY
