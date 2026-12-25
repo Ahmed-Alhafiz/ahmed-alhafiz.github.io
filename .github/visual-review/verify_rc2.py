@@ -2,6 +2,7 @@
 """Real-browser responsive and interaction gate for the RC2 interface."""
 from pathlib import Path
 import json
+import sys
 import time
 import traceback
 from io import BytesIO
@@ -13,6 +14,8 @@ from selenium.webdriver.chrome.options import Options
 from selenium.webdriver.common.by import By
 from selenium.webdriver.common.keys import Keys
 from selenium.webdriver.support.ui import WebDriverWait
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]/'tools'))
+from v13_3_editorial_links import PAIRS as EDITORIAL_PAIRS
 
 BASE = 'http://127.0.0.1:4173'
 OUT = Path('visual-review/rc2-browser'); OUT.mkdir(parents=True, exist_ok=True)
@@ -57,6 +60,7 @@ def case(name,fn):
     except Exception as exc:
         results.append({'name':name,'pass':False,'error':str(exc)[:1200]})
         print('RC2_BROWSER_FAIL',name,str(exc)[:300],flush=True)
+        traceback.print_exc()
         failures=sum(not r['pass'] for r in results)
         if failures<=15:
             try: driver.save_screenshot(str(OUT/f'failure-{failures:02}.png'))
@@ -274,6 +278,59 @@ def book_synopsis(route):
     wait.until(lambda _:urlsplit(driver.current_url).fragment==fragment)
     assert js('return !!document.getElementById(arguments[0])',fragment),route
 
+
+def lookup_search(route,lang):
+    open_page(route)
+    # Derive a unique exact phrase from the real index; do not fetch the index
+    # in the page before the cold query. Search remains an article-only surface.
+    corpus=json.loads(Path(f'search-{lang}.json').read_text(encoding='utf-8'))
+    pool=[(p,loc,text) for p,items in corpus.items() for loc,text in items if len(text.split())>=14 and loc]
+    selected=[]
+    for p,loc,text in pool:
+        phrase=' '.join(text.split()[4:12])
+        if len(phrase)<20 or len(phrase)>130 or sum(phrase in t for _,_,t in pool)!=1:continue
+        selected.append((p,loc,phrase))
+        if len(selected)==2:break
+    assert len(selected)==2,(lang,'missing unique test phrase')
+    show('lookup','header [data-open=lookup]')
+    field=find('#find-all')
+    quick=WebDriverWait(driver,10,poll_frequency=.05)
+    for phase,(p,loc,phrase) in zip(('cold','warm'),selected):
+        t=time.monotonic()
+        js("""const e=arguments[0];e.value=arguments[1];e.dispatchEvent(new Event('input',{bubbles:true}));""",field,phrase)
+        quick.until(lambda _:js("""return [...document.querySelectorAll('#lookup-hits a.hit')].some(a=>new URL(a.href).pathname===arguments[0]&&a.querySelector('.snippet'))""",p),message='missing body phrase '+lang+' '+phase)
+        ms=round((time.monotonic()-t)*1000)
+        print('V13_3_BROWSER_SEARCH',json.dumps({'lang':lang,'phase':phase,'duration_ms':ms,'expected':p,'viewport':js('return innerWidth'),'results':len(all_('#lookup-hits a.hit'))}),flush=True)
+    js("""const e=arguments[0];for(const q of [arguments[1],'zzzzzxxyy999-no-match']){e.value=q;e.dispatchEvent(new Event('input',{bubbles:true}))}""",field,selected[0][2])
+    quick.until(lambda _:bool(all_('#lookup-hits .no-hits')),message='stale or missing empty results '+lang)
+    assert not all_('#lookup-hits a.hit'),lang
+    field.send_keys(Keys.ESCAPE)
+    quick.until(lambda _:not js('return document.getElementById("lookup").open'),message='Escape did not close lookup '+lang)
+    errors=[x for x in driver.get_log('browser') if x['level']=='SEVERE' and x.get('source')=='javascript']
+    assert not errors,errors[:5]
+
+
+def mobile_home_assets(route):
+    driver.execute_cdp_cmd('Network.clearBrowserCache',{})
+    open_page(route)
+    assert len(all_('main img.original-cover.grid[loading=lazy]'))==4,route
+    hero=find('.opening img')
+    assert hero.get_attribute('fetchpriority')=='high' and hero.get_attribute('loading')!='lazy',route
+    thumbs=all_('main img.thumb')
+    assert len(thumbs)==8 and all(x.get_attribute('srcset') and x.get_attribute('sizes') for x in thumbs)
+    loaded_images('main img.thumb')
+    paths=js("return [...new Set([...document.querySelectorAll('main img.thumb')].map(e=>new URL(e.currentSrc).pathname))]")
+    assert paths and all('/a/thumbs/' in p for p in paths),(route,paths)
+    selected=sum(Path(p.lstrip('/')).stat().st_size for p in paths)
+    original=sum(Path('a/'+Path(p).name.split('-')[0]+'.webp').stat().st_size for p in paths)
+    assert selected<original
+    print('V13_3_MOBILE_IMAGES',json.dumps({'route':route,'viewport':js('return innerWidth'),'unique_images':len(paths),'selected_bytes':selected,'original_bytes':original}),flush=True)
+
+def fallback_lookup():
+    token=driver.execute_cdp_cmd('Page.addScriptToEvaluateOnNewDocument',{'source':'window.Worker=undefined;'})['identifier']
+    try:lookup_search('/','ar')
+    finally:driver.execute_cdp_cmd('Page.removeScriptToEvaluateOnNewDocument',{'identifier':token})
+
 def privacy(route):
     open_page(route);click(find('[data-analytics-consent-reset]'))
     wait.until(lambda _:bool(all_('#analytics-consent')))
@@ -349,6 +406,15 @@ try:
             for slug in ('umm-abbas','sirou-fi-alard','kitab-al-kutub','juhayman'):
                 route=f'{prefix}/books/{slug}/'
                 case(f'{w}px book synopsis {route}',lambda route=route:book_synopsis(route))
+    viewport(390,844)
+    for route,lang in (('/','ar'),('/en/','en'),('/de/','de'),('/id/','id')):
+        case('V13.3 lookup '+lang,lambda route=route,lang=lang:lookup_search(route,lang))
+    for route in ('/','/en/','/de/','/id/'):
+        case('V13.3 responsive thumbnails '+route,lambda route=route:mobile_home_assets(route))
+    for source,target in EDITORIAL_PAIRS:
+        lang=source.split('/')[1] if source.split('/')[1] in ('en','de','id') else 'ar'
+        case('V13.3 related '+source+' -> '+target,lambda source=source,target=target,lang=lang:related_navigation(source,target,lang))
+    case('V13.3 no-worker fallback',fallback_lookup)
 finally:
     driver.quit()
     for width,items in THUMBNAILS.items():

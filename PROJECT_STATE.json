@@ -2,13 +2,13 @@
   "schema_version": 1,
   "project": "ahmed-alhafiz.github.io",
   "source_of_truth": "GitHub",
-  "branch": "review/v13-2-20261225",
-  "head_sha": "a494f21e17aeebc5812373c3da74c7901c67935a",
-  "head_sha_semantics": "Generated candidate checkpoint; final verification/cleanup descendant must pass protected gates.",
-  "status": "v13_2_candidate_verification_pending",
+  "branch": "review/v13-3-20261225",
+  "head_sha": "e1849e0a3987b0be607e3fecbf77c2eb01004e95",
+  "head_sha_semantics": "Generated combined candidate checkpoint; final cleanup and fresh CI required.",
+  "status": "v13_3_candidate_verification_pending",
   "updated_at": "2026-12-25",
-  "current_task": "Remove all manuscript excerpt surfaces and refine buttons.",
-  "next_action": "Open protected PR, verify candidate and publish only after gates pass.",
+  "current_task": "Verify combined V13.3 worker search, editorial graph and mobile assets.",
+  "next_action": "Run protected PR #308 gates and verify live deployment after any successful merge.",
   "latest_site_audit_checkpoint": {
     "verified_at": "2026-10-03T20:54:44+02:00",
     "pull_request": 148,
@@ -1120,6 +1120,47 @@
       "fingerprints": 9,
       "known_matches": 0,
       "generated_sha": "a494f21e17aeebc5812373c3da74c7901c67935a"
+    }
+  },
+  "v13_3_checkpoint": {
+    "base": "4a7e6a52f086bb4a74c445fec9c7a477b2cdfc8b",
+    "scope": "Lazy Web Worker for article full-text search, cooperative fallback, stable ranking/snippets, default HTTP caching, Arabic ibn/bin alias, stale result cancellation. No article or book text change.",
+    "blocked": [
+      "Direct Search Console connector subscription ended; use private historical Gmail report where available, no live metrics/indexing claim.",
+      "AdSense rejected 2026-12-23 without specific cause in email; authenticated Sites dashboard needed.",
+      "Real physical device and dedicated deep security scan unavailable in this environment.",
+      "GSC relay daily trigger requires reauthorization; no automated access to the Google Apps Script editor."
+    ],
+    "generation_evidence": {
+      "run": 51786043930,
+      "source_checkpoint": "e1849e0a3987b0be607e3fecbf77c2eb01004e95",
+      "links": 50,
+      "low_inbound_before": 50,
+      "low_inbound_after": 0,
+      "min_inbound": 2,
+      "derivatives": 24,
+      "responsive_thumbnails": 32,
+      "lazy_home_covers": 16,
+      "worker_unit": "passed"
+    },
+    "live_baseline": {
+      "run": 51784884767,
+      "public_urls_http_200": 23,
+      "checked_html_without_excerpt": 20,
+      "static_security_html_files": 309,
+      "static_security_matches": 0,
+      "missing_response_headers": [
+        "HSTS",
+        "CSP",
+        "X-Content-Type-Options",
+        "Referrer-Policy"
+      ]
+    },
+    "first_browser_run": {
+      "run": 51784884722,
+      "passed": 643,
+      "failed": 4,
+      "reason": "Four new lookup tests timed out after correct body matches; explicit Escape behavior and diagnostics added, fresh run required."
     }
   }
 }

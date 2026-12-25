@@ -25,7 +25,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          python -m pip install --disable-pip-version-check --quiet "selenium>=4.25,<5" "pillow>=11,<12"
+          python -m pip install --disable-pip-version-check --quiet "selenium>=4.25,<5" "pillow>=11,<12" "beautifulsoup4>=4.12,<5"
           python -c "import selenium, PIL; print('Selenium', selenium.__version__, 'Pillow', PIL.__version__)"
           google-chrome --version || chromium --version || chromium-browser --version
           chromedriver --version || true
