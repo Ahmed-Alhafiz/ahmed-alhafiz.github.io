@@ -171,6 +171,22 @@
     if (!link || !analyticsEnabled || typeof window.gtag !== 'function') return;
 
     const bookPage = window.location.pathname.match(/^\/(?:en\/|de\/)?books\/([a-z0-9-]+)\/?$/);
+    const ctaPosition = link.dataset.publisherCta;
+    if (bookPage && (ctaPosition === 'hero' || ctaPosition === 'ordering')) {
+      const destination = new URL(link.href, window.location.href);
+      const internalHosts = ['ahmedalhafiz.com', 'www.ahmedalhafiz.com', window.location.hostname];
+      if ((destination.protocol === 'https:' || destination.protocol === 'http:') &&
+          !internalHosts.includes(destination.hostname) &&
+          (ctaPosition === 'ordering') === Boolean(link.closest('#ordering'))) {
+        window.gtag('event', 'publisher_purchase_click', {
+          book_slug: bookPage[1],
+          lang: language(),
+          cta_position: ctaPosition
+        });
+        return;
+      }
+    }
+
     if (bookPage && link.closest('#ordering')) {
       const contactMethod = { 'mailto:': 'email', 'tel:': 'phone' }[link.protocol];
       if (contactMethod) {
