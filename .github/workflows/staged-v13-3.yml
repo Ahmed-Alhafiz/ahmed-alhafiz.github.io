@@ -1,0 +1,40 @@
+name: Staged V13.3 editorial and image optimization
+on:
+  push:
+    branches: [review/v13-3-gen-20261225]
+permissions:
+  contents: write
+jobs:
+  generate:
+    if: github.ref == 'refs/heads/review/v13-3-gen-20261225' && github.repository == 'Ahmed-Alhafiz/ahmed-alhafiz.github.io'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install image and HTML parser
+        run: python -m pip install --disable-pip-version-check "beautifulsoup4>=4.12,<5" "pillow>=11,<12"
+      - name: Generate reviewed links and smaller image derivatives on staging branch
+        env:
+          REF_NAME: ${{ github.ref_name }}
+          EXPECTED_SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          test "$REF_NAME" = "review/v13-3-gen-20261225"
+          test "$(git rev-parse HEAD)" = "$EXPECTED_SHA"
+          test "$(git rev-parse HEAD^)" = "186f8a66e18247dd2a4e09ff25eeeeee22726b7a"
+          python .github/staging/v13_3_generate.py
+          git rm .github/staging/v13_3_generate.py
+          git add -A
+          git diff --cached --check
+          git diff --cached --stat
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add 50 curated reading links and optimize homepage artwork delivery"
+          git push origin HEAD:refs/heads/review/v13-3-gen-20261225
+          echo "GENERATED_SHA=$(git rev-parse HEAD)"
