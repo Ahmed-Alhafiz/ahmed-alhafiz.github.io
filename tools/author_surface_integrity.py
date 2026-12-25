@@ -4,6 +4,7 @@ from pathlib import Path
 import re
 import json
 from bs4 import BeautifulSoup
+from urllib.parse import urlsplit
 ROOT=Path(__file__).resolve().parents[1]
 WITHDRAWN='https://medium.com/@AhmedAlhafiz'
 BEFORE='Saluran eksternal yang saat ini telah dikonfirmasi hanya Medium dan Instagram, selain alamat surel yang tercantum di bagian kontak.'
@@ -21,6 +22,19 @@ def verify():
         raw=p.read_text(encoding='utf-8')
         assert WITHDRAWN.lower() not in raw.lower(),(rel,'withdrawn account')
         soup=BeautifulSoup(raw,'html.parser');pages+=1
+        # The previous account-only guard missed legacy /p/ publication links.
+        # Preserve third-party citations in reading bodies; reject promotional
+        # Medium links on the author/catalogue surfaces and shared chrome.
+        segments=rel.split('/')
+        if segments[0] in ('en','de','id'):segments=segments[1:]
+        author_surface=segments[0] in ('index.html','books','about')
+        for link in soup.select('a[href]'):
+            dest=urlsplit(link['href'])
+            host=(dest.hostname or '').lower()
+            if host=='medium.com' or host.endswith('.medium.com'):
+                known_post=any(part in dest.path.lower() for part in ('608ac4cd2f13','a5f7a0d56f4a'))
+                chrome=link.find_parent(['header','footer','nav']) is not None
+                assert not (author_surface or known_post or chrome),(rel,'withdrawn Medium promotional link')
         for b in soup.select('button.displayCover'):
             covers+=1
             assert b.get('data-open')=='fullcover' and b.get('aria-label') and b.get('aria-haspopup')=='dialog',rel
