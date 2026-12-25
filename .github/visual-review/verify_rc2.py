@@ -311,6 +311,7 @@ def lookup_search(route,lang):
 
 
 def mobile_home_assets(route):
+    driver.execute_cdp_cmd('Network.clearBrowserCache',{})
     open_page(route)
     assert len(all_('main img.original-cover.grid[loading=lazy]'))==4,route
     hero=find('.opening img')
