@@ -10,7 +10,7 @@ import re
 from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parents[1]
-PLAN_FILES = ("manuscript-withdrawal-batch1.json", "manuscript-withdrawal-batch2.json")
+PLAN_FILES = ("manuscript-withdrawal-batch1.json", "manuscript-withdrawal-batch2.json", "manuscript-withdrawal-batch3.json")
 PLANS = [json.loads((ROOT / "tools" / name).read_text(encoding="utf-8")) for name in PLAN_FILES]
 PAGES = {}
 for plan in PLANS:
