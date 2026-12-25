@@ -34,12 +34,12 @@ jobs:
     timeout-minutes: 15
     steps:
       - name: Checkout permanent branch
-        uses: actions/checkout@v5
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
         with:
           fetch-depth: 2
 
       - name: Use Python
-        uses: actions/setup-python@v6
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
           python-version: "3.12"
 
@@ -72,7 +72,7 @@ jobs:
           PY
 
       - name: Upload dated technical observation
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: visibility-readiness-${{ github.run_id }}
           path: visibility-audit.json
