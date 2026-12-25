@@ -182,6 +182,18 @@ jobs:
         if: startsWith(github.head_ref, 'review/v13-3-')
         run: python tools/v13_3_audit.py --live --output /tmp/v13-3-audit.json
 
+      - name: Remove transient audit output before building Pages
+        run: rm -f visibility-audit-local.json indexnow-dry-run.json
+
+      - name: Build the actual GitHub Pages deployment artifact
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+
+      - name: Reject internal files in Pages and verify every public file
+        run: python tools/pages_artifact_integrity.py _site
+
       - name: Check patch whitespace
         shell: bash
         run: |

@@ -2,13 +2,13 @@
   "schema_version": 1,
   "project": "ahmed-alhafiz.github.io",
   "source_of_truth": "GitHub",
-  "branch": "review/v13-4-20261225",
-  "head_sha": "78a42bc38b496e2612be0baec5eba56f0933b104",
-  "head_sha_semantics": "Published V13.3 baseline; V13.4 needs fresh checks.",
-  "status": "v13_4_candidate_verification_pending",
+  "branch": "main",
+  "head_sha": "0d842fcef374d7edef9053dae8e760d00ca227d8",
+  "head_sha_semantics": "Last independently verified production baseline V13.4. V13.5 deployment-boundary candidate is a separate review branch; see v13_5_checkpoint.",
+  "status": "v13_4_live_verified_v13_5_boundary_candidate",
   "updated_at": "2026-12-25",
-  "current_task": "Direct cover zoom and remove Medium promotional links.",
-  "next_action": "Verify candidate and publish only after protected gates succeed.",
+  "current_task": "Restrict the Pages build to intended public files; preserve public content and repository history.",
+  "next_action": "Verify exact production artifact boundary through protected PR; check deployment and internal URL removal after merge. Google reauthorization and authenticated AdSense diagnosis remain separate.",
   "latest_site_audit_checkpoint": {
     "verified_at": "2026-10-03T20:54:44+02:00",
     "pull_request": 148,
@@ -127,87 +127,64 @@
     "owner_authorized": true
   },
   "last_verified": {
-    "base_sha": "940d2bd428b51d212ac3300876f185ef3bc64773",
-    "code_sha": "5c2d2d2ba1f140973b312ea047dfebcab8cf43f6",
-    "pr": 305,
+    "code_sha": "0d842fcef374d7edef9053dae8e760d00ca227d8",
+    "pr": 309,
     "checks": {
-      "governance": {
-        "status": "success",
-        "run": 51676994649
-      },
-      "citation_metadata": {
-        "status": "success",
-        "run": 51676994621
-      },
-      "research_architecture": {
-        "status": "success",
-        "run": 51676994607
-      },
-      "site_integrity": {
-        "status": "failure",
-        "run": 51676994778
-      },
-      "visual_review": {
-        "status": "failure",
-        "run": 51676994665
-      },
+      "premerge": "6/6 completed successfully",
       "pr_policy": {
-        "status": "failure",
-        "reason": "Full diff review not confirmed; must not falsely tick."
+        "status": "success",
+        "run": 51804239434
       },
-      "independent_comparison": {
-        "status": "failure",
-        "run": 51676994633,
-        "reason": "Legacy translation and UX diagnostic failures; content parity and browser jobs passed their own assertions."
+      "postmerge": {
+        "status": "success",
+        "runs": [
+          51804319042,
+          51804319019,
+          51804319057,
+          51804319053,
+          51804319051,
+          51804318990,
+          51804317469
+        ]
+      },
+      "live_audit": {
+        "status": "success",
+        "run": 51805307230,
+        "public_routes": 307,
+        "http200": 307,
+        "byte_equal": 307,
+        "canonical_match": 307,
+        "language_match": 307,
+        "known_excerpts": 0,
+        "medium_promotional_links": 0,
+        "clickable_covers": 12,
+        "browser_passed": 16,
+        "browser_total": 16,
+        "slow_mobile_load_ms": [
+          4028,
+          3953,
+          3901,
+          3942
+        ]
       }
     },
     "evidence": {
-      "code_sha": "5c2d2d2ba1f140973b312ea047dfebcab8cf43f6",
-      "run": 51676994633,
-      "public_html_pages": 307,
-      "reading_pages": 264,
-      "approved_units": 1251,
-      "exact_units": 1211,
-      "verified_language_annotation_units": 40,
-      "reading_blocks": 24474,
-      "exact_reading_blocks": 24165,
-      "relocated_reading_blocks": 243,
-      "verified_language_annotation_blocks": 66,
-      "internal_links": 20024,
-      "missing_internal_links": 0,
-      "source_destinations": 3662,
-      "source_pages": 274,
-      "editorial_pages": 63,
-      "browser": {
-        "job": 159742874556,
-        "total": 359,
-        "passed": 359,
-        "failed": 0
-      },
-      "local_legacy_baseline_checks": {
-        "tested_sha": "940d2bd428b51d212ac3300876f185ef3bc64773",
-        "passed": 11,
-        "total": 11
-      },
-      "local_ordered_id_bodies": {
-        "matched": 50,
-        "total": 50,
-        "scope": "Exact normalized sequential text after moving H1/metadata; verified destination labels and UI excerpt controls excluded. Other original source bodies still require migration proof."
-      },
-      "static_audit": {
-        "errors": 0,
-        "warnings": 22
-      }
+      "browser_release_tests": 702,
+      "protected_reading_pages": 264,
+      "public_sitemap_urls": 307,
+      "technical_warnings": 22
     }
   },
   "unverified": [
-    "Full line-by-line diff and content equivalence, particularly reviewed translation units and navigation.",
-    "Complete browser and responsive suite against current candidate; live site deployment, external links and actual analytics submission not verified.",
-    "Five missing local overlay assets verified in remote initial tree; original ZIP raw materialization unavailable."
+    "Full independent specialized vulnerability scan and repository admin security settings.",
+    "Actual physical-device Safari/field Core Web Vitals, Google indexed count and traffic after the latest finalized private report.",
+    "Complete disappearance of previously published copies from Git history, search-engine caches and external archives."
   ],
   "blockers": [
-    "Final PR policy and checks on documentation-only descendant pending; no bypass.",
-    "External checkout, real-device Safari and field performance not independently verified."
+    "Direct Search Console connector subscription ended; existing private reporting script requires reauthorization.",
+    "AdSense exact rejection reason requires authenticated dashboard.",
+    "GitHub Pages does not offer general custom HTTP response-header configuration; DNS/proxy/hosting change would require separate planning and authorization.",
+    "The source repository is public; Pages exclusion does not hide the source or historical commits."
   ],
   "monitoring_runbook": [
     "Wait for new Google crawl data; do not repeat sitemap or indexing submissions without a new reason.",
@@ -216,9 +193,7 @@
     "Review Arabic, English, and German query performance only when Search Console has enough data.",
     "Reassess the historical Dataset and ProfilePage reports after confirmed recrawls and record only observed results."
   ],
-  "local_only_items": [
-    "Recovered transfer archive chunks and scratch audit files are not publication content; source tree is on review branch."
-  ],
+  "local_only_items": [],
   "notes": "PR #71 is live and technically verified at merge commit 5e13f017364929e4537b14d80c342506cbf7c9d0. No ranking, indexing, traffic, or AI-citation outcome is inferred from checks, deployment, submission, or validation acceptance.",
   "author_editorial_review_gate": {
     "scope": "All works-related articles; current adopted scope is depersonalization/derealization with the author-approved search-topic title.",
@@ -1174,6 +1149,19 @@
       "covers": 12,
       "legacy_contact_links": 1
     },
-    "prior_release_verified": true
+    "prior_release_verified": true,
+    "merge_sha": "0d842fcef374d7edef9053dae8e760d00ca227d8",
+    "pr": 309,
+    "pages_run": 51804317469,
+    "live_audit_run": 51805307230,
+    "live_verified": true
+  },
+  "v13_5_checkpoint": {
+    "base": "0d842fcef374d7edef9053dae8e760d00ca227d8",
+    "branch": "review/v13-5-20261225",
+    "scope": "Exclude internal governance documents, audit reports and tools from Pages without deleting them from Git. Verify actual generated artifact, every canonical page and byte equality of intended public assets. No public page, cover, title, manuscript or article changed.",
+    "live_finding": "9 of 10 probed internal URLs returned HTTP 200 on V13.4, including rendered governance Markdown, state JSON and tools; public GitHub repository/history remains accessible.",
+    "audit_run": 51805307230,
+    "status": "candidate_pending"
   }
 }
