@@ -1,0 +1,134 @@
+{
+  "articles/umm-abbas-family-fear/index.html": {
+    "current": {
+      "blob": "ca8bcd4ab0aaa1d30b717bff85b7130ae19ae50a",
+      "patches": [
+        [
+          12973,
+          13048,
+          "يؤكد في ص194 ضرورة استمرار هذه الرعاية. ليست أهمية هذه الإشارة"
+        ],
+        [
+          13166,
+          13253,
+          "وفي ص200 يعيد ترتيب الاهتمام بأن يقدّم رعاية مريم على حسم سبب ما يحدث لها."
+        ]
+      ]
+    },
+    "historical": {
+      "blob": "9ad8d927dbd04beaf2d10c00ff86df16515668e4",
+      "patches": [
+        [
+          9297,
+          9372,
+          "يؤكد في ص194 ضرورة استمرار هذه الرعاية. ليست أهمية هذه الإشارة"
+        ],
+        [
+          9459,
+          9546,
+          "وفي ص200 يعيد ترتيب الاهتمام بأن يقدّم رعاية مريم على حسم سبب ما يحدث لها."
+        ]
+      ]
+    },
+    "expected_search_changes": 2
+  },
+  "en/articles/umm-abbas-family-fear/index.html": {
+    "current": {
+      "blob": "f48fb0ffd77f89920a8cdf8e27e4f4c2a071b1ae",
+      "patches": [
+        [
+          14425,
+          14578,
+          "On manuscript page 194, he reiterates the need for continued medical care. This stance matters"
+        ],
+        [
+          14750,
+          14890,
+          "On page 200, he puts Maryam’s welfare ahead of settling the question of its cause."
+        ]
+      ]
+    },
+    "historical": {
+      "blob": "6f0258ab331e87a64ad6a44b1d1e5bd070a69621",
+      "patches": [
+        [
+          10814,
+          10967,
+          "On manuscript page 194, he reiterates the need for continued medical care. This stance matters"
+        ],
+        [
+          11108,
+          11248,
+          "On page 200, he puts Maryam’s welfare ahead of settling the question of its cause."
+        ]
+      ]
+    },
+    "expected_search_changes": 2
+  },
+  "de/articles/umm-abbas-family-fear/index.html": {
+    "current": {
+      "blob": "4c0d02fcdf8992a9410282ff3766283690ab04a7",
+      "patches": [
+        [
+          15018,
+          15170,
+          "Auf Manuskriptseite 194 unterstreicht er, dass die medizinische Betreuung fortgesetzt werden muss. Diese Haltung"
+        ],
+        [
+          15330,
+          15496,
+          "Auf Seite 200 stellt er Maryams Wohlergehen über die Frage nach der Ursache."
+        ]
+      ]
+    },
+    "historical": {
+      "blob": "f7c936ef3477d22eb4da8c084d558639097230d8",
+      "patches": [
+        [
+          11437,
+          11589,
+          "Auf Manuskriptseite 194 unterstreicht er, dass die medizinische Betreuung fortgesetzt werden muss. Diese Haltung"
+        ],
+        [
+          11718,
+          11884,
+          "Auf Seite 200 stellt er Maryams Wohlergehen über die Frage nach der Ursache."
+        ]
+      ]
+    },
+    "expected_search_changes": 2
+  },
+  "id/articles/novel-umm-abbas/index.html": {
+    "current": {
+      "blob": "faf16bdcc5731d3d5858db842d2864805b991e3e",
+      "patches": [
+        [
+          17709,
+          17850,
+          "Pada halaman 194 ia menegaskan perlunya melanjutkan perawatan medis."
+        ],
+        [
+          18117,
+          18339,
+          "Pada halaman 200 ia menata kembali prioritas dengan mendahulukan kesejahteraan Maryam daripada kepastian mengenai penyebabnya."
+        ]
+      ]
+    },
+    "historical": {
+      "blob": "35310cf58f1cd5236863fdf8e52fafab902b09a0",
+      "patches": [
+        [
+          14259,
+          14400,
+          "Pada halaman 194 ia menegaskan perlunya melanjutkan perawatan medis."
+        ],
+        [
+          14636,
+          14858,
+          "Pada halaman 200 ia menata kembali prioritas dengan mendahulukan kesejahteraan Maryam daripada kepastian mengenai penyebabnya."
+        ]
+      ]
+    },
+    "expected_search_changes": 2
+  }
+}
