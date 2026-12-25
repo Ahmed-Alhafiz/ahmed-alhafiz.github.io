@@ -27,16 +27,90 @@ function persist(field,route){
 const fold=s=>(s||'').toLocaleLowerCase().normalize('NFD').replace(/[\p{M}ـ]/gu,'').replace(/[أإآٱ]/g,'ا').replace(/[ىئ]/g,'ي').replace(/ؤ/g,'و').replace(/ة/g,'ه').replace(/[٠-٩]/g,n=>'٠١٢٣٤٥٦٧٨٩'.indexOf(n)).replace(/[^\p{L}\d]+/gu,' ').trim();
 const normalizeTerm=s=>s==='ابن'?'بن':s;
 const relevance=(source,terms)=>{let words=source.split(' ').map(normalizeTerm);return terms.reduce((score,t)=>score+(words.includes(t)?6:source.includes(t)?2:0),0)};
+
+const searchFold=s=>fold(s).replace(/(^| )ابن(?= |$)/g,'$1بن');
+const searchYield=()=>new Promise(resolve=>setTimeout(resolve,0));
+async function buildSearchIndex(lines){
+ const out=[];let deadline=performance.now()+12;
+ for(const [p,entries] of Object.entries(lines)){
+  const page=[];
+  for(const [id,text] of entries){
+   page.push([id,text,searchFold(text)]);
+   if(performance.now()>deadline){await searchYield();deadline=performance.now()+12}
+  }
+  out.push([p,page])
+ }
+ return out
+}
+function searchSnippet(orig,norm,terms){
+ const at=Math.max(0,norm.indexOf(terms[0])),ratio=orig.length/Math.max(1,norm.length);
+ let start=Math.max(0,Math.floor(at*ratio)-42);
+ if(start>0)start=Math.max(0,orig.lastIndexOf(' ',start)+1);
+ let end=Math.min(orig.length,start+150);
+ if(end<orig.length&&orig.lastIndexOf(' ',end)>start+75)end=orig.lastIndexOf(' ',end);
+ return (start?'… ':'')+orig.slice(start,end).trim()+(end<orig.length?' …':'')
+}
+async function scanSearchIndex(all,raw,terms,current=()=>true){
+ const matches=[];let deadline=performance.now()+12;
+ for(const [p,lines] of all){
+  if(!current())return [];
+  let best,score=0;
+  for(const line of lines){
+   const norm=line[2],exact=norm.includes(raw),test=exact?30:terms.length>1&&terms.every(t=>norm.includes(t))?12:0;
+   if(test>score){best=line;score=test;if(score===30)break}
+  }
+  if(best){const [loc,orig,norm]=best;matches.push({p,loc,score,snippet:searchSnippet(orig,norm,terms)})}
+  if(performance.now()>deadline){await searchYield();deadline=performance.now()+12}
+ }
+ return current()?matches:[]
+}
+
 const textByLang=new Map();
-const indexText=lang=>{
+function indexText(lang){
  if(textByLang.has(lang))return textByLang.get(lang);
  const job=(async()=>{
-  let lines=local?await local.paragraphs(worksIndex[lang]):await fetch('/search-'+lang+'.json',{cache:'force-cache'}).then(r=>{if(!r.ok)throw Error('missing');return r.json()});
-  return Object.entries(lines).map(([p,v])=>[p,v.map(([id,text])=>[id,text,fold(text)])])
+  const lines=local?await local.paragraphs(worksIndex[lang]):await fetch('/search-'+lang+'.json',{cache:'default'}).then(r=>{if(!r.ok)throw Error('missing');return r.json()});
+  return buildSearchIndex(lines)
  })();
  textByLang.set(lang,job);job.catch(()=>textByLang.delete(lang));
  return job
-};
+}
+let searchWorker=null,workerUnavailable=false,requestId=0;
+const searchPending=new Map();
+function stopSearchWorker(reason){
+ workerUnavailable=true;
+ if(searchWorker)searchWorker.terminate();
+ searchWorker=null;
+ for(const request of searchPending.values())request.reject(reason);
+ searchPending.clear()
+}
+function requestWorkerSearch(lang,raw,terms){
+ if(!searchWorker){
+  searchWorker=new Worker('/a/search-worker.js?v=13.3');
+  searchWorker.onmessage=({data})=>{
+   const request=searchPending.get(data?.id);
+   if(!request)return;
+   searchPending.delete(data.id);
+   if(data.error||!Array.isArray(data.matches))request.reject(Error('text search worker failed'));
+   else request.resolve(data.matches)
+  };
+  searchWorker.onerror=()=>stopSearchWorker(Error('text search worker unavailable'));
+  searchWorker.onmessageerror=()=>stopSearchWorker(Error('text search worker message failed'))
+ }
+ const id=++requestId;
+ return new Promise((resolve,reject)=>{
+  searchPending.set(id,{resolve,reject});
+  try{searchWorker.postMessage({id,lang,raw,terms})}catch(e){searchPending.delete(id);reject(e)}
+ })
+}
+async function lookupText(lang,raw,terms,current){
+ if(!local&&!workerUnavailable&&typeof Worker==='function'){
+  try{return await requestWorkerSearch(lang,raw,terms)}
+  catch(e){stopSearchWorker(e)}
+ }
+ if(!current())return [];
+ return scanSearchIndex(await indexText(lang),raw,terms,current)
+}
 const messages={
  ar:['المؤلّفات','البحث في النصوص…','ظهرت نتائج العناوين فقط.','متابعة القراءة','لا توجد نتائج. جرّب عبارة أقصر.','المزيد من النتائج','أنت هنا'],
  en:['Books','Searching texts…','Only title matches are available.','Continue reading','No matches. Try a shorter phrase.','More results','You are here'],
@@ -46,7 +120,8 @@ const messages={
 function tag(k,text,cls){const node=document.createElement(k);if(text!=null)node.textContent=text;if(cls)node.className=cls;return node}
 function buildLookup(panel,lang,w,listen){
  const input=$('#find-all',panel),zone=$('#lookup-hits',panel),status=$('output',panel),m=messages[lang];
- const rows=Object.entries(worksIndex[lang]).map(([p,[t,b,g]])=>({p,t,b,g,title:fold(t),chapter:fold(g)}));
+ const rows=Object.entries(worksIndex[lang]).map(([p,[t,b,g]])=>({p,t,b,g,title:searchFold(t),chapter:searchFold(g)}));
+ const rowsByPath=new Map(rows.map(row=>[row.p,row]));
  let number=0,delay=0,shown=8,found=[];
  function render(keep=false){
   let items=document.createDocumentFragment(),first=null;
@@ -70,7 +145,7 @@ function buildLookup(panel,lang,w,listen){
   zone.append(items);if(keep&&first)first.focus()
  }
  function query(){
-  const raw=fold(input.value),counter=++number;clearTimeout(delay);shown=8;
+  const raw=searchFold(input.value),counter=++number;clearTimeout(delay);shown=8;
   const terms=raw.split(' ').filter(Boolean);
   if(!terms.length){found=rows.filter(v=>!v.g);status.innerText=m[0];render();return}
   found=[];
@@ -84,29 +159,19 @@ function buildLookup(panel,lang,w,listen){
   status.innerText=m[1];if(!found.length)zone.replaceChildren();
   delay=setTimeout(async()=>{
    try{
-    const all=await indexText(lang);if(counter!==number||!panel.open)return;
+    const current=()=>counter===number&&panel.open;
+    const matches=await lookupText(lang,raw,terms,current);
+    if(!current())return;
     const hits=new Map(found.map(v=>[v.p,v]));
-    for(const [p,lines]of all){
-     let best,score=0;
-     for(const line of lines){
-      const norm=line[2],exact=norm.includes(raw),test=exact?30:terms.length>1&&terms.every(t=>norm.includes(t))?12:0;
-      if(test>score){best=line;score=test;if(score===30)break}
-     }
-     if(!best)continue;
-     const [id,orig,norm]=best,at=Math.max(0,norm.indexOf(terms[0])),ratio=orig.length/Math.max(1,norm.length);
-     let start=Math.max(0,Math.floor(at*ratio)-42);
-     if(start>0)start=Math.max(0,orig.lastIndexOf(' ',start)+1);
-     let end=Math.min(orig.length,start+150);
-     if(end<orig.length&&orig.lastIndexOf(' ',end)>start+75)end=orig.lastIndexOf(' ',end);
-     const excerpt=(start?'… ':'')+orig.slice(start,end).trim()+(end<orig.length?' …':'');
+    for(const {p,loc,score,snippet} of matches){
      const prev=hits.get(p);
-     if(prev){if(prev.score<80){prev.snippet=excerpt;prev.loc=id;prev.score+=score}continue}
-     const row=rows.find(v=>v.p===p);
-     if(row)hits.set(p,{...row,loc:id,score,snippet:excerpt})
+     if(prev){if(prev.score<80){prev.snippet=snippet;prev.loc=loc;prev.score+=score}continue}
+     const row=rowsByPath.get(p);
+     if(row)hits.set(p,{...row,loc,score,snippet})
     }
     found=Array.from(hits.values()).sort((a,b)=>b.score-a.score);shown=8;
     status.innerText=w[26]+' · '+num(found.length);render()
-   }catch{if(number===counter){status.innerText=m[2];render()}}
+   }catch{if(number===counter&&panel.open){status.innerText=m[2];render()}}
   },155)
  }
  listen(input,'input',query);

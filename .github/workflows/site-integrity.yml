@@ -43,6 +43,9 @@ jobs:
       - name: Verify article-to-book event routing
         run: node tools/analytics_event_integrity.js
 
+      - name: Verify off-main-thread search and article-index parity
+        run: node tools/search_worker_integrity.js
+
       - name: Install HTML parser for reviewed publication protection
         run: python -m pip install --disable-pip-version-check "beautifulsoup4>=4.12,<5" "pypdf>=5,<7"
 
@@ -174,6 +177,10 @@ jobs:
             echo 'Temporary release machinery must not enter the permanent branch.' >&2
             exit 1
           fi
+
+      - name: Review editorial graph and live baseline
+        if: startsWith(github.head_ref, 'review/v13-3-')
+        run: python tools/v13_3_audit.py --live --output /tmp/v13-3-audit.json
 
       - name: Check patch whitespace
         shell: bash

@@ -2,13 +2,13 @@
   "schema_version": 1,
   "project": "ahmed-alhafiz.github.io",
   "source_of_truth": "GitHub",
-  "branch": "review/v13-2-20261225",
-  "head_sha": "a494f21e17aeebc5812373c3da74c7901c67935a",
-  "head_sha_semantics": "Generated candidate checkpoint; final verification/cleanup descendant must pass protected gates.",
-  "status": "v13_2_candidate_verification_pending",
+  "branch": "review/v13-3-20261225",
+  "head_sha": "4a7e6a52f086bb4a74c445fec9c7a477b2cdfc8b",
+  "head_sha_semantics": "Published V13.2 baseline; V13.3 candidate needs new evidence.",
+  "status": "v13_3_candidate_verification_pending",
   "updated_at": "2026-12-25",
-  "current_task": "Remove all manuscript excerpt surfaces and refine buttons.",
-  "next_action": "Open protected PR, verify candidate and publish only after gates pass.",
+  "current_task": "Improve multilingual full-text search responsiveness and audit low-inbound routes, live deployment and static security.",
+  "next_action": "Verify worker and fallback parity, browser search, editorial graph and live audit; merge only after release gates.",
   "latest_site_audit_checkpoint": {
     "verified_at": "2026-10-03T20:54:44+02:00",
     "pull_request": 148,
@@ -1121,5 +1121,14 @@
       "known_matches": 0,
       "generated_sha": "a494f21e17aeebc5812373c3da74c7901c67935a"
     }
+  },
+  "v13_3_checkpoint": {
+    "base": "4a7e6a52f086bb4a74c445fec9c7a477b2cdfc8b",
+    "scope": "Lazy Web Worker for article full-text search, cooperative fallback, stable ranking/snippets, default HTTP caching, Arabic ibn/bin alias, stale result cancellation. No article or book text change.",
+    "blocked": [
+      "Direct Search Console connector subscription ended; use private historical Gmail report where available, no live metrics/indexing claim.",
+      "AdSense rejected 2026-12-23 without specific cause in email; authenticated Sites dashboard needed.",
+      "Real physical device and dedicated deep security scan unavailable in this environment."
+    ]
   }
 }
