@@ -176,6 +176,7 @@ function buildLookup(panel,lang,w,listen){
  }
  listen(input,'input',query);
  listen(panel,'keydown',e=>{
+  if(e.key==='Escape'){e.preventDefault();panel.close();return}
   if(e.key==='Enter'&&e.target===input){e.preventDefault();$('.hit',zone)?.click();return}
   if(!['ArrowUp','ArrowDown'].includes(e.key))return;
   const actions=[input,...$$('.hit,.more-hits',zone)],i=actions.indexOf(document.activeElement);
