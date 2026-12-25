@@ -1,0 +1,186 @@
+{
+  "articles/hearing-voices-in-head/index.html": {
+    "current": {
+      "blob": "855db7630fb040d530d970936dea451855a8f0a1",
+      "patches": [
+        [
+          24004,
+          24068,
+          "ويبيّن أن المشهد بمفرده لا يقدّم دليلًا كافيًا على المسّ."
+        ]
+      ]
+    },
+    "historical": {
+      "blob": "2b3c64bdca3cf5dfcf76bfb0ace431facac538a6",
+      "patches": [
+        [
+          19532,
+          19596,
+          "ويبيّن أن المشهد بمفرده لا يقدّم دليلًا كافيًا على المسّ."
+        ]
+      ]
+    },
+    "expected_search_changes": 1
+  },
+  "en/articles/hearing-voices-in-head/index.html": {
+    "current": {
+      "blob": "f01ca49e48095a898d3a7c8e0b54127da53626f7",
+      "patches": [
+        [
+          29367,
+          29458,
+          "while stressing that the scene itself cannot establish possession."
+        ]
+      ]
+    },
+    "historical": {
+      "blob": "1a95ef5cef7518cf747bfa9cc2179efe1c066889",
+      "patches": [
+        [
+          24929,
+          25020,
+          "while stressing that the scene itself cannot establish possession."
+        ]
+      ]
+    },
+    "expected_search_changes": 1
+  },
+  "de/articles/hearing-voices-in-head/index.html": {
+    "current": {
+      "blob": "59fb018eca695a2e19ab3b6b82afc8af8a043a25",
+      "patches": [
+        [
+          27315,
+          27403,
+          "und macht deutlich, dass die Szene für sich genommen keine Besessenheit belegt."
+        ]
+      ]
+    },
+    "historical": {
+      "blob": "ee48f1bfec1ee1ab5d33597e2087cab24fec54b6",
+      "patches": [
+        [
+          22760,
+          22848,
+          "und macht deutlich, dass die Szene für sich genommen keine Besessenheit belegt."
+        ]
+      ]
+    },
+    "expected_search_changes": 1
+  },
+  "id/articles/mendengar-suara-di-kepala/index.html": {
+    "current": {
+      "blob": "8991190c544d688c9eb5d4cc9f18d40cef4e11a8",
+      "patches": [
+        [
+          34900,
+          35075,
+          "sekaligus menegaskan bahwa adegan tersebut tidak membuktikan kerasukan."
+        ]
+      ]
+    },
+    "historical": {
+      "blob": "df27115aad01e7b5843bd6148d8581246214a746",
+      "patches": [
+        [
+          30567,
+          30742,
+          "sekaligus menegaskan bahwa adegan tersebut tidak membuktikan kerasukan."
+        ]
+      ]
+    },
+    "expected_search_changes": 1
+  },
+  "articles/fear-physical-symptoms-umm-abbas/index.html": {
+    "current": {
+      "blob": "902751f2cd7a6a05737c8d28ca195e94a39e85ef",
+      "patches": [
+        [
+          18727,
+          18849,
+          "وفي المشهد نفسه تعترض مريم على تحوّل معاناتها إلى صراع بين الطبيب والشيخ. ليس موقفها اعتراضًا على الطب ولا على الدين؛ بل اعتراض"
+        ]
+      ]
+    },
+    "historical": {
+      "blob": "89213de630fa58931b9476a1fe341f16228436a9",
+      "patches": [
+        [
+          15010,
+          15132,
+          "وفي المشهد نفسه تعترض مريم على تحوّل معاناتها إلى صراع بين الطبيب والشيخ. ليس موقفها اعتراضًا على الطب ولا على الدين؛ بل اعتراض"
+        ]
+      ]
+    },
+    "expected_search_changes": 1
+  },
+  "en/articles/fear-physical-symptoms-umm-abbas/index.html": {
+    "current": {
+      "blob": "f1eb59ee47587f484fa4ed6421f9cbe2cd5f467c",
+      "patches": [
+        [
+          22014,
+          22127,
+          "In the same scene, Maryam objects to her suffering becoming a dispute between the doctor and the sheikh. Her position"
+        ]
+      ]
+    },
+    "historical": {
+      "blob": "c338470246be8145bd6f2a50efb03c5d8410f624",
+      "patches": [
+        [
+          18302,
+          18415,
+          "In the same scene, Maryam objects to her suffering becoming a dispute between the doctor and the sheikh. Her position"
+        ]
+      ]
+    },
+    "expected_search_changes": 1
+  },
+  "de/articles/fear-physical-symptoms-umm-abbas/index.html": {
+    "current": {
+      "blob": "633c4b45e58577d62f4e35c989e19cc54f9c61d3",
+      "patches": [
+        [
+          21836,
+          21938,
+          "In derselben Szene wehrt sich Maryam dagegen, dass ihr Leiden zum Streit zwischen Arzt und Scheich wird."
+        ]
+      ]
+    },
+    "historical": {
+      "blob": "311ac232bef1ce47e716bab34dae4b761f167f05",
+      "patches": [
+        [
+          18021,
+          18123,
+          "In derselben Szene wehrt sich Maryam dagegen, dass ihr Leiden zum Streit zwischen Arzt und Scheich wird."
+        ]
+      ]
+    },
+    "expected_search_changes": 1
+  },
+  "id/articles/gejala-fisik-karena-takut/index.html": {
+    "current": {
+      "blob": "50ce985c424f4444cd8cc8634d13204c7fc1a4d0",
+      "patches": [
+        [
+          24840,
+          25043,
+          "Dalam adegan yang sama, Maryam menolak jika penderitaannya dijadikan pertentangan antara dokter dan syekh. Sikap itu"
+        ]
+      ]
+    },
+    "historical": {
+      "blob": "b8a2dd45b52deb9f05c2d5f6e5f06be5eb29168b",
+      "patches": [
+        [
+          21239,
+          21442,
+          "Dalam adegan yang sama, Maryam menolak jika penderitaannya dijadikan pertentangan antara dokter dan syekh. Sikap itu"
+        ]
+      ]
+    },
+    "expected_search_changes": 1
+  }
+}
