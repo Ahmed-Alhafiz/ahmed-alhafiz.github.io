@@ -1,0 +1,256 @@
+{
+  "en/articles/how-concepts-form-adam-names-scientific-models/index.html": {
+    "current": {
+      "blob": "76cce96062ca15bbbf08850b91a4213984aa2d8d",
+      "patches": [
+        [
+          32340,
+          32447,
+          "Page 42 of the book explains how placing a name within a structured system makes it possible to locate it, establish relationships and derive predictions."
+        ]
+      ]
+    },
+    "historical": {
+      "blob": "3e1ae508eaa9c660f3bd4d92ac00e369c74e2c63",
+      "patches": [
+        [
+          28288,
+          28395,
+          "Page 42 of the book explains how placing a name within a structured system makes it possible to locate it, establish relationships and derive predictions."
+        ]
+      ]
+    },
+    "expected_search_changes": 1
+  },
+  "articles/how-concepts-form-adam-names-scientific-models/index.html": {
+    "current": {
+      "blob": "eca7690c9ec2759bf02b803121f2a51350917cd9",
+      "patches": [
+        [
+          26648,
+          26716,
+          "توضح ص 42 من الكتاب أن وضع الاسم في نظام معرفي يتيح تحديد موضعه وعلاقاته واستخدامها للتوقع."
+        ]
+      ]
+    },
+    "historical": {
+      "blob": "5ae9756bee0e6d437430a92b31d14fe2a817679e",
+      "patches": [
+        [
+          22506,
+          22574,
+          "توضح ص 42 من الكتاب أن وضع الاسم في نظام معرفي يتيح تحديد موضعه وعلاقاته واستخدامها للتوقع."
+        ]
+      ]
+    },
+    "expected_search_changes": 1
+  },
+  "de/articles/how-concepts-form-adam-names-scientific-models/index.html": {
+    "current": {
+      "blob": "c38d31d31ef74f0d3ad9440a83a5957f59263fb1",
+      "patches": [
+        [
+          27448,
+          27539,
+          "Auf S. 42 erläutert das Buch, wie ein Name innerhalb eines geordneten Systems eine Position und Beziehungen erhält, aus denen sich Vorhersagen ableiten lassen."
+        ]
+      ]
+    },
+    "historical": {
+      "blob": "5b7f5baa45e1d62a6fc584a3c5eda66dac4183c4",
+      "patches": [
+        [
+          22808,
+          22899,
+          "Auf S. 42 erläutert das Buch, wie ein Name innerhalb eines geordneten Systems eine Position und Beziehungen erhält, aus denen sich Vorhersagen ableiten lassen."
+        ]
+      ]
+    },
+    "expected_search_changes": 1
+  },
+  "id/articles/bagaimana-konsep-terbentuk/index.html": {
+    "current": {
+      "blob": "c33e293409fba9f5dc3147854f4f0474b1e28735",
+      "patches": [
+        [
+          31517,
+          31626,
+          "Halaman 42 buku menjelaskan bagaimana penempatan nama dalam sistem yang teratur memungkinkan penentuan posisi, hubungan, dan penyusunan prediksi."
+        ]
+      ]
+    },
+    "historical": {
+      "blob": "9832dbd0d1377d0a9cc59b81cd65bfb326bcc5c6",
+      "patches": [
+        [
+          27078,
+          27187,
+          "Halaman 42 buku menjelaskan bagaimana penempatan nama dalam sistem yang teratur memungkinkan penentuan posisi, hubungan, dan penyusunan prediksi."
+        ]
+      ]
+    },
+    "expected_search_changes": 1
+  },
+  "articles/ai-soul-consciousness-understanding-taklif/index.html": {
+    "current": {
+      "blob": "d1b849f3798cab04d2da79af708e53fdbf1a017a",
+      "patches": [
+        [
+          14408,
+          14533,
+          "يشدد الكتاب في ص 52 على مسؤولية الإنسان عن استعمال الآلة التي يصنعها. لا ينكر هذا الموقف قدرة الآلة؛ بل ينقل مركز السؤال"
+        ],
+        [
+          28639,
+          28666,
+          "فكرة الكتاب عن ضرورة ضبط المعرفة بالمسؤولية"
+        ],
+        [
+          31211,
+          31287,
+          "في ص 51 يعرض الكتاب انتقال الإنسان من التعلم إلى تدريب الآلة. جمال هذه الفكرة أنها"
+        ]
+      ]
+    },
+    "historical": {
+      "blob": "c3d0cbcc05d4ed92a8d8bf9f9a070e014a8c5d2d",
+      "patches": [
+        [
+          11132,
+          11257,
+          "يشدد الكتاب في ص 52 على مسؤولية الإنسان عن استعمال الآلة التي يصنعها. لا ينكر هذا الموقف قدرة الآلة؛ بل ينقل مركز السؤال"
+        ],
+        [
+          24557,
+          24584,
+          "فكرة الكتاب عن ضرورة ضبط المعرفة بالمسؤولية"
+        ],
+        [
+          26930,
+          27006,
+          "في ص 51 يعرض الكتاب انتقال الإنسان من التعلم إلى تدريب الآلة. جمال هذه الفكرة أنها"
+        ]
+      ]
+    },
+    "expected_search_changes": 3
+  },
+  "en/articles/ai-soul-consciousness-understanding-taklif/index.html": {
+    "current": {
+      "blob": "61c0f65eda9076aac74503aaa91134f0cb2c6c6c",
+      "patches": [
+        [
+          16361,
+          16527,
+          "On p. 52, the book emphasizes the human responsibility that accompanies making and using a machine. This does not dismiss the machine's ability;"
+        ],
+        [
+          35695,
+          35733,
+          "the book's idea of knowledge governed by responsibility,"
+        ],
+        [
+          39049,
+          39148,
+          "On p. 51 the book describes the transition from human learning to the training of machines. The beauty of this idea lies"
+        ]
+      ]
+    },
+    "historical": {
+      "blob": "d117e95a0a630d6ef35b6183956541496ae9205a",
+      "patches": [
+        [
+          13187,
+          13353,
+          "On p. 52, the book emphasizes the human responsibility that accompanies making and using a machine. This does not dismiss the machine's ability;"
+        ],
+        [
+          31715,
+          31753,
+          "the book's idea of knowledge governed by responsibility,"
+        ],
+        [
+          34870,
+          34969,
+          "On p. 51 the book describes the transition from human learning to the training of machines. The beauty of this idea lies"
+        ]
+      ]
+    },
+    "expected_search_changes": 3
+  },
+  "id/articles/ai-ruh-kesadaran-taklif/index.html": {
+    "current": {
+      "blob": "765e53e5aa58b34305ade26a6a71697126c1dc4f",
+      "patches": [
+        [
+          12373,
+          12522,
+          "Pada hlm. 52, buku tersebut menekankan tanggung jawab manusia atas pembuatan dan penggunaan mesin."
+        ],
+        [
+          35758,
+          35808,
+          "gagasan buku mengenai ilmu yang disertai tanggung jawab"
+        ],
+        [
+          39888,
+          40001,
+          "Pada hlm. 51, buku itu menggambarkan peralihan dari proses belajar manusia menuju pelatihan mesin. Keindahan gagasan ini"
+        ]
+      ]
+    },
+    "historical": {
+      "blob": "6467dd8174f378369dbab7364ac7774f540e53aa",
+      "patches": [
+        [
+          9418,
+          9567,
+          "Pada hlm. 52, buku tersebut menekankan tanggung jawab manusia atas pembuatan dan penggunaan mesin."
+        ],
+        [
+          31350,
+          31400,
+          "gagasan buku mengenai ilmu yang disertai tanggung jawab"
+        ],
+        [
+          35140,
+          35253,
+          "Pada hlm. 51, buku itu menggambarkan peralihan dari proses belajar manusia menuju pelatihan mesin. Keindahan gagasan ini"
+        ]
+      ]
+    },
+    "expected_search_changes": 3
+  },
+  "de/articles/ai-soul-consciousness-understanding-taklif/index.html": {
+    "current": {
+      "blob": "ce5aacc6e7cdf2d1c53574444c4b64d3b6a534d6",
+      "patches": [
+        [
+          11945,
+          12041,
+          "Auf S. 52 betont das Buch die Verantwortung, die den Menschen beim Bau und Gebrauch von Maschinen zukommt."
+        ],
+        [
+          31957,
+          32042,
+          "Auf S. 51 beschreibt das Buch den Übergang vom menschlichen Lernen zum Training von Maschinen."
+        ]
+      ]
+    },
+    "historical": {
+      "blob": "92990b740d0e53ba6f5805a60da044d723f3bb80",
+      "patches": [
+        [
+          8773,
+          8869,
+          "Auf S. 52 betont das Buch die Verantwortung, die den Menschen beim Bau und Gebrauch von Maschinen zukommt."
+        ],
+        [
+          27505,
+          27590,
+          "Auf S. 51 beschreibt das Buch den Übergang vom menschlichen Lernen zum Training von Maschinen."
+        ]
+      ]
+    },
+    "expected_search_changes": 2
+  }
+}
