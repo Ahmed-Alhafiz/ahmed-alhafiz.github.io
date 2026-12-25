@@ -248,23 +248,60 @@ def english_anchor(source,target,label):
     assert js('return document.documentElement.lang')=='en'
 
 
-def home_novel_link(route):
+def home_question_portal(route):
     open_page(route)
     assert not all_('main [data-open="passage"]') and not all_('dialog#passage') and not all_('.opening .prologue blockquote'),route
-    assert all_('.opening .hero-teaser'),route
-    links=all_('main .opening .heroacts a.novel-link')
-    assert len(links)==1,route
-    a=links[0]
-    target=urlsplit(a.get_attribute('href')).path
-    expected=(route if route in ('/en/','/de/') else '/')+'books/kitab-al-kutub/'
-    assert target==expected and a.is_displayed(),(route,target,expected)
-    assert js("return parseFloat(getComputedStyle(arguments[0]).borderRadius)>=7",a),route
-    assert js('''const r=arguments[0].getBoundingClientRect();return r.width>0&&r.height>=43&&r.left>=-1&&r.right<=innerWidth+1''',a),route
-    if route=='/id/':
-        assert 'Dalam bahasa Arab' in a.text and a.get_attribute('hreflang')=='ar'
+    root=find('[data-question-hero]')
+    assert root.is_displayed()
+    model=js("return JSON.parse(document.getElementById('question-hero-data').textContent)")
+    qs=model['questions'];assert len(qs)==30
+    a=find('[data-hero-link]');nxt=find('[data-hero-next]');prev=find('[data-hero-prev]')
+    first=a.get_attribute('data-question-id')
+    start=next(i for i,q in enumerate(qs) if q['id']==first)
+    seen=set();heights=[]
+    for offset in range(30):
+        q=qs[(start+offset)%30]
+        wait.until(lambda _:a.get_attribute('data-question-id')==q['id'])
+        assert a.get_attribute('href')==BASE+q['href'],(route,q['id'],'destination')
+        assert find('[data-hero-question]').text==q['question'],(route,q['id'],'question')
+        assert find('[data-hero-category]').text==q['category'] and find('[data-hero-cta]').text==q['cta'],(route,q['id'],'labels')
+        assert js("return document.querySelector('[data-hero-count]').getAttribute('aria-label').length>0")
+        art=q['art']
+        wait.until(lambda _:js("const e=document.querySelector('.question-hero img');return e.complete&&e.naturalWidth>0&&new URL(e.currentSrc).pathname===arguments[0]||e.complete&&e.naturalWidth>0&&new URL(e.currentSrc).pathname===arguments[1]",f'/a/{art}-s.webp',f'/a/{art}.webp'))
+        assert js("""const r=document.querySelector('.question-hero'),q=r.querySelector('.hero-teaser').getBoundingClientRect(),a=r.querySelector('[data-hero-link]').getBoundingClientRect(),p=r.querySelector('[data-hero-controls]').getBoundingClientRect();
+          return document.documentElement.scrollWidth<=innerWidth+1&&q.width>0&&q.height>0&&q.bottom<=a.top+1&&a.bottom<=p.top+1&&
+            [...r.querySelectorAll('button,a[href]')].every(e=>{const b=e.getBoundingClientRect();return b.width>=44&&b.height>=43&&b.left>=-1&&b.right<=innerWidth+1})&&parseFloat(getComputedStyle(r.querySelector('[data-hero-link]')).borderRadius)>=7"""),(route,q['id'],'hero geometry')
+        heights.append(js("return document.querySelector('.question-hero').getBoundingClientRect().height"))
+        seen.add(q['id'])
+        if q['id'] in ('q01','q02','q05','q10') and js('return innerWidth') in (390,1440):
+            js('scrollTo(0,0)');js('return document.fonts.ready')
+            driver.save_screenshot(str(OUT/f"question-portal-{model['lang']}-{js('return innerWidth')}-{q['id']}.png"))
+        click(nxt)
+    assert len(seen)==30 and a.get_attribute('data-question-id')==first,(route,'cycle/wrap')
+    click(prev);assert a.get_attribute('data-question-id')==qs[(start-1)%30]['id']
+    click(nxt);assert a.get_attribute('data-question-id')==first
+    expected=qs[start]['href']
+    print('QUESTION_HERO_BROWSER',json.dumps({'route':route,'viewport':js('return innerWidth'),'states':len(seen),'min_height':min(heights),'max_height':max(heights)}),flush=True)
+    assert not all_('script[src*="googletagmanager"]')
     click(a)
     wait.until(lambda _:urlsplit(driver.current_url).path==expected)
-    assert all_('main.book #about-book'),route
+    assert all_('main.reader,main.book'),(route,expected)
+
+def question_no_js(route):
+    driver.execute_cdp_cmd('Emulation.setScriptExecutionDisabled',{'value':True})
+    try:
+        driver.get(BASE+route+'?no_script_question_portal=1')
+        hero=find('[data-question-hero]')
+        link=find('[data-hero-link]')
+        assert hero.is_displayed() and link.is_displayed()
+        assert link.get_attribute('data-question-id')=='q01'
+        assert not find('[data-hero-controls]').is_displayed()
+        expected=(route if route!='/id/' else '/id/')+'articles/'+('sebelum-big-bang/' if route=='/id/' else 'before-big-bang-science-limits/')
+        assert urlsplit(link.get_attribute('href')).path==expected
+        link.click()
+        wait.until(lambda _:urlsplit(driver.current_url).path==expected)
+        assert all_('main.reader')
+    finally:driver.execute_cdp_cmd('Emulation.setScriptExecutionDisabled',{'value':False})
 
 def book_synopsis(route):
     open_page(route)
@@ -455,11 +492,14 @@ try:
         viewport(w,h)
         for prefix in ('','/en','/de','/id'):
             route=prefix+'/'
-            case(f'{w}px home novel link {route}',lambda route=route:home_novel_link(route))
+            case(f'{w}px question portal {route}',lambda route=route:home_question_portal(route))
         for prefix in ('','/en','/de'):
             for slug in ('umm-abbas','sirou-fi-alard','kitab-al-kutub','juhayman'):
                 route=f'{prefix}/books/{slug}/'
                 case(f'{w}px book synopsis {route}',lambda route=route:book_synopsis(route))
+    viewport(390,844)
+    for route in ('/','/en/','/de/','/id/'):
+        case('Question portal no-JS '+route,lambda route=route:question_no_js(route))
     viewport(390,844)
     for route,lang in (('/','ar'),('/en/','en'),('/de/','de'),('/id/','id')):
         case('V13.3 lookup '+lang,lambda route=route,lang=lang:lookup_search(route,lang))

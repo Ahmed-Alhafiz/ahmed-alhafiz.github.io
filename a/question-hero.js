@@ -51,19 +51,22 @@
   function record(event){
     if(!canMeasure())return false;
     const q=questions[current];
-    window.gtag('event',event,{question_id:q.id,lang});
-    return true;
+    try{window.gtag('event',event,{question_id:q.id,lang});return true}
+    catch(_){return false}
   }
   function impression(){
     if(!visible||document.visibilityState==='hidden')return;
+    const r=link.getBoundingClientRect();
+    const inView=Math.max(0,Math.min(innerHeight,r.bottom)-Math.max(0,r.top));
+    if(r.height<=0||inView<r.height/2)return;
     const id=questions[current].id;
     if(!shown.has(id)&&record('homepage_question_view'))shown.add(id);
   }
   function paint(index){
     current=(index+questions.length)%questions.length;
     const q=questions[current];
-    category.textContent=q.category;
-    question.textContent=q.question;
+    if(category.textContent!==q.category)category.textContent=q.category;
+    if(question.textContent!==q.question)question.textContent=q.question;
     link.setAttribute('href',q.href);
     link.dataset.questionId=q.id;
     cta.textContent=q.cta;
