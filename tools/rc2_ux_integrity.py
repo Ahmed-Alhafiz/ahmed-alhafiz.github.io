@@ -11,6 +11,7 @@ import json
 import hashlib
 from bs4 import BeautifulSoup
 from book_synopsis_integrity import verify as verify_book_synopses
+from no_book_excerpts import verify as verify_no_book_excerpts
 
 ROOT=Path(__file__).resolve().parents[1]
 LOCALES=('ar','en','de','id')
@@ -58,6 +59,7 @@ def cover(img,slug,context,full=False):
 def main():
     portrait_assets()
     verify_book_synopses()
+    verify_no_book_excerpts()
     pages=sorted(p for p in ROOT.rglob('*.html') if '.git' not in p.parts and p.name not in {'404.html','google904951439b331720.html'})
     check(len(pages)>=307,'public page inventory incomplete')
     cards=0;errors=[]
@@ -102,8 +104,8 @@ def main():
                 cover(b.select_one('button.displayCover img'),slug,route)
                 cover(b.select_one('dialog#fullcover img.original-cover.full'),slug,route,True)
                 check(bool(b.select_one('#ordering'))==(slug in {'umm-abbas','sirou-fi-alard'}),route+' publication/order status drift')
-                check(b.select_one('button[data-open=passage]') is not None,route+' excerpt missing')
-                check(b.select_one('dialog#passage') is not None,route+' excerpt destination missing')
+                check(not b.select('[data-open=passage],dialog#passage,.bookinfo figure'),route+' manuscript excerpt remains')
+                check(b.select_one('.bookacts a[href]') is not None,route+' book action missing')
         except (AssertionError,AttributeError,ValueError) as e:errors.append(str(e))
     check(cards>=44,'book card count incomplete')
     if errors:raise SystemExit('\n'.join(errors))

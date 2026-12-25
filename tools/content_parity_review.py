@@ -106,6 +106,8 @@ def blocks(soup, old):
         return []
     out = []
     for el in root.select(BLOCKS):
+        if el.find_parent("dialog", id="passage"):
+            continue
         # Avoid counting nested list/table elements twice and retain source
         # material in warnings, figures, references and related sections.
         if el.select_one(BLOCKS):

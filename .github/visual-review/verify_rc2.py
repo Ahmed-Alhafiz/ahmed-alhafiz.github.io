@@ -89,6 +89,7 @@ def snapshot(name):
 
 def geometry(route):
     open_page(route)
+    assert not all_('[data-open=passage],dialog#passage'),route
     footer_geometry(route)
     info=js('''const h=document.querySelector('header.mast'),ids=[...document.querySelectorAll('[id]')].map(e=>e.id);
       const nav=h?.querySelector('nav');
@@ -230,7 +231,8 @@ def english_anchor(source,target,label):
 
 def home_novel_link(route):
     open_page(route)
-    assert not all_('main [data-open="passage"]') and not all_('dialog#passage'),route
+    assert not all_('main [data-open="passage"]') and not all_('dialog#passage') and not all_('.opening .prologue blockquote'),route
+    assert all_('.opening .hero-teaser'),route
     links=all_('main .opening .heroacts a.novel-link')
     assert len(links)==1,route
     a=links[0]
@@ -256,7 +258,15 @@ def book_synopsis(route):
       return p.length>=3&&p.every(e=>{const r=e.getBoundingClientRect();return e.innerText.trim().length>0&&r.width>0&&r.height>0&&r.left>=-1&&r.right<=innerWidth+1})&&document.documentElement.scrollWidth<=innerWidth+1'''),route
     click(summary)
     wait.until(lambda _:not js('return arguments[0].parentElement.open',summary))
-    assert all_('main button[data-open="passage"]') and all_('dialog#passage'),route
+    assert not all_('main [data-open="passage"]') and not all_('dialog#passage') and not all_('.bookinfo figure'),route
+    links=all_('main .bookacts a[href]')
+    assert links,route
+    assert js("""return [...document.querySelectorAll('main .bookacts a')].every(e=>{const r=e.getBoundingClientRect(),s=getComputedStyle(e);return r.width>=44&&r.height>=44&&r.left>=-1&&r.right<=innerWidth+1&&parseFloat(s.borderRadius)>=7})"""),route
+    action=next(e for e in links if urlsplit(e.get_attribute('href')).fragment in ('ordering','research'))
+    fragment=urlsplit(action.get_attribute('href')).fragment
+    click(action)
+    wait.until(lambda _:urlsplit(driver.current_url).fragment==fragment)
+    assert js('return !!document.getElementById(arguments[0])',fragment),route
 
 def privacy(route):
     open_page(route);click(find('[data-analytics-consent-reset]'))

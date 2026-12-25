@@ -1010,3 +1010,67 @@ html[lang=id] .readbar .destination{line-height:1.25}
 .end .footer-channels a,.end small .footer-identity{min-height:44px;min-width:44px;margin-inline-start:0;white-space:normal;overflow-wrap:anywhere}
 .end .footer-channels a:last-child:before,.end small .footer-identity:before{content:none}
 .end small .footer-identity{font-size:inherit;color:inherit}
+
+/* V13.2 — restrained, touch-friendly actions; no manuscript excerpts. */
+.opening .prologue .hero-teaser {
+  color: #fff4df; font: 700 clamp(27px,6.1vw,38px)/1.52 var(--h);
+  text-wrap: balance; margin: 8px auto 16px; max-width: 550px;
+}
+@media(min-width:800px){
+  .opening .prologue .hero-teaser { font-size:clamp(35px,3.55vw,49px); margin:15px 0 24px; }
+}
+.home .heroacts .novel-link,
+.book .bookacts > a,
+.home-author-intro .actions > a,
+.biocard .actions > a,
+.reader .closing > a.cta {
+  display:inline-flex; align-items:center; justify-content:center;
+  min-height:48px; min-width:44px; max-width:100%;
+  padding:10px 19px; border:1px solid color-mix(in srgb,var(--gold) 60%,transparent);
+  border-radius:8px; gap:9px; text-align:center; text-decoration:none;
+  line-height:1.55; white-space:normal; overflow-wrap:anywhere;
+  color:var(--gold); background:var(--panel);
+  transition:background-color .18s,border-color .18s,color .18s;
+}
+.home .heroacts .novel-link{
+  background:#151519dd; color:#f6ebd9; border-color:#c5a36d;
+  padding-inline:24px;
+}
+.book .bookacts { display:flex; flex-wrap:wrap; gap:10px; align-items:stretch; }
+.book .bookacts > a.readlink,
+.book .bookacts > a:only-child,
+.home-author-intro .actions > a.primary {
+  background:var(--paper); color:var(--ink); border-color:var(--paper);
+  font-weight:600; box-shadow:0 3px 12px #0002;
+}
+.book .bookacts > a.under { text-decoration:none; margin:0; }
+.book .bookacts > a:hover,
+.home-author-intro .actions > a:hover,
+.biocard .actions > a:hover,
+.reader .closing > a.cta:hover,
+.home .heroacts .novel-link:hover {
+  background:var(--gold); color:var(--ink); border-color:var(--gold);
+}
+.book .displayCover .zoom-hint {
+  align-self:center; justify-content:center; min-height:44px;
+  padding:5px 13px; border:1px solid var(--line); border-radius:7px;
+  color:var(--soft); background:var(--panel);
+}
+.book .displayCover:hover .zoom-hint {border-color:var(--gold);color:var(--gold)}
+.book #ordering .contact{
+  border:1px solid var(--line); border-radius:8px; padding:12px 14px;
+  min-height:48px; margin-block:8px; background:var(--panel);
+  text-decoration:none; transition:border-color .18s,background-color .18s;
+}
+.book #ordering .contact:hover{border-color:var(--gold);background:var(--tint)}
+.book #ordering .contact bdi{min-width:0;overflow-wrap:anywhere}
+@media(max-width:480px){
+  .book .bookacts > a{flex:1 1 135px}
+  .book .bookacts > a:only-child{flex:0 1 auto;min-width:min(100%,190px)}
+  .home-author-intro .actions{gap:9px}
+  .home-author-intro .actions > a{flex:1 1 120px;padding-inline:12px}
+}
+@media(prefers-reduced-motion:reduce){
+  .home .heroacts .novel-link,.book .bookacts>a,.home-author-intro .actions>a,
+  .biocard .actions>a,.reader .closing>a.cta,.book #ordering .contact{transition:none}
+}

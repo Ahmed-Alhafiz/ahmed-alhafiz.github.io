@@ -45,7 +45,8 @@ def verify():
             obj = json.loads(script.string)
             books.extend(n for n in obj.get("@graph",[obj]) if n.get("@type")=="Book")
         assert len(books)==1 and books[0]["description"]==want["meta"], path
-        assert page.select_one('main button[data-open="passage"]') and page.select_one("dialog#passage"), (path,"book excerpt lost")
+        assert not page.select('[data-open="passage"], dialog#passage, .bookinfo figure'), (path,"manuscript excerpt survived")
+        assert page.select_one(".bookacts a[href]") and page.select_one("dialog#fullcover"), (path,"book actions or cover lost")
     print("BOOK_SYNOPSIS_INTEGRITY: 4 home openings, 4 Indonesian teasers, 12 localized synopses and metadata passed.")
 
 if __name__ == "__main__":
