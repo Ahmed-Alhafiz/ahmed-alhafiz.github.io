@@ -1,0 +1,524 @@
+{
+  "base": "e1be105b61c8d738b106ab47d9e9edabc517d467",
+  "history": "940d2bd428b51d212ac3300876f185ef3bc64773",
+  "pages": {
+    "articles/umm-abbas-family-fear/index.html": {
+      "current": {
+        "blob": "ca8bcd4ab0aaa1d30b717bff85b7130ae19ae50a",
+        "patches": [
+          [
+            12973,
+            13048,
+            "يؤكد في ص194 ضرورة استمرار هذه الرعاية. ليست أهمية هذه الإشارة"
+          ],
+          [
+            13166,
+            13253,
+            "وفي ص200 يعيد ترتيب الاهتمام بأن يقدّم رعاية مريم على حسم سبب ما يحدث لها."
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "9ad8d927dbd04beaf2d10c00ff86df16515668e4",
+        "patches": [
+          [
+            9297,
+            9372,
+            "يؤكد في ص194 ضرورة استمرار هذه الرعاية. ليست أهمية هذه الإشارة"
+          ],
+          [
+            9459,
+            9546,
+            "وفي ص200 يعيد ترتيب الاهتمام بأن يقدّم رعاية مريم على حسم سبب ما يحدث لها."
+          ]
+        ]
+      },
+      "expected_search_changes": 2
+    },
+    "en/articles/umm-abbas-family-fear/index.html": {
+      "current": {
+        "blob": "f48fb0ffd77f89920a8cdf8e27e4f4c2a071b1ae",
+        "patches": [
+          [
+            14425,
+            14578,
+            "On manuscript page 194, he reiterates the need for continued medical care. This stance matters"
+          ],
+          [
+            14750,
+            14890,
+            "On page 200, he puts Maryam’s welfare ahead of settling the question of its cause."
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "6f0258ab331e87a64ad6a44b1d1e5bd070a69621",
+        "patches": [
+          [
+            10814,
+            10967,
+            "On manuscript page 194, he reiterates the need for continued medical care. This stance matters"
+          ],
+          [
+            11108,
+            11248,
+            "On page 200, he puts Maryam’s welfare ahead of settling the question of its cause."
+          ]
+        ]
+      },
+      "expected_search_changes": 2
+    },
+    "de/articles/umm-abbas-family-fear/index.html": {
+      "current": {
+        "blob": "4c0d02fcdf8992a9410282ff3766283690ab04a7",
+        "patches": [
+          [
+            15018,
+            15170,
+            "Auf Manuskriptseite 194 unterstreicht er, dass die medizinische Betreuung fortgesetzt werden muss. Diese Haltung"
+          ],
+          [
+            15330,
+            15496,
+            "Auf Seite 200 stellt er Maryams Wohlergehen über die Frage nach der Ursache."
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "f7c936ef3477d22eb4da8c084d558639097230d8",
+        "patches": [
+          [
+            11437,
+            11589,
+            "Auf Manuskriptseite 194 unterstreicht er, dass die medizinische Betreuung fortgesetzt werden muss. Diese Haltung"
+          ],
+          [
+            11718,
+            11884,
+            "Auf Seite 200 stellt er Maryams Wohlergehen über die Frage nach der Ursache."
+          ]
+        ]
+      },
+      "expected_search_changes": 2
+    },
+    "id/articles/novel-umm-abbas/index.html": {
+      "current": {
+        "blob": "faf16bdcc5731d3d5858db842d2864805b991e3e",
+        "patches": [
+          [
+            17709,
+            17850,
+            "Pada halaman 194 ia menegaskan perlunya melanjutkan perawatan medis."
+          ],
+          [
+            18117,
+            18339,
+            "Pada halaman 200 ia menata kembali prioritas dengan mendahulukan kesejahteraan Maryam daripada kepastian mengenai penyebabnya."
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "35310cf58f1cd5236863fdf8e52fafab902b09a0",
+        "patches": [
+          [
+            14259,
+            14400,
+            "Pada halaman 194 ia menegaskan perlunya melanjutkan perawatan medis."
+          ],
+          [
+            14636,
+            14858,
+            "Pada halaman 200 ia menata kembali prioritas dengan mendahulukan kesejahteraan Maryam daripada kepastian mengenai penyebabnya."
+          ]
+        ]
+      },
+      "expected_search_changes": 2
+    },
+    "articles/hearing-voices-in-head/index.html": {
+      "current": {
+        "blob": "855db7630fb040d530d970936dea451855a8f0a1",
+        "patches": [
+          [
+            24004,
+            24068,
+            "ويبيّن أن المشهد بمفرده لا يقدّم دليلًا كافيًا على المسّ."
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "2b3c64bdca3cf5dfcf76bfb0ace431facac538a6",
+        "patches": [
+          [
+            19532,
+            19596,
+            "ويبيّن أن المشهد بمفرده لا يقدّم دليلًا كافيًا على المسّ."
+          ]
+        ]
+      },
+      "expected_search_changes": 1
+    },
+    "en/articles/hearing-voices-in-head/index.html": {
+      "current": {
+        "blob": "f01ca49e48095a898d3a7c8e0b54127da53626f7",
+        "patches": [
+          [
+            29367,
+            29458,
+            "while stressing that the scene itself cannot establish possession."
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "1a95ef5cef7518cf747bfa9cc2179efe1c066889",
+        "patches": [
+          [
+            24929,
+            25020,
+            "while stressing that the scene itself cannot establish possession."
+          ]
+        ]
+      },
+      "expected_search_changes": 1
+    },
+    "de/articles/hearing-voices-in-head/index.html": {
+      "current": {
+        "blob": "59fb018eca695a2e19ab3b6b82afc8af8a043a25",
+        "patches": [
+          [
+            27315,
+            27403,
+            "und macht deutlich, dass die Szene für sich genommen keine Besessenheit belegt."
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "ee48f1bfec1ee1ab5d33597e2087cab24fec54b6",
+        "patches": [
+          [
+            22760,
+            22848,
+            "und macht deutlich, dass die Szene für sich genommen keine Besessenheit belegt."
+          ]
+        ]
+      },
+      "expected_search_changes": 1
+    },
+    "id/articles/mendengar-suara-di-kepala/index.html": {
+      "current": {
+        "blob": "8991190c544d688c9eb5d4cc9f18d40cef4e11a8",
+        "patches": [
+          [
+            34900,
+            35075,
+            "sekaligus menegaskan bahwa adegan tersebut tidak membuktikan kerasukan."
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "df27115aad01e7b5843bd6148d8581246214a746",
+        "patches": [
+          [
+            30567,
+            30742,
+            "sekaligus menegaskan bahwa adegan tersebut tidak membuktikan kerasukan."
+          ]
+        ]
+      },
+      "expected_search_changes": 1
+    },
+    "articles/fear-physical-symptoms-umm-abbas/index.html": {
+      "current": {
+        "blob": "902751f2cd7a6a05737c8d28ca195e94a39e85ef",
+        "patches": [
+          [
+            18727,
+            18849,
+            "وفي المشهد نفسه تعترض مريم على تحوّل معاناتها إلى صراع بين الطبيب والشيخ. ليس موقفها اعتراضًا على الطب ولا على الدين؛ بل اعتراض"
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "89213de630fa58931b9476a1fe341f16228436a9",
+        "patches": [
+          [
+            15010,
+            15132,
+            "وفي المشهد نفسه تعترض مريم على تحوّل معاناتها إلى صراع بين الطبيب والشيخ. ليس موقفها اعتراضًا على الطب ولا على الدين؛ بل اعتراض"
+          ]
+        ]
+      },
+      "expected_search_changes": 1
+    },
+    "en/articles/fear-physical-symptoms-umm-abbas/index.html": {
+      "current": {
+        "blob": "f1eb59ee47587f484fa4ed6421f9cbe2cd5f467c",
+        "patches": [
+          [
+            22014,
+            22127,
+            "In the same scene, Maryam objects to her suffering becoming a dispute between the doctor and the sheikh. Her position"
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "c338470246be8145bd6f2a50efb03c5d8410f624",
+        "patches": [
+          [
+            18302,
+            18415,
+            "In the same scene, Maryam objects to her suffering becoming a dispute between the doctor and the sheikh. Her position"
+          ]
+        ]
+      },
+      "expected_search_changes": 1
+    },
+    "de/articles/fear-physical-symptoms-umm-abbas/index.html": {
+      "current": {
+        "blob": "633c4b45e58577d62f4e35c989e19cc54f9c61d3",
+        "patches": [
+          [
+            21836,
+            21938,
+            "In derselben Szene wehrt sich Maryam dagegen, dass ihr Leiden zum Streit zwischen Arzt und Scheich wird."
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "311ac232bef1ce47e716bab34dae4b761f167f05",
+        "patches": [
+          [
+            18021,
+            18123,
+            "In derselben Szene wehrt sich Maryam dagegen, dass ihr Leiden zum Streit zwischen Arzt und Scheich wird."
+          ]
+        ]
+      },
+      "expected_search_changes": 1
+    },
+    "id/articles/gejala-fisik-karena-takut/index.html": {
+      "current": {
+        "blob": "50ce985c424f4444cd8cc8634d13204c7fc1a4d0",
+        "patches": [
+          [
+            24840,
+            25043,
+            "Dalam adegan yang sama, Maryam menolak jika penderitaannya dijadikan pertentangan antara dokter dan syekh. Sikap itu"
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "b8a2dd45b52deb9f05c2d5f6e5f06be5eb29168b",
+        "patches": [
+          [
+            21239,
+            21442,
+            "Dalam adegan yang sama, Maryam menolak jika penderitaannya dijadikan pertentangan antara dokter dan syekh. Sikap itu"
+          ]
+        ]
+      },
+      "expected_search_changes": 1
+    },
+    "articles/evil-eye-envy-signs/index.html": {
+      "current": {
+        "blob": "2cb37976b1c930b1db7b614928e313f0ad81bcf7",
+        "patches": [
+          [
+            15149,
+            15184,
+            "فيربط الأب سخريتها بخوفها."
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "57233c1264bdfb954ea67a22df88d7c0f8a5dd1a",
+        "patches": [
+          [
+            11467,
+            11502,
+            "فيربط الأب سخريتها بخوفها."
+          ]
+        ]
+      },
+      "expected_search_changes": 1
+    },
+    "en/articles/evil-eye-envy-signs/index.html": {
+      "current": {
+        "blob": "42fcad1aef36246257252401245dfcdf2b8d2f2e",
+        "patches": [
+          [
+            18205,
+            18264,
+            "The father attributes her mockery to fear."
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "2dea659b29220e5a66b9945895545196e533ec0c",
+        "patches": [
+          [
+            14626,
+            14685,
+            "The father attributes her mockery to fear."
+          ]
+        ]
+      },
+      "expected_search_changes": 1
+    },
+    "de/articles/evil-eye-envy-signs/index.html": {
+      "current": {
+        "blob": "704682f5ec7dd586114a4343633c9c5c285511ff",
+        "patches": [
+          [
+            17345,
+            17400,
+            "Der Vater führt ihren Spott auf ihre Angst zurück."
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "83226100433e1e71745124a5c6fbcd47fa5b61f8",
+        "patches": [
+          [
+            13637,
+            13692,
+            "Der Vater führt ihren Spott auf ihre Angst zurück."
+          ]
+        ]
+      },
+      "expected_search_changes": 1
+    },
+    "id/articles/ciri-ciri-ain-hasad/index.html": {
+      "current": {
+        "blob": "d3c8df07037036144bea407aa5579df9a678c56d",
+        "patches": [
+          [
+            22686,
+            22817,
+            "Sang ayah mengaitkan sindirannya dengan rasa takut."
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "ebd9b634682497e6c2b561dcd74b8fa695a0175e",
+        "patches": [
+          [
+            18981,
+            19112,
+            "Sang ayah mengaitkan sindirannya dengan rasa takut."
+          ]
+        ]
+      },
+      "expected_search_changes": 1
+    },
+    "articles/cyberbullying-university-rumor-stigma/index.html": {
+      "current": {
+        "blob": "d77d0e665f6e96af665c76a4bf4126d267efde53",
+        "patches": [
+          [
+            15574,
+            15593,
+            "هي تصرّح بأنها لا تعرف ما حدث،"
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "5be76bc076f5c6cd80a3be1727170b5f629b515c",
+        "patches": [
+          [
+            11618,
+            11637,
+            "هي تصرّح بأنها لا تعرف ما حدث،"
+          ]
+        ]
+      },
+      "expected_search_changes": 1
+    },
+    "en/articles/cyberbullying-university-rumor-stigma/index.html": {
+      "current": {
+        "blob": "11664cfcd788dfbecbefdbab9ec197c31084ec88",
+        "patches": [
+          [
+            16359,
+            16384,
+            "She explains that she does not know what happened,"
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "70a7e9b4411d148f170b764c687d8e5a876542e5",
+        "patches": [
+          [
+            12731,
+            12756,
+            "She explains that she does not know what happened,"
+          ]
+        ]
+      },
+      "expected_search_changes": 1
+    },
+    "id/articles/cyberbullying-di-kampus/index.html": {
+      "current": {
+        "blob": "a984a5d521920da1c719d0b246adaff30db50b0d",
+        "patches": [
+          [
+            19678,
+            19711,
+            "Maryam menyatakan bahwa ia tidak mengetahui apa yang terjadi;"
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "bf453bd67feb0a2671ae3571d4e773ed13531650",
+        "patches": [
+          [
+            16123,
+            16156,
+            "Maryam menyatakan bahwa ia tidak mengetahui apa yang terjadi;"
+          ]
+        ]
+      },
+      "expected_search_changes": 1
+    },
+    "de/articles/cyberbullying-university-rumor-stigma/index.html": {
+      "current": {
+        "blob": "d2ebdd3cf1646210dfd43f0700f88fb857edcbcf",
+        "patches": [
+          [
+            18045,
+            18074,
+            "Sie erklärt, dass sie nicht weiß, was geschehen ist."
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "b331d9007a0bd3d0e7d2f12e08a95fbd751d86db",
+        "patches": [
+          [
+            14358,
+            14387,
+            "Sie erklärt, dass sie nicht weiß, was geschehen ist."
+          ]
+        ]
+      },
+      "expected_search_changes": 1
+    }
+  },
+  "search": {
+    "search-ar.json": {
+      "blob": "a0027d1b17483f832bdc1225c4c03405c356b091",
+      "routes": []
+    },
+    "search-en.json": {
+      "blob": "88b9c124b5c6e1e25740575a4d985bf71401afb9",
+      "routes": []
+    },
+    "search-de.json": {
+      "blob": "ae7d187f1ae65d5908f6b8666277004b6ca14bd6",
+      "routes": []
+    },
+    "search-id.json": {
+      "blob": "eaeae99a2dc23756918e537c93d176d22fb746fe",
+      "routes": []
+    }
+  }
+}
