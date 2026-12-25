@@ -15,6 +15,7 @@ import unicodedata
 from urllib.parse import urljoin, urlsplit, unquote
 
 from bs4 import BeautifulSoup
+from book_synopsis_integrity import allowed_id_synopsis
 
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = "https://ahmedalhafiz.com"
@@ -159,6 +160,8 @@ def main():
             before, after = raw_text(node), raw_text(b[key])
             if before == after:
                 COUNTS["exact_units"] += 1
+            elif allowed_id_synopsis(path,key,before,after):
+                COUNTS["author_approved_synopsis_updates"] += 1
             elif norm(before) == norm(after):
                 issue("whitespace_unit", path, attr=key[0], unit=key[1])
             elif norm(before) == norm(annotated_text(b[key])):

@@ -2,13 +2,13 @@
   "schema_version": 1,
   "project": "ahmed-alhafiz.github.io",
   "source_of_truth": "GitHub",
-  "branch": "review/v13-rc2-20261224",
-  "head_sha": "4172775eb5db3c7c359f3781087a22250f1fad97",
-  "head_sha_semantics": "Last fully audited source commit; final documentation-only descendant carries this checkpoint.",
-  "status": "v13_rc2_final_policy_pending",
-  "updated_at": "2026-12-24",
-  "current_task": "Publish author-authorized V13 RC2 via protected PR #305 after all required gates pass.",
-  "next_action": "Confirm six required checks on documentation-only descendant, merge #305, verify Pages deployment and live site.",
+  "branch": "review/v13-1-20261225",
+  "head_sha": "3fada3d209df134524dca505f358d50f23ec8344",
+  "head_sha_semantics": "Author-synopsis content checkpoint; subsequent verification and documentation commit must pass release gates.",
+  "status": "v13_1_candidate_verification_pending",
+  "updated_at": "2026-12-25",
+  "current_task": "Verify and release V13.1 with author-requested four-book synopsis and homepage opening changes.",
+  "next_action": "Run protected PR #306 final gates; confirm policy and live deployment only after success.",
   "latest_site_audit_checkpoint": {
     "verified_at": "2026-10-03T20:54:44+02:00",
     "pull_request": 148,
@@ -1078,5 +1078,20 @@
     "independent_compare": "success",
     "remaining": "PR policy, final documentation-only descendant checks, official merge and Pages deployment verification",
     "author_authorization": "Immediate publication, no protection bypass."
+  },
+  "v13_1_synopsis_checkpoint": {
+    "base": "7b7c3f4d545a915a3d559863f707825e1cb8451f",
+    "previous_tested_candidate": "2cfc62b4bd1dda91912fda25fb831f5108a7f5b8",
+    "content_checkpoint": "3fada3d209df134524dca505f358d50f23ec8344",
+    "pr": 306,
+    "scope": "4 home excerpt buttons and unused dialogs removed; 12 book pages refreshed from author briefs; 4 Indonesian teasers updated; metadata aligned; images, publication status, article prose and destinations preserved.",
+    "previous_evidence": "595/595 browser cases, all six workflows passed before synopsis changes; new candidate needs fresh CI.",
+    "open": [
+      "Search Console quota/connector access",
+      "full-text performance timing",
+      "50 low-inbound targets review",
+      "real-device and live GA4/publisher verification",
+      "final candidate checks and live deployment"
+    ]
   }
 }

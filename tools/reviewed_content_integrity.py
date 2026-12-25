@@ -19,6 +19,7 @@ import tarfile
 import tempfile
 from bs4 import BeautifulSoup
 from content_parity_review import arabic_destination
+from book_synopsis_integrity import allowed_id_synopsis
 from reviewed_source_integrity import normalized, verify as verify_sources
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -168,7 +169,11 @@ def units(soup):
 def compare(base, candidate, rel):
     a,b = parse(base/rel),annotations(parse(candidate/rel))
     assert a.html.get('lang') == b.html.get('lang') and a.html.get('dir') == b.html.get('dir'), (rel,'locale/direction')
-    assert units(a) == units(b), (rel,'approved translation units drift')
+    old_units, new_units = units(a), units(b)
+    assert old_units.keys() == new_units.keys(), (rel,'approved translation unit set drift')
+    for key, before in old_units.items():
+        after = new_units[key]
+        assert before == after or allowed_id_synopsis(rel,key,before,after), (rel,'approved translation unit drift',key)
     if not READING.fullmatch(rel):
         return False
     assert len(a.select('h1')) == len(b.select('h1')) == 1 and text(a.h1) == text(b.h1), (rel,'visible title changed')

@@ -10,6 +10,7 @@ from pathlib import Path
 import json
 import hashlib
 from bs4 import BeautifulSoup
+from book_synopsis_integrity import verify as verify_book_synopses
 
 ROOT=Path(__file__).resolve().parents[1]
 LOCALES=('ar','en','de','id')
@@ -56,6 +57,7 @@ def cover(img,slug,context,full=False):
 
 def main():
     portrait_assets()
+    verify_book_synopses()
     pages=sorted(p for p in ROOT.rglob('*.html') if '.git' not in p.parts and p.name not in {'404.html','google904951439b331720.html'})
     check(len(pages)>=307,'public page inventory incomplete')
     cards=0;errors=[]

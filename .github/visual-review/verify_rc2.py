@@ -227,6 +227,37 @@ def english_anchor(source,target,label):
     wait.until(lambda _:urlsplit(driver.current_url).path==target)
     assert js('return document.documentElement.lang')=='en'
 
+
+def home_novel_link(route):
+    open_page(route)
+    assert not all_('main [data-open="passage"]') and not all_('dialog#passage'),route
+    links=all_('main .opening .heroacts a.novel-link')
+    assert len(links)==1,route
+    a=links[0]
+    target=urlsplit(a.get_attribute('href')).path
+    expected=(route if route in ('/en/','/de/') else '/')+'books/kitab-al-kutub/'
+    assert target==expected and a.is_displayed(),(route,target,expected)
+    assert js('''const r=arguments[0].getBoundingClientRect();return r.width>0&&r.height>=43&&r.left>=-1&&r.right<=innerWidth+1''',a),route
+    if route=='/id/':
+        assert 'Dalam bahasa Arab' in a.text and a.get_attribute('hreflang')=='ar'
+    click(a)
+    wait.until(lambda _:urlsplit(driver.current_url).path==expected)
+    assert all_('main.book #about-book'),route
+
+def book_synopsis(route):
+    open_page(route)
+    lead=find('#about-book > p')
+    summary=find('#about-book > details.extended > summary')
+    assert lead.is_displayed() and len(lead.text)>100,route
+    assert not js('return arguments[0].parentElement.open',summary),route
+    click(summary)
+    wait.until(lambda _:js('return arguments[0].parentElement.open',summary))
+    assert js('''const p=[...document.querySelectorAll('#about-book > details.extended:first-of-type > p')];
+      return p.length>=3&&p.every(e=>{const r=e.getBoundingClientRect();return e.innerText.trim().length>0&&r.width>0&&r.height>0&&r.left>=-1&&r.right<=innerWidth+1})&&document.documentElement.scrollWidth<=innerWidth+1'''),route
+    click(summary)
+    wait.until(lambda _:not js('return arguments[0].parentElement.open',summary))
+    assert all_('main button[data-open="passage"]') and all_('dialog#passage'),route
+
 def privacy(route):
     open_page(route);click(find('[data-analytics-consent-reset]'))
     wait.until(lambda _:bool(all_('#analytics-consent')))
@@ -292,6 +323,16 @@ try:
         ('/en/articles/quran-day-thousand-fifty-thousand-years-relativity/','/en/articles/six-days-creation-cosmic-time/','A separate article on the six days'),
     ):
         case('320px English anchor '+source,lambda source=source,target=target,label=label:english_anchor(source,target,label))
+
+    for w,h in ((320,800),(390,844),(1440,1000)):
+        viewport(w,h)
+        for prefix in ('','/en','/de','/id'):
+            route=prefix+'/'
+            case(f'{w}px home novel link {route}',lambda route=route:home_novel_link(route))
+        for prefix in ('','/en','/de'):
+            for slug in ('umm-abbas','sirou-fi-alard','kitab-al-kutub','juhayman'):
+                route=f'{prefix}/books/{slug}/'
+                case(f'{w}px book synopsis {route}',lambda route=route:book_synopsis(route))
 finally:
     driver.quit()
     for width,items in THUMBNAILS.items():
