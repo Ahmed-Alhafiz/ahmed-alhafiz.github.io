@@ -13,7 +13,7 @@ ROOT=Path.cwd()
 sys.path.insert(0,str(ROOT/'tools'))
 from no_book_excerpts import fingerprint_matches
 ORIGIN='https://ahmedalhafiz.com'
-BASE='0d842fcef374d7edef9053dae8e760d00ca227d8'
+BASE='7d8e19b127a7ee381ce7bfa7f3f777ade8dface3'
 UA='AhmedAlhafiz-ReleaseVerification/13.4'
 HEADERS=('strict-transport-security','content-security-policy','x-content-type-options','referrer-policy','x-frame-options','permissions-policy','cache-control','content-type')
 def fetch(url,limit=4_000_000):
@@ -86,6 +86,7 @@ for path in internal:
         probes.append({'path':path,'status':status,'bytes':len(body),'content_type':h.get('content-type')})
     except Exception as e:probes.append({'path':path,'error':str(e)[:120]})
 print('LIVE_INTERNAL_ACCESS',json.dumps(probes),flush=True)
+print('LIVE_BOUNDARY_SUMMARY',json.dumps({'tested_internal_urls':len(probes),'not_found':sum(p.get('status')==404 for p in probes),'publicly_accessible':sum(p.get('status')==200 for p in probes),'other':sum(p.get('status') not in (200,404) for p in probes)}),flush=True)
 try:
     status,final,h,body=fetch('http://ahmedalhafiz.com/')
     print('LIVE_HTTPS',json.dumps({'status':status,'final':final,'https':final.startswith('https://')}),flush=True)
