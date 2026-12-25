@@ -6,7 +6,7 @@ permissions:
   contents: read
 jobs:
   compare:
-    if: startsWith(github.head_ref, 'review/v13-rc2-')
+    if: startsWith(github.head_ref, 'review/v13-rc2-') || startsWith(github.head_ref, 'review/v13-1-')
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -26,6 +26,13 @@ jobs:
         run: |
           python -m py_compile tools/content_parity_review.py
           python tools/content_parity_review.py --base "$BASE_SHA" --output /tmp/rc2-review/parity.json
+      - name: Verify V13.1 editorial graph and patch whitespace
+        if: startsWith(github.head_ref, 'review/v13-1-')
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          git diff --check "$BASE_SHA" HEAD
+          python tools/v13_1_editorial_link_review.py --base "$BASE_SHA" --output /tmp/rc2-review/editorial-graph.json
       - name: Run existing integrity checks independently for diagnosis
         if: always()
         shell: bash

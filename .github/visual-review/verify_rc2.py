@@ -78,7 +78,7 @@ def loaded_images(selector):
 
 def image_geometry(selector):
     loaded_images(selector)
-    bad=js("""return [...document.querySelectorAll(arguments[0])].flatMap(i=>{const r=i.getBoundingClientRect(),s=getComputedStyle(i);if(!r.width||!r.height)return [];const ratio=i.naturalWidth/i.naturalHeight;const avatar=i.matches('header .portrait.small')&&s.objectFit==='cover'&&Math.abs(r.width-r.height)<=1&&i.getAttribute('src')==='/ahmed-alhafiz-author.png';return (r.left < -1 || r.right > innerWidth+1 || (!avatar&&s.objectFit!=='contain'&&Math.abs((r.width/r.height)/ratio-1)>.04))?[{src:i.currentSrc,w:r.width,h:r.height,fit:s.objectFit}]:[]})""",selector)
+    bad=js("""return [...document.querySelectorAll(arguments[0])].flatMap(i=>{const r=i.getBoundingClientRect(),s=getComputedStyle(i);if(!r.width||!r.height)return [];const ratio=i.naturalWidth/i.naturalHeight;const avatar=i.matches('header .portrait.small')&&s.objectFit==='cover'&&Math.abs(r.width-r.height)<=1&&i.getAttribute('src')==='/assets/portraits/ahmed-alhafiz-348.webp';return (r.left < -1 || r.right > innerWidth+1 || (!avatar&&s.objectFit!=='contain'&&Math.abs((r.width/r.height)/ratio-1)>.04))?[{src:i.currentSrc,w:r.width,h:r.height,fit:s.objectFit}]:[]})""",selector)
     assert not bad,bad
 
 def snapshot(name):
@@ -196,6 +196,37 @@ def contact_fallback(route):
         assert {e.get_attribute('href') for e in all_('main #contact a.contact-channel')}==CONTACTS
     finally:driver.execute_cdp_cmd('Emulation.setScriptExecutionDisabled',{'value':False})
 
+
+def compact_portrait(route):
+    open_page(route)
+    loaded_images('header img.portrait.small')
+    info=js("""const i=document.querySelector('header img.portrait.small'),r=i.getBoundingClientRect();
+      const p=performance.getEntriesByType('resource').filter(e=>new URL(e.name).pathname===new URL(i.currentSrc).pathname);
+      return {src:new URL(i.currentSrc).pathname,natural:[i.naturalWidth,i.naturalHeight],size:[r.width,r.height],left:r.left,right:r.right,viewport:innerWidth,original:performance.getEntriesByType('resource').some(e=>new URL(e.name).pathname==='/ahmed-alhafiz-author.png'),resources:p.map(e=>({encoded:e.encodedBodySize,transfer:e.transferSize}))};""")
+    assert info['src']=='/assets/portraits/ahmed-alhafiz-348.webp' and info['natural']==[348,435],info
+    assert 20<=info['size'][0]<=48 and abs(info['size'][0]-info['size'][1])<=1 and info['left']>=-1 and info['right']<=info['viewport']+1,info
+    assert not info['original'],info
+    print('V13_1_PORTRAIT',route,json.dumps(info),flush=True)
+
+def related_navigation(source,target,lang):
+    open_page(source)
+    entry=find(f'main a.entry[href="{target}"]')
+    js('arguments[0].scrollIntoView({block:"center",behavior:"instant"})',entry)
+    assert js('''const e=arguments[0],r=e.getBoundingClientRect();return r.width>0&&r.left>=-1&&r.right<=innerWidth+1&&e.textContent.trim().length>0''',entry)
+    entry.send_keys(Keys.ENTER)
+    wait.until(lambda _:urlsplit(driver.current_url).path==target)
+    assert js('return document.documentElement.lang')==lang
+    assert js('return document.querySelector("link[rel=canonical]").href')=='https://ahmedalhafiz.com'+target
+
+def english_anchor(source,target,label):
+    open_page(source)
+    entry=find(f'main a[href="{target}"][lang="en"][hreflang="en"]')
+    assert entry.text.strip()==label
+    js('arguments[0].scrollIntoView({block:"center",behavior:"instant"})',entry)
+    entry.send_keys(Keys.ENTER)
+    wait.until(lambda _:urlsplit(driver.current_url).path==target)
+    assert js('return document.documentElement.lang')=='en'
+
 def privacy(route):
     open_page(route);click(find('[data-analytics-consent-reset]'))
     wait.until(lambda _:bool(all_('#analytics-consent')))
@@ -239,6 +270,28 @@ try:
                         route=prefix+'/books/'+slug+'/';case(f'{w}px original cover {route}',lambda route=route:cover(route))
     for prefix in ('','/en','/de','/id'):
         case('no-JS contact '+prefix,lambda prefix=prefix:contact_fallback(prefix+'/'))
+
+    for w,h in ((320,800),(390,844),(1440,1000)):
+        viewport(w,h)
+        for prefix in ('','/en','/de','/id'):
+            route=prefix+'/'
+            case(f'{w}px compact header {route}',lambda route=route:compact_portrait(route))
+    viewport(320,800)
+    for source,target,lang in (
+        ('/articles/bayah-in-islam/','/articles/wala-bara-in-islam/','ar'),
+        ('/articles/quran-science-method-evidence/','/articles/how-concepts-form-adam-names-scientific-models/','ar'),
+        ('/de/articles/quran-science-method-evidence/','/de/articles/how-concepts-form-adam-names-scientific-models/','de'),
+        ('/en/articles/magic-with-personal-photo/','/en/articles/shams-al-maarif-truth-reading-ruling/','en'),
+        ('/en/articles/fear-physical-symptoms-umm-abbas/','/en/guides/arabic-psychological-horror/','en'),
+        ('/id/articles/mukjizat-ilmiah-al-quran-bukti-dan-tafsir/','/id/articles/bagaimana-konsep-terbentuk/','id'),
+        ('/id/articles/gejala-fisik-karena-takut/','/id/guides/horor-psikologis-novel-arab/','id'),
+    ):
+        case('320px related '+source,lambda source=source,target=target,lang=lang:related_navigation(source,target,lang))
+    for source,target,label in (
+        ('/en/articles/marib-dam-sayl-al-arim/','/en/articles/civilization-knowledge-justice-collapse/','why civilizations collapse'),
+        ('/en/articles/quran-day-thousand-fifty-thousand-years-relativity/','/en/articles/six-days-creation-cosmic-time/','A separate article on the six days'),
+    ):
+        case('320px English anchor '+source,lambda source=source,target=target,label=label:english_anchor(source,target,label))
 finally:
     driver.quit()
     for width,items in THUMBNAILS.items():

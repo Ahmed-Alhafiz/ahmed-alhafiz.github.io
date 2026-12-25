@@ -8,6 +8,7 @@ all four localized About pages.
 """
 from pathlib import Path
 import json
+import hashlib
 from bs4 import BeautifulSoup
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -24,9 +25,23 @@ def load(route): return BeautifulSoup((ROOT/route.lstrip('/')/'index.html').read
 
 def links(node):return {a.get('href') for a in node.select('a[href]')}
 
-def portrait(img,context):
+def portrait(img,context,small=False):
     check(img is not None,context+' portrait missing')
-    check(img.get('src')=='/ahmed-alhafiz-author.png' and img.get('width')=='1229' and img.get('height')=='1536' and img.get('alt'),context+' portrait identity or accessibility drift')
+    expected=('/assets/portraits/ahmed-alhafiz-348.webp','348','435') if small else ('/ahmed-alhafiz-author.png','1229','1536')
+    check((img.get('src'),img.get('width'),img.get('height'))==expected and img.get('alt'),context+' portrait identity or accessibility drift')
+    if small:
+        check(img.find_parent('a',href=True) is not None,context+' portrait link missing')
+
+def portrait_assets():
+    # Keep both the approved original and the existing visually reviewed derivative intact.
+    for rel,expected_size,expected_sha in (
+        ('ahmed-alhafiz-author.png',202060,'4d3595f42d9bb19b549ddbcccd538f47ac2cad11'),
+        ('assets/portraits/ahmed-alhafiz-348.webp',10236,'02f2cfec02947196b1628f4a91b85343157b9ed8'),
+    ):
+        data=(ROOT/rel).read_bytes()
+        check(len(data)==expected_size,rel+' byte size drift')
+        actual=hashlib.sha1(f'blob {len(data)}\0'.encode()+data).hexdigest()
+        check(actual==expected_sha,rel+' approved image bytes drift')
 
 def cover(img,slug,context,full=False):
     w,h=COVERS[slug]; check(img is not None,context+' missing cover')
@@ -40,6 +55,7 @@ def cover(img,slug,context,full=False):
     check((ROOT/original.lstrip('/')).is_file(),context+' original image missing')
 
 def main():
+    portrait_assets()
     pages=sorted(p for p in ROOT.rglob('*.html') if '.git' not in p.parts and p.name not in {'404.html','google904951439b331720.html'})
     check(len(pages)>=307,'public page inventory incomplete')
     cards=0;errors=[]
@@ -69,7 +85,8 @@ def main():
         base=prefix(lang)
         try:
             h=load(base+'/');a=load(base+'/about/')
-            portrait(h.select_one('header img.portrait'),base+' home');portrait(a.select_one('main img.portrait.large'),base+' profile')
+            portrait(h.select_one('header img.portrait'),base+' home',small=True);portrait(a.select_one('main img.portrait.large'),base+' profile')
+            check(h.select_one('header img.portrait').find_parent('a').get('href')==base+'/about/',base+' portrait about destination')
             check(len(a.select('#contact'))==1,base+' profile contact section')
             contacts=a.select('#contact a.contact-channel');check(len(contacts)==3 and {x.get('href') for x in contacts}==CONTACTS,base+' official channels')
             check(all(x.select_one('small[dir=ltr]') for x in contacts),base+' unsafe account direction')
