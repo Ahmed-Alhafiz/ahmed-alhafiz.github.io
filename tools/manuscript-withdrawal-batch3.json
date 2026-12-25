@@ -1,0 +1,1373 @@
+{
+  "base": "0356f59acce76bc61545f5d62bcef98283f004c9",
+  "history": "940d2bd428b51d212ac3300876f185ef3bc64773",
+  "pages": {
+    "articles/who-is-the-awaited-mahdi/index.html": {
+      "current": {
+        "blob": "d0c77969c407504979b6c051ab8b6fc4a7d12b64",
+        "patches": [
+          [
+            37679,
+            37903,
+            "تميّز فاتحة الرواية بين الإخبار بحدث منتظر واعتبار العمل على وقوعه تكليفًا. [30] وهذا جزء من سياق أطول يميز بين مراتب الاستدلال والحكم. ولا يُستعمل هذا المعنى هنا بوصفه دليلًا شرعيًّا، فالرواية لا تصحح حديثًا ولا تضعفه. لكنه يصل"
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "a36a8870083efa588cb4e6a23afa9bcaf446badb",
+        "patches": [
+          [
+            31886,
+            32110,
+            "تميّز فاتحة الرواية بين الإخبار بحدث منتظر واعتبار العمل على وقوعه تكليفًا. [30] وهذا جزء من سياق أطول يميز بين مراتب الاستدلال والحكم. ولا يُستعمل هذا المعنى هنا بوصفه دليلًا شرعيًّا، فالرواية لا تصحح حديثًا ولا تضعفه. لكنه يصل"
+          ]
+        ]
+      },
+      "expected_search_changes": 1
+    },
+    "articles/religious-excess-ghuluw/index.html": {
+      "current": {
+        "blob": "ffa38fe1f8f2f6f309f44dd6ad8c7bcd7820cf0c",
+        "patches": [
+          [
+            41674,
+            41804,
+            "تتناول فاتحة الرواية خطورة الغلو حين يختلط شيء من الحق بالباطل فيتعذر تمييزه سريعًا."
+          ],
+          [
+            42840,
+            42894,
+            "فيوضح أبو عمار أن اعتراضه يتصل بالعلم اللازم لتنزيل الحكم، لا بوضوح النص."
+          ],
+          [
+            57382,
+            57413,
+            "الإحالتان إلى موضعين محددين من نسخة Word، والعرض هنا غير حرفي."
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "6da568b4ddd25637765e45813d8354a7ab93be32",
+        "patches": [
+          [
+            35842,
+            35972,
+            "تتناول فاتحة الرواية خطورة الغلو حين يختلط شيء من الحق بالباطل فيتعذر تمييزه سريعًا."
+          ],
+          [
+            36915,
+            36969,
+            "فيوضح أبو عمار أن اعتراضه يتصل بالعلم اللازم لتنزيل الحكم، لا بوضوح النص."
+          ],
+          [
+            49001,
+            49032,
+            "الإحالتان إلى موضعين محددين من نسخة Word، والعرض هنا غير حرفي."
+          ]
+        ]
+      },
+      "expected_search_changes": 3
+    },
+    "articles/who-are-the-kharijites/index.html": {
+      "current": {
+        "blob": "db0731021a3e22f24bdc1b0a6a30a0efffc95019",
+        "patches": [
+          [
+            34176,
+            34297,
+            "في الفصل الأول، ينبّه عبد الرحمن عبد العزيز إلى احتمال الخطأ في الحكم على فرد رغم صحة المعيار الذي يُحتكم إليه."
+          ],
+          [
+            34339,
+            34436,
+            "وهذا المعنى من الحوار الروائي، لا من أقوال أحد العلماء التي ننسبها إليه تاريخيًا. وما يعطيه قيمته"
+          ],
+          [
+            44590,
+            44617,
+            "إحالة إلى الحوار الروائي دون نقل حرفي."
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "d8959400aceb4baebacf8632c2fd9d28e7f4b3ea",
+        "patches": [
+          [
+            28823,
+            28944,
+            "في الفصل الأول، ينبّه عبد الرحمن عبد العزيز إلى احتمال الخطأ في الحكم على فرد رغم صحة المعيار الذي يُحتكم إليه."
+          ],
+          [
+            28986,
+            29083,
+            "وهذا المعنى من الحوار الروائي، لا من أقوال أحد العلماء التي ننسبها إليه تاريخيًا. وما يعطيه قيمته"
+          ],
+          [
+            37553,
+            37580,
+            "إحالة إلى الحوار الروائي دون نقل حرفي."
+          ]
+        ]
+      },
+      "expected_search_changes": 2
+    },
+    "articles/house-of-wisdom-baghdad-tigris-ink/index.html": {
+      "current": {
+        "blob": "568dfc6d3136e882d56a5404a8c6ecaaa4efeb66",
+        "patches": [
+          [
+            36037,
+            36100,
+            "ويشرح أبو الفضل أن حفظ طرق الوصول إلى المعرفة لا يقل أهمية عن حفظ نتائجها."
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "e2369ab47c69ac00c66defbbe62b41fdb992da7f",
+        "patches": [
+          [
+            30981,
+            31044,
+            "ويشرح أبو الفضل أن حفظ طرق الوصول إلى المعرفة لا يقل أهمية عن حفظ نتائجها."
+          ]
+        ]
+      },
+      "expected_search_changes": 1
+    },
+    "articles/battle-of-shaqhab-ibn-taymiyya-ramadan/index.html": {
+      "current": {
+        "blob": "c151fdc31789b7a27430394f3442945ce1b4967f",
+        "patches": [
+          [
+            9767,
+            9886,
+            "يلفت محمود نظر سراج إلى أن ضياع الماء يجسد شدة الموقف. وهذا التصوير جزء من مشهد متخيَّل لا من رواية مؤرخ. غير أن السؤال الذي يحمله"
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "6d6999572c47e8e9503929e89b88beb4042b0be0",
+        "patches": [
+          [
+            6749,
+            6868,
+            "يلفت محمود نظر سراج إلى أن ضياع الماء يجسد شدة الموقف. وهذا التصوير جزء من مشهد متخيَّل لا من رواية مؤرخ. غير أن السؤال الذي يحمله"
+          ]
+        ]
+      },
+      "expected_search_changes": 1
+    },
+    "articles/nasir-al-din-al-tusi-maragha-hulagu/index.html": {
+      "current": {
+        "blob": "51ad9326b550882aedb6e0b46f2ce995e7a23774",
+        "patches": [
+          [
+            10796,
+            10958,
+            "وفي موضع لاحق من الفصل تشرح الشخصية الروائية للطوسي إمكان توليد حركة خطية من حركتين دائريتين. هذا العرض ليس نقلًا تاريخيًا من العالم، لكنه يشير"
+          ],
+          [
+            43010,
+            43114,
+            "في المقطع المتخيل من الفصل الحادي عشر يشدد العرضي على تكرار الرصد حتى لا يصبح خطأ فردي أساسًا للنتيجة."
+          ],
+          [
+            68467,
+            68511,
+            "الإحالات إلى مشاهد أدبية متخيلة، وليست أدلة تاريخية."
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "99ab2f83978c3b8ebfd893f82ee7e41e3b26268b",
+        "patches": [
+          [
+            8078,
+            8240,
+            "وفي موضع لاحق من الفصل تشرح الشخصية الروائية للطوسي إمكان توليد حركة خطية من حركتين دائريتين. هذا العرض ليس نقلًا تاريخيًا من العالم، لكنه يشير"
+          ],
+          [
+            38143,
+            38247,
+            "في المقطع المتخيل من الفصل الحادي عشر يشدد العرضي على تكرار الرصد حتى لا يصبح خطأ فردي أساسًا للنتيجة."
+          ],
+          [
+            61023,
+            61067,
+            "الإحالات إلى مشاهد أدبية متخيلة، وليست أدلة تاريخية."
+          ]
+        ]
+      },
+      "expected_search_changes": 3
+    },
+    "articles/berke-khan-hulagu-baghdad/index.html": {
+      "current": {
+        "blob": "1d837bea4a2d654592ba22ff4ee736daa4d53dca",
+        "patches": [
+          [
+            11022,
+            11164,
+            "وفي دفتره يتأمل كيف تضفي السلطة صفة المشروعية على ما تنتزعه من الناس، ثم يمحو ما كتب؛ فالنقد وحده لا يرد إلى الجائع طعامه."
+          ],
+          [
+            55400,
+            55481,
+            "وفي حديثه عن الخان المغولي المسلم يرفض سراج اختزال دوافع بركة في صورة المنتقم لبغداد وحدها."
+          ],
+          [
+            59658,
+            59715,
+            "الإحالتان إلى النص الروائي، لا إلى وثيقة تاريخية، والعرض غير حرفي."
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "53792c1ac720bb78a676d6665c0231a15b6a26f1",
+        "patches": [
+          [
+            8609,
+            8751,
+            "وفي دفتره يتأمل كيف تضفي السلطة صفة المشروعية على ما تنتزعه من الناس، ثم يمحو ما كتب؛ فالنقد وحده لا يرد إلى الجائع طعامه."
+          ],
+          [
+            49633,
+            49714,
+            "وفي حديثه عن الخان المغولي المسلم يرفض سراج اختزال دوافع بركة في صورة المنتقم لبغداد وحدها."
+          ],
+          [
+            53415,
+            53472,
+            "الإحالتان إلى النص الروائي، لا إلى وثيقة تاريخية، والعرض غير حرفي."
+          ]
+        ]
+      },
+      "expected_search_changes": 3
+    },
+    "articles/unwanted-intrusive-thoughts-meaning/index.html": {
+      "current": {
+        "blob": "4cb9d5081be09ab3ffa4c75e762f8ace0b6e5f16",
+        "patches": [
+          [
+            11522,
+            11559,
+            "تحمّل مريم نفسها المسؤولية، ويؤيد الأب هذا الاتهام."
+          ],
+          [
+            11637,
+            11654,
+            "فتوضح أن ما فعلته كان بدافع المزاح."
+          ],
+          [
+            16549,
+            16564,
+            "تأكيد الأب اتهامها لنفسها"
+          ],
+          [
+            19472,
+            19497,
+            "ولا يجعل تفسيرها لفعلها بأنه مزاح"
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "405e981f4f2262e1bfc455d7f513542a2c1b78b2",
+        "patches": [
+          [
+            8309,
+            8346,
+            "تحمّل مريم نفسها المسؤولية، ويؤيد الأب هذا الاتهام."
+          ],
+          [
+            8424,
+            8441,
+            "فتوضح أن ما فعلته كان بدافع المزاح."
+          ],
+          [
+            12988,
+            13003,
+            "تأكيد الأب اتهامها لنفسها"
+          ],
+          [
+            15790,
+            15815,
+            "ولا يجعل تفسيرها لفعلها بأنه مزاح"
+          ]
+        ]
+      },
+      "expected_search_changes": 3
+    },
+    "en/articles/unwanted-intrusive-thoughts-meaning/index.html": {
+      "current": {
+        "blob": "f70e37748f92b2e985fe2227c9e42970c0c01b72",
+        "patches": [
+          [
+            12120,
+            12177,
+            "Maryam blames herself, and her father confirms that accusation."
+          ],
+          [
+            12280,
+            12308,
+            "she explains that she acted in jest."
+          ],
+          [
+            18948,
+            18966,
+            "Her father’s confirmation of her self-blame"
+          ],
+          [
+            23011,
+            23048,
+            "nor does her explanation that she acted in jest"
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "30cf47e884a89273e5c880365950687a10759f16",
+        "patches": [
+          [
+            8970,
+            9027,
+            "Maryam blames herself, and her father confirms that accusation."
+          ],
+          [
+            9130,
+            9158,
+            "she explains that she acted in jest."
+          ],
+          [
+            15450,
+            15468,
+            "Her father’s confirmation of her self-blame"
+          ],
+          [
+            19368,
+            19405,
+            "nor does her explanation that she acted in jest"
+          ]
+        ]
+      },
+      "expected_search_changes": 3
+    },
+    "de/articles/unwanted-intrusive-thoughts-meaning/index.html": {
+      "current": {
+        "blob": "369c892146430b83c4f497fea68ecc34f2f0a43d",
+        "patches": [
+          [
+            11796,
+            11850,
+            "Maryam gibt sich selbst die Schuld, und ihr Vater bestätigt diesen Vorwurf."
+          ],
+          [
+            11993,
+            12038,
+            "Maryam erklärt, dass ihr Handeln als Scherz gemeint war."
+          ],
+          [
+            17893,
+            17912,
+            "Die Bestätigung ihrer Selbstbeschuldigung durch den Vater"
+          ],
+          [
+            21394,
+            21439,
+            "und macht Maryams Erklärung, sie habe scherzhaft gehandelt,"
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "8f4b9cf6b9b6ab6b251e27b1293c70ebf657bd59",
+        "patches": [
+          [
+            8534,
+            8588,
+            "Maryam gibt sich selbst die Schuld, und ihr Vater bestätigt diesen Vorwurf."
+          ],
+          [
+            8731,
+            8776,
+            "Maryam erklärt, dass ihr Handeln als Scherz gemeint war."
+          ],
+          [
+            14280,
+            14299,
+            "Die Bestätigung ihrer Selbstbeschuldigung durch den Vater"
+          ],
+          [
+            17612,
+            17657,
+            "und macht Maryams Erklärung, sie habe scherzhaft gehandelt,"
+          ]
+        ]
+      },
+      "expected_search_changes": 3
+    },
+    "id/articles/pikiran-intrusif-niat/index.html": {
+      "current": {
+        "blob": "785d41bc3aefe214675e351a2b3412fa01f7236f",
+        "patches": [
+          [
+            13261,
+            13444,
+            "Maryam menyalahkan dirinya sendiri, dan ayahnya membenarkan tuduhan itu."
+          ],
+          [
+            13563,
+            13662,
+            "Maryam menjelaskan bahwa tindakannya hanya dimaksudkan sebagai gurauan."
+          ],
+          [
+            20347,
+            20369,
+            "Pembenaran ayahnya atas tuduhan Maryam terhadap dirinya sendiri"
+          ],
+          [
+            24619,
+            24646,
+            "penjelasannya bahwa ia bermaksud bergurau"
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "63339da3e4157a917a48709ba94bc5dc3ff7d110",
+        "patches": [
+          [
+            10298,
+            10481,
+            "Maryam menyalahkan dirinya sendiri, dan ayahnya membenarkan tuduhan itu."
+          ],
+          [
+            10600,
+            10699,
+            "Maryam menjelaskan bahwa tindakannya hanya dimaksudkan sebagai gurauan."
+          ],
+          [
+            17004,
+            17026,
+            "Pembenaran ayahnya atas tuduhan Maryam terhadap dirinya sendiri"
+          ],
+          [
+            21096,
+            21123,
+            "penjelasannya bahwa ia bermaksud bergurau"
+          ]
+        ]
+      },
+      "expected_search_changes": 3
+    },
+    "en/articles/shams-al-maarif-truth-reading-ruling/index.html": {
+      "current": {
+        "blob": "f45ce3d326a3eea12a00d9f55fa59de7179123cd",
+        "patches": [
+          [
+            14251,
+            14287,
+            "She reassures herself that it is merely a drawing."
+          ],
+          [
+            27146,
+            27257,
+            "From it came the question that led me to write Maryam's story: what if the fear had persisted and I had not been able to overcome it?"
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "6fe33aae3168979fe470ff66f26defd16a628cdb",
+        "patches": [
+          [
+            11018,
+            11054,
+            "She reassures herself that it is merely a drawing."
+          ],
+          [
+            22737,
+            22848,
+            "From it came the question that led me to write Maryam's story: what if the fear had persisted and I had not been able to overcome it?"
+          ]
+        ]
+      },
+      "expected_search_changes": 2
+    },
+    "articles/shams-al-maarif-truth-reading-ruling/index.html": {
+      "current": {
+        "blob": "510cbf617afd1a11f8206a0eb04f18a7b2a2361c",
+        "patches": [
+          [
+            12351,
+            12374,
+            "تُطمئن نفسها بأنها لا تتعامل إلا مع رسم."
+          ],
+          [
+            21748,
+            21826,
+            "ومن هذه التجربة نشأ السؤال الذي دفعني إلى كتابة مريم: ماذا لو استمر الخوف ولم أتمكن من تجاوزه؟"
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "53ec1e39d20d45ac8af047b38b752eb27cc96cbb",
+        "patches": [
+          [
+            8967,
+            8990,
+            "تُطمئن نفسها بأنها لا تتعامل إلا مع رسم."
+          ],
+          [
+            17196,
+            17274,
+            "ومن هذه التجربة نشأ السؤال الذي دفعني إلى كتابة مريم: ماذا لو استمر الخوف ولم أتمكن من تجاوزه؟"
+          ]
+        ]
+      },
+      "expected_search_changes": 2
+    },
+    "de/articles/shams-al-maarif-truth-reading-ruling/index.html": {
+      "current": {
+        "blob": "c481f113f7b4eb6d51c6e14d7a18f923485e7840",
+        "patches": [
+          [
+            14187,
+            14223,
+            "Sie beruhigt sich damit, dass es sich lediglich um eine Zeichnung handle."
+          ],
+          [
+            27248,
+            27357,
+            "Daraus entstand die Frage, die mich zu Maryam führte: Was wäre, wenn die Angst geblieben und nicht zu überwinden gewesen wäre? "
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "e089a5754a0f4acff31b5346db11ffaf64871b4f",
+        "patches": [
+          [
+            10773,
+            10809,
+            "Sie beruhigt sich damit, dass es sich lediglich um eine Zeichnung handle."
+          ],
+          [
+            22634,
+            22743,
+            "Daraus entstand die Frage, die mich zu Maryam führte: Was wäre, wenn die Angst geblieben und nicht zu überwinden gewesen wäre? "
+          ]
+        ]
+      },
+      "expected_search_changes": 2
+    },
+    "id/articles/kitab-syamsul-maarif-hukum-membaca/index.html": {
+      "current": {
+        "blob": "a9e54b1ba1024a208f92ead67385b264ccf909e2",
+        "patches": [
+          [
+            17694,
+            17732,
+            "Ia meyakinkan dirinya bahwa itu sekadar gambar."
+          ],
+          [
+            33722,
+            33855,
+            "Dari pengalaman itulah lahir pertanyaan yang mendorong saya menulis sosok Maryam: bagaimana jika rasa takut itu menetap dan tidak berhasil saya atasi?"
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "b724ee6e1e2b59a262510e054feaf4281ce1926e",
+        "patches": [
+          [
+            14720,
+            14758,
+            "Ia meyakinkan dirinya bahwa itu sekadar gambar."
+          ],
+          [
+            29572,
+            29705,
+            "Dari pengalaman itulah lahir pertanyaan yang mendorong saya menulis sosok Maryam: bagaimana jika rasa takut itu menetap dan tidak berhasil saya atasi?"
+          ]
+        ]
+      },
+      "expected_search_changes": 2
+    },
+    "articles/sleepwalking-why-no-memory/index.html": {
+      "current": {
+        "blob": "81c9e155e0adbc828aa415564a41a35133c9345b",
+        "patches": [
+          [
+            14728,
+            14764,
+            "لكنها تخبر رنا أنها لا تتذكر تلك الأفعال."
+          ],
+          [
+            15331,
+            15380,
+            "يختم المقطع بسؤال عن علاقة مريم بأفعال لا تتذكرها؛"
+          ],
+          [
+            15728,
+            15745,
+            "فتقر بأنها لا تعرف ما حدث."
+          ],
+          [
+            15795,
+            15828,
+            "ثم تطلب منه أن يدوّن شعورها بالخوف،"
+          ],
+          [
+            16371,
+            16531,
+            "<strong>الملاحظة</strong>: مكان العثور عليها، من <strong>الرواية الذاتية</strong>: غياب التذكر والخوف، من <strong>الفرضية</strong>: احتمال المشي أثناء النوم."
+          ],
+          [
+            20530,
+            20552,
+            "أن تقر مريم بجهلها بما وقع"
+          ],
+          [
+            24539,
+            24587,
+            "إلى قراءة السجل مع مراعاة شعور مريم بالخوف أيضًا."
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "26c6ebb9b24ec5eba0b292fec9e1ee668dd3cc75",
+        "patches": [
+          [
+            11192,
+            11228,
+            "لكنها تخبر رنا أنها لا تتذكر تلك الأفعال."
+          ],
+          [
+            11764,
+            11813,
+            "يختم المقطع بسؤال عن علاقة مريم بأفعال لا تتذكرها؛"
+          ],
+          [
+            12130,
+            12147,
+            "فتقر بأنها لا تعرف ما حدث."
+          ],
+          [
+            12197,
+            12230,
+            "ثم تطلب منه أن يدوّن شعورها بالخوف،"
+          ],
+          [
+            12742,
+            12902,
+            "<strong>الملاحظة</strong>: مكان العثور عليها، من <strong>الرواية الذاتية</strong>: غياب التذكر والخوف، من <strong>الفرضية</strong>: احتمال المشي أثناء النوم."
+          ],
+          [
+            16662,
+            16684,
+            "أن تقر مريم بجهلها بما وقع"
+          ],
+          [
+            20433,
+            20481,
+            "إلى قراءة السجل مع مراعاة شعور مريم بالخوف أيضًا."
+          ]
+        ]
+      },
+      "expected_search_changes": 6
+    },
+    "en/articles/sleepwalking-why-no-memory/index.html": {
+      "current": {
+        "blob": "5888400abc2134dd134ef93d658e04bb68912dff",
+        "patches": [
+          [
+            16486,
+            16526,
+            "yet tells Rana that she does not recall those actions."
+          ],
+          [
+            17328,
+            17422,
+            "The passage closes by questioning Maryam’s relationship to actions she cannot recall."
+          ],
+          [
+            17914,
+            17942,
+            "She acknowledges that she does not know what happened."
+          ],
+          [
+            18015,
+            18058,
+            "She then asks him to record her fear as well,"
+          ],
+          [
+            18860,
+            19049,
+            "<strong>observation</strong>—where she was found—from <strong>self-report</strong>—her lack of recall and fear—from <strong>hypothesis</strong>—possible sleepwalking."
+          ],
+          [
+            24350,
+            24378,
+            "Maryam’s uncertainty about what happened"
+          ],
+          [
+            29863,
+            29922,
+            "read the log while also taking Maryam’s fear into account."
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "a5169b8fdcf31fb7db4ac97da1d59e90e594b0f0",
+        "patches": [
+          [
+            13041,
+            13081,
+            "yet tells Rana that she does not recall those actions."
+          ],
+          [
+            13852,
+            13946,
+            "The passage closes by questioning Maryam’s relationship to actions she cannot recall."
+          ],
+          [
+            14407,
+            14435,
+            "She acknowledges that she does not know what happened."
+          ],
+          [
+            14508,
+            14551,
+            "She then asks him to record her fear as well,"
+          ],
+          [
+            15322,
+            15511,
+            "<strong>observation</strong>—where she was found—from <strong>self-report</strong>—her lack of recall and fear—from <strong>hypothesis</strong>—possible sleepwalking."
+          ],
+          [
+            20549,
+            20577,
+            "Maryam’s uncertainty about what happened"
+          ],
+          [
+            25800,
+            25859,
+            "read the log while also taking Maryam’s fear into account."
+          ]
+        ]
+      },
+      "expected_search_changes": 6
+    },
+    "de/articles/sleepwalking-why-no-memory/index.html": {
+      "current": {
+        "blob": "4bd042a6da6464aad7e73f785cf23d8d69e98a8b",
+        "patches": [
+          [
+            16555,
+            16605,
+            "Sie erklärt Rana, dass sie sich an diese Handlungen nicht erinnern kann."
+          ],
+          [
+            17370,
+            17471,
+            "Am Ende der Passage stellt sich die Frage nach Maryams Verhältnis zu Handlungen, an die sie sich nicht erinnert."
+          ],
+          [
+            17943,
+            17978,
+            "Sie erklärt, dass sie nicht weiß, was geschehen ist."
+          ],
+          [
+            18052,
+            18104,
+            "Sie bittet ihn, auch ihre Angst festzuhalten,"
+          ],
+          [
+            18850,
+            19053,
+            "<strong>Beobachtung</strong> (Ort, an dem sie gefunden wurde), <strong>eigene Schilderung</strong> (fehlende Erinnerung und Angst) und <strong>Annahme</strong> (mögliches Schlafwandeln)"
+          ],
+          [
+            24559,
+            24586,
+            "Maryams Ungewissheit über das Geschehene"
+          ],
+          [
+            29722,
+            29780,
+            "bei der Lektüre des Protokolls auch Maryams Angst zu berücksichtigen."
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "eafecaa53caa4dca11a0fa24f1735774c2cefd99",
+        "patches": [
+          [
+            12981,
+            13031,
+            "Sie erklärt Rana, dass sie sich an diese Handlungen nicht erinnern kann."
+          ],
+          [
+            13765,
+            13866,
+            "Am Ende der Passage stellt sich die Frage nach Maryams Verhältnis zu Handlungen, an die sie sich nicht erinnert."
+          ],
+          [
+            14307,
+            14342,
+            "Sie erklärt, dass sie nicht weiß, was geschehen ist."
+          ],
+          [
+            14416,
+            14468,
+            "Sie bittet ihn, auch ihre Angst festzuhalten,"
+          ],
+          [
+            15183,
+            15386,
+            "<strong>Beobachtung</strong> (Ort, an dem sie gefunden wurde), <strong>eigene Schilderung</strong> (fehlende Erinnerung und Angst) und <strong>Annahme</strong> (mögliches Schlafwandeln)"
+          ],
+          [
+            20644,
+            20671,
+            "Maryams Ungewissheit über das Geschehene"
+          ],
+          [
+            25545,
+            25603,
+            "bei der Lektüre des Protokolls auch Maryams Angst zu berücksichtigen."
+          ]
+        ]
+      },
+      "expected_search_changes": 6
+    },
+    "id/articles/berjalan-saat-tidur-tidak-ingat/index.html": {
+      "current": {
+        "blob": "893c86878def1fa303b3852dd599530dd739baf0",
+        "patches": [
+          [
+            20029,
+            20148,
+            "tetapi menjelaskan kepada Rana bahwa ia tidak mengingat tindakan tersebut."
+          ],
+          [
+            20970,
+            21109,
+            "Bagian itu berakhir dengan pertanyaan mengenai hubungan Maryam dengan tindakan yang tidak ia ingat."
+          ],
+          [
+            21682,
+            21776,
+            "Maryam mengakui bahwa ia tidak mengetahui apa yang terjadi."
+          ],
+          [
+            21863,
+            21987,
+            "lalu Maryam meminta agar rasa takutnya juga dicatat."
+          ],
+          [
+            22840,
+            22979,
+            "pengamatan—tempat ia ditemukan—dari kisah subjektif—ketiadaan ingatan dan rasa takut—serta hipotesis—kemungkinan berjalan saat tidur"
+          ],
+          [
+            29059,
+            29089,
+            "ketidakpastian Maryam tentang apa yang terjadi"
+          ],
+          [
+            35023,
+            35157,
+            "membaca catatan ayah sambil tetap memperhatikan rasa takut Maryam."
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "31c09e5daad568f480a2866772eae21dc19a1408",
+        "patches": [
+          [
+            16653,
+            16772,
+            "tetapi menjelaskan kepada Rana bahwa ia tidak mengingat tindakan tersebut."
+          ],
+          [
+            17563,
+            17702,
+            "Bagian itu berakhir dengan pertanyaan mengenai hubungan Maryam dengan tindakan yang tidak ia ingat."
+          ],
+          [
+            18244,
+            18338,
+            "Maryam mengakui bahwa ia tidak mengetahui apa yang terjadi."
+          ],
+          [
+            18425,
+            18549,
+            "lalu Maryam meminta agar rasa takutnya juga dicatat."
+          ],
+          [
+            19371,
+            19510,
+            "pengamatan—tempat ia ditemukan—dari kisah subjektif—ketiadaan ingatan dan rasa takut—serta hipotesis—kemungkinan berjalan saat tidur"
+          ],
+          [
+            25329,
+            25359,
+            "ketidakpastian Maryam tentang apa yang terjadi"
+          ],
+          [
+            31044,
+            31178,
+            "membaca catatan ayah sambil tetap memperhatikan rasa takut Maryam."
+          ]
+        ]
+      },
+      "expected_search_changes": 6
+    },
+    "en/articles/how-concepts-form-adam-names-scientific-models/index.html": {
+      "current": {
+        "blob": "76cce96062ca15bbbf08850b91a4213984aa2d8d",
+        "patches": [
+          [
+            32340,
+            32447,
+            "Page 42 of the book explains how placing a name within a structured system makes it possible to locate it, establish relationships and derive predictions."
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "3e1ae508eaa9c660f3bd4d92ac00e369c74e2c63",
+        "patches": [
+          [
+            28288,
+            28395,
+            "Page 42 of the book explains how placing a name within a structured system makes it possible to locate it, establish relationships and derive predictions."
+          ]
+        ]
+      },
+      "expected_search_changes": 1
+    },
+    "articles/how-concepts-form-adam-names-scientific-models/index.html": {
+      "current": {
+        "blob": "eca7690c9ec2759bf02b803121f2a51350917cd9",
+        "patches": [
+          [
+            26648,
+            26716,
+            "توضح ص 42 من الكتاب أن وضع الاسم في نظام معرفي يتيح تحديد موضعه وعلاقاته واستخدامها للتوقع."
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "5ae9756bee0e6d437430a92b31d14fe2a817679e",
+        "patches": [
+          [
+            22506,
+            22574,
+            "توضح ص 42 من الكتاب أن وضع الاسم في نظام معرفي يتيح تحديد موضعه وعلاقاته واستخدامها للتوقع."
+          ]
+        ]
+      },
+      "expected_search_changes": 1
+    },
+    "de/articles/how-concepts-form-adam-names-scientific-models/index.html": {
+      "current": {
+        "blob": "c38d31d31ef74f0d3ad9440a83a5957f59263fb1",
+        "patches": [
+          [
+            27448,
+            27539,
+            "Auf S. 42 erläutert das Buch, wie ein Name innerhalb eines geordneten Systems eine Position und Beziehungen erhält, aus denen sich Vorhersagen ableiten lassen."
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "5b7f5baa45e1d62a6fc584a3c5eda66dac4183c4",
+        "patches": [
+          [
+            22808,
+            22899,
+            "Auf S. 42 erläutert das Buch, wie ein Name innerhalb eines geordneten Systems eine Position und Beziehungen erhält, aus denen sich Vorhersagen ableiten lassen."
+          ]
+        ]
+      },
+      "expected_search_changes": 1
+    },
+    "id/articles/bagaimana-konsep-terbentuk/index.html": {
+      "current": {
+        "blob": "c33e293409fba9f5dc3147854f4f0474b1e28735",
+        "patches": [
+          [
+            31517,
+            31626,
+            "Halaman 42 buku menjelaskan bagaimana penempatan nama dalam sistem yang teratur memungkinkan penentuan posisi, hubungan, dan penyusunan prediksi."
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "9832dbd0d1377d0a9cc59b81cd65bfb326bcc5c6",
+        "patches": [
+          [
+            27078,
+            27187,
+            "Halaman 42 buku menjelaskan bagaimana penempatan nama dalam sistem yang teratur memungkinkan penentuan posisi, hubungan, dan penyusunan prediksi."
+          ]
+        ]
+      },
+      "expected_search_changes": 1
+    },
+    "articles/ai-soul-consciousness-understanding-taklif/index.html": {
+      "current": {
+        "blob": "d1b849f3798cab04d2da79af708e53fdbf1a017a",
+        "patches": [
+          [
+            14408,
+            14533,
+            "يشدد الكتاب في ص 52 على مسؤولية الإنسان عن استعمال الآلة التي يصنعها. لا ينكر هذا الموقف قدرة الآلة؛ بل ينقل مركز السؤال"
+          ],
+          [
+            28639,
+            28666,
+            "فكرة الكتاب عن ضرورة ضبط المعرفة بالمسؤولية"
+          ],
+          [
+            31211,
+            31287,
+            "في ص 51 يعرض الكتاب انتقال الإنسان من التعلم إلى تدريب الآلة. جمال هذه الفكرة أنها"
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "c3d0cbcc05d4ed92a8d8bf9f9a070e014a8c5d2d",
+        "patches": [
+          [
+            11132,
+            11257,
+            "يشدد الكتاب في ص 52 على مسؤولية الإنسان عن استعمال الآلة التي يصنعها. لا ينكر هذا الموقف قدرة الآلة؛ بل ينقل مركز السؤال"
+          ],
+          [
+            24557,
+            24584,
+            "فكرة الكتاب عن ضرورة ضبط المعرفة بالمسؤولية"
+          ],
+          [
+            26930,
+            27006,
+            "في ص 51 يعرض الكتاب انتقال الإنسان من التعلم إلى تدريب الآلة. جمال هذه الفكرة أنها"
+          ]
+        ]
+      },
+      "expected_search_changes": 3
+    },
+    "en/articles/ai-soul-consciousness-understanding-taklif/index.html": {
+      "current": {
+        "blob": "61c0f65eda9076aac74503aaa91134f0cb2c6c6c",
+        "patches": [
+          [
+            16361,
+            16527,
+            "On p. 52, the book emphasizes the human responsibility that accompanies making and using a machine. This does not dismiss the machine's ability;"
+          ],
+          [
+            35695,
+            35733,
+            "the book's idea of knowledge governed by responsibility,"
+          ],
+          [
+            39049,
+            39148,
+            "On p. 51 the book describes the transition from human learning to the training of machines. The beauty of this idea lies"
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "d117e95a0a630d6ef35b6183956541496ae9205a",
+        "patches": [
+          [
+            13187,
+            13353,
+            "On p. 52, the book emphasizes the human responsibility that accompanies making and using a machine. This does not dismiss the machine's ability;"
+          ],
+          [
+            31715,
+            31753,
+            "the book's idea of knowledge governed by responsibility,"
+          ],
+          [
+            34870,
+            34969,
+            "On p. 51 the book describes the transition from human learning to the training of machines. The beauty of this idea lies"
+          ]
+        ]
+      },
+      "expected_search_changes": 3
+    },
+    "id/articles/ai-ruh-kesadaran-taklif/index.html": {
+      "current": {
+        "blob": "765e53e5aa58b34305ade26a6a71697126c1dc4f",
+        "patches": [
+          [
+            12373,
+            12522,
+            "Pada hlm. 52, buku tersebut menekankan tanggung jawab manusia atas pembuatan dan penggunaan mesin."
+          ],
+          [
+            35758,
+            35808,
+            "gagasan buku mengenai ilmu yang disertai tanggung jawab"
+          ],
+          [
+            39888,
+            40001,
+            "Pada hlm. 51, buku itu menggambarkan peralihan dari proses belajar manusia menuju pelatihan mesin. Keindahan gagasan ini"
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "6467dd8174f378369dbab7364ac7774f540e53aa",
+        "patches": [
+          [
+            9418,
+            9567,
+            "Pada hlm. 52, buku tersebut menekankan tanggung jawab manusia atas pembuatan dan penggunaan mesin."
+          ],
+          [
+            31350,
+            31400,
+            "gagasan buku mengenai ilmu yang disertai tanggung jawab"
+          ],
+          [
+            35140,
+            35253,
+            "Pada hlm. 51, buku itu menggambarkan peralihan dari proses belajar manusia menuju pelatihan mesin. Keindahan gagasan ini"
+          ]
+        ]
+      },
+      "expected_search_changes": 3
+    },
+    "de/articles/ai-soul-consciousness-understanding-taklif/index.html": {
+      "current": {
+        "blob": "ce5aacc6e7cdf2d1c53574444c4b64d3b6a534d6",
+        "patches": [
+          [
+            11945,
+            12041,
+            "Auf S. 52 betont das Buch die Verantwortung, die den Menschen beim Bau und Gebrauch von Maschinen zukommt."
+          ],
+          [
+            31957,
+            32042,
+            "Auf S. 51 beschreibt das Buch den Übergang vom menschlichen Lernen zum Training von Maschinen."
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "92990b740d0e53ba6f5805a60da044d723f3bb80",
+        "patches": [
+          [
+            8773,
+            8869,
+            "Auf S. 52 betont das Buch die Verantwortung, die den Menschen beim Bau und Gebrauch von Maschinen zukommt."
+          ],
+          [
+            27505,
+            27590,
+            "Auf S. 51 beschreibt das Buch den Übergang vom menschlichen Lernen zum Training von Maschinen."
+          ]
+        ]
+      },
+      "expected_search_changes": 2
+    },
+    "articles/ratq-fatq-big-bang/index.html": {
+      "current": {
+        "blob": "5f670124af71e1b73c074b1a20211d41bedbea96",
+        "patches": [
+          [
+            26293,
+            26383,
+            "لكن قراءة الرتق والفتق باعتبارهما مبدأً كونيًا تحتاج، عند تحويلها إلى حجة منشورة، إلى بيان أن"
+          ],
+          [
+            27220,
+            27336,
+            "وفي الصفحة 34 يربط الكتاب بين دوافع السير والمعرفة اللازمة للنظر والمسؤولية عن قصد الباحث وطلب الهداية."
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "b4e05fea386201338c2cd0bee224b06225396d6e",
+        "patches": [
+          [
+            21863,
+            21953,
+            "لكن قراءة الرتق والفتق باعتبارهما مبدأً كونيًا تحتاج، عند تحويلها إلى حجة منشورة، إلى بيان أن"
+          ],
+          [
+            22686,
+            22802,
+            "وفي الصفحة 34 يربط الكتاب بين دوافع السير والمعرفة اللازمة للنظر والمسؤولية عن قصد الباحث وطلب الهداية."
+          ]
+        ]
+      },
+      "expected_search_changes": 2
+    },
+    "en/articles/ratq-fatq-big-bang/index.html": {
+      "current": {
+        "blob": "e05422e69d6efb1dfd90709480809170c22a83ab",
+        "patches": [
+          [
+            30544,
+            30664,
+            "But presenting ratq and fatq as a cosmic principle in a published argument requires stating"
+          ],
+          [
+            31721,
+            31879,
+            "On p. 34 the book connects the motives for exploring with the knowledge needed for observation, the responsibility of intention and the search for guidance."
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "0528318b203fd1097fb0c62dec8000ed67670fb4",
+        "patches": [
+          [
+            26133,
+            26253,
+            "But presenting ratq and fatq as a cosmic principle in a published argument requires stating"
+          ],
+          [
+            27206,
+            27364,
+            "On p. 34 the book connects the motives for exploring with the knowledge needed for observation, the responsibility of intention and the search for guidance."
+          ]
+        ]
+      },
+      "expected_search_changes": 2
+    },
+    "de/articles/ratq-fatq-big-bang/index.html": {
+      "current": {
+        "blob": "48f8f04979a562b4d5c0d1a4e9075b0e16e8c1b1",
+        "patches": [
+          [
+            27503,
+            27674,
+            "Wer Zusammengefügtsein und Öffnung als kosmisches Prinzip deutet, muss in einem veröffentlichten Argument aber präzisieren:"
+          ],
+          [
+            28613,
+            28744,
+            "Auf S. 34 verbindet das Buch die Gründe für das Erkunden mit dem Wissen, das die Beobachtung braucht, sowie mit verantwortlicher Absicht und der Suche nach Rechtleitung."
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "a9fa27e91a2ed060bf1f2d49dcd325dcef06b1ce",
+        "patches": [
+          [
+            22753,
+            22924,
+            "Wer Zusammengefügtsein und Öffnung als kosmisches Prinzip deutet, muss in einem veröffentlichten Argument aber präzisieren:"
+          ],
+          [
+            23759,
+            23890,
+            "Auf S. 34 verbindet das Buch die Gründe für das Erkunden mit dem Wissen, das die Beobachtung braucht, sowie mit verantwortlicher Absicht und der Suche nach Rechtleitung."
+          ]
+        ]
+      },
+      "expected_search_changes": 2
+    },
+    "id/articles/big-bang-dalam-al-quran/index.html": {
+      "current": {
+        "blob": "028bcf193573fb211ddcb3db84022c9c963f2746",
+        "patches": [
+          [
+            36150,
+            36254,
+            "ketika pemaknaan ratq dan fatq sebagai prinsip kosmis dijadikan hujah yang diterbitkan"
+          ],
+          [
+            37716,
+            37892,
+            "Pada halaman 34 buku menghubungkan alasan melakukan pengamatan dengan ilmu yang dibutuhkan, tanggung jawab atas niat, dan pencarian petunjuk."
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "993a5f080188fdb05a8195afe0c56045cb2f7f1f",
+        "patches": [
+          [
+            31972,
+            32076,
+            "ketika pemaknaan ratq dan fatq sebagai prinsip kosmis dijadikan hujah yang diterbitkan"
+          ],
+          [
+            33434,
+            33610,
+            "Pada halaman 34 buku menghubungkan alasan melakukan pengamatan dengan ilmu yang dibutuhkan, tanggung jawab atas niat, dan pencarian petunjuk."
+          ]
+        ]
+      },
+      "expected_search_changes": 2
+    },
+    "articles/water-life-molecular-properties/index.html": {
+      "current": {
+        "blob": "96a9c94ff7c87a298cee2e1b4ca694b11f45bfb7",
+        "patches": [
+          [
+            17186,
+            17253,
+            "ويربط الكتاب في ص 125 تدبر فعل ﴿جعلنا﴾ بفكرة إعداد الخلق على قدر معلوم؛"
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "6d1891939408a932742c91af2b5876e91db12916",
+        "patches": [
+          [
+            13713,
+            13780,
+            "ويربط الكتاب في ص 125 تدبر فعل ﴿جعلنا﴾ بفكرة إعداد الخلق على قدر معلوم؛"
+          ]
+        ]
+      },
+      "expected_search_changes": 1
+    },
+    "id/articles/air-penting-bagi-kehidupan/index.html": {
+      "current": {
+        "blob": "71300e213ccbac25afaabf59944d1f2f94ba03d2",
+        "patches": [
+          [
+            19201,
+            19289,
+            "Pada halaman 125, buku menghubungkan penyiapan dan pengaturan ciptaan dengan perenungan terhadap kata"
+          ]
+        ]
+      },
+      "historical": {
+        "blob": "3df69ecb9b2c61df99a92a31465d720cd70a3373",
+        "patches": [
+          [
+            15615,
+            15703,
+            "Pada halaman 125, buku menghubungkan penyiapan dan pengaturan ciptaan dengan perenungan terhadap kata"
+          ]
+        ]
+      },
+      "expected_search_changes": 1
+    }
+  },
+  "search": {
+    "search-ar.json": {
+      "blob": "61e9475300eba69bfb518e744df2778831f5c6c8",
+      "routes": []
+    },
+    "search-en.json": {
+      "blob": "49578cde9ee5191ffb2ae783275ea5977fea7def",
+      "routes": []
+    },
+    "search-de.json": {
+      "blob": "08778dfb0750d7b00dedf5e62c04efc357d5ed56",
+      "routes": []
+    },
+    "search-id.json": {
+      "blob": "ec8551b75219a6cc5d4bb240f17412897039684d",
+      "routes": []
+    }
+  }
+}
