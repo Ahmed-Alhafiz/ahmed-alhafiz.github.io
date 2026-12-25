@@ -9,7 +9,7 @@ introducing new integrations. No analytics or advertising traffic is sent here.
 from pathlib import Path
 from urllib.parse import urlsplit,urljoin
 from xml.etree import ElementTree as ET
-import json,re
+import argparse,html,json,re,subprocess
 from bs4 import BeautifulSoup
 ROOT=Path(__file__).resolve().parents[1]
 ORIGIN='https://ahmedalhafiz.com'
@@ -71,4 +71,25 @@ def verify():
     assert "'unsafe-inline'" not in POLICY.split('script-src ',1)[1].split(';',1)[0]
     assert "'unsafe-eval'" not in POLICY
     print('DOCUMENT_SECURITY_POLICY',json.dumps({'canonical_pages':len(rows)-1,'custom_404':1,'pages_with_policy':len(rows),'local_script_references':scripts,'unexpected_resource_origins':0}),flush=True)
-if __name__=='__main__':verify()
+def verify_delta(base):
+    assert re.fullmatch(r'[0-9a-f]{40}',base)
+    added='<meta http-equiv="Content-Security-Policy" content="'+html.escape(POLICY,quote=True)+'"><meta name="referrer" content="'+REFERRER+'">'
+    rows=pages()
+    for p,url in rows:
+        rel=p.relative_to(ROOT).as_posix()
+        before=subprocess.check_output(['git','show',base+':'+rel],cwd=ROOT).decode()
+        match=list(re.finditer(r'<meta\s+charset=["\']?utf-8["\']?\s*/?>',before,re.I))
+        assert len(match)==1,(rel,'base charset')
+        m=match[0]
+        expected=before[:m.end()]+added+before[m.end():]
+        for name in ('analytics-ga4-28.js','analytics-indonesia-pilot.js'):
+            expected=re.sub(r'(/assets/'+re.escape(name)+r')(?:\?[^"\']*)?(?=["\'])',r'\1?v=13.6',expected)
+        assert p.read_text(encoding='utf-8')==expected,(rel,'unapproved HTML delta')
+    print('DOCUMENT_SECURITY_DELTA',json.dumps({'exact_authorized_page_deltas':len(rows),'unapproved_page_deltas':0}),flush=True)
+if __name__=='__main__':
+    parser=argparse.ArgumentParser()
+    parser.add_argument('--base')
+    args=parser.parse_args()
+    verify()
+    if args.base:verify_delta(args.base)
+

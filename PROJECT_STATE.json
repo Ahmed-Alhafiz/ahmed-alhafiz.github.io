@@ -1167,6 +1167,26 @@
       "HTML meta policy cannot set frame-ancestors or HSTS, nosniff, Permissions-Policy response headers.",
       "Inline CSS required; GA4 script/collection allowlist is based on non-advertising configuration. Revalidate before new ad integration."
     ],
-    "secret_scan": "One-time read-only Gitleaks scan of current tree and reachable production history; results pending."
+    "secret_scan": {
+      "scanner": "Gitleaks 8.30.1",
+      "base": "7d8e19b127a7ee381ce7bfa7f3f777ade8dface3",
+      "run": 51808535601,
+      "current_tree_matches": 2,
+      "history_matches": 4,
+      "rule": "generic-api-key",
+      "classification": "Current: public IndexNow ownership key and editorial slug. History: same categories plus two references to an identical old intended public IndexNow ownership key. Historical key file unavailable at that commit; source establishes declared public verification purpose.",
+      "confirmed_confidential_credentials": 0,
+      "limit": "Pattern-based scanner on reachable production history; no claim of a complete security audit or absolute absence of secrets. No matched values logged."
+    },
+    "generation": {
+      "run": 51808535601,
+      "checkpoint": "f0eac0a2eb3a07a9383a05ad6fc5ea254228bfc6",
+      "document_pages": 308,
+      "local_script_references": 615,
+      "consent_assertions": 76,
+      "locales": 4,
+      "real_network_requests": 0,
+      "status": "passed"
+    }
   }
 }
