@@ -171,7 +171,7 @@ for workflow in sorted((ROOT / ".github/workflows").glob("*.y*ml")):
         m = re.match(r"^\s*(?:-\s*)?uses:\s*([^\s#]+)", line)
         if not m:
             continue
-        ref = m.group(1).strip("'\\"")
+        ref = m.group(1).strip(chr(39) + chr(34))
         if ref.startswith("./"):
             continue
         if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.\-/]+@[0-9a-f]{40}", ref):
