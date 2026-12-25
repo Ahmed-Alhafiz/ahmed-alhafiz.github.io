@@ -13,7 +13,7 @@
   const pathPattern=/^\/(?:en\/|de\/|id\/)?(?:articles|books)\/[a-z0-9-]+\/$/;
   if(model.lang!==lang||!Array.isArray(questions)||questions.length!==30||
      questions.some((q,i)=>q.id!=='q'+String(i+1).padStart(2,'0')||typeof q.question!=='string'||
-       typeof q.category!=='string'||typeof q.cta!=='string'||!pathPattern.test(q.href)||!art.has(q.art)))return;
+       typeof q.category!=='string'||typeof q.cta!=='string'||!pathPattern.test(q.href)||!art.has(q.art)||typeof model.artAlts?.[q.art]!=='string'))return;
   const category=root.querySelector('[data-hero-category]');
   const question=root.querySelector('[data-hero-question]');
   const link=root.querySelector('[data-hero-link]');
@@ -70,6 +70,7 @@
     link.setAttribute('href',q.href);
     link.dataset.questionId=q.id;
     cta.textContent=q.cta;
+    image.alt=model.artAlts[q.art];
     const src='/a/'+q.art+'-s.webp';
     if(image.getAttribute('src')!==src){
       image.srcset=src+' 600w, /a/'+q.art+'.webp 960w';

@@ -40,6 +40,7 @@ function boot(lang,{host='ahmedalhafiz.com',consent=null,state=null,blocked=fals
   assert.equal(nodes['[data-hero-question]'].textContent,q.question);
   assert.equal(nodes['[data-hero-category]'].textContent,q.category);
   assert.equal(nodes['[data-hero-cta]'].textContent,q.cta);
+  assert.equal(nodes['.painting img'].alt,models[lang].artAlts[q.art]);
   assert.equal(nodes['[data-hero-controls]'].hidden,false);
  };
  return {nodes,link,events,doc,flush,observe,assertQuestion,state:()=>saved,

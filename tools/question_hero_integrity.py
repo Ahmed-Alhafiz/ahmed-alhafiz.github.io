@@ -46,6 +46,7 @@ def verify():
         qs=model['questions']
         assert len(qs)==30 and len({q['href'] for q in qs})==30 and len({q['question'] for q in qs})==30
         assert {q['art'] for q in qs}=={2,5,8,11}
+        assert set(model['artAlts'])=={'2','5','8','11'} and all(model['artAlts'].values())
         for i,q in enumerate(qs,1):
             href=q['href'];want=prefix+'/'
             assert q['id']==f'q{i:02}' and q['question'][-1] in ('?','؟') and 15<len(q['question'])<=150
@@ -62,7 +63,7 @@ def verify():
         assert link['href']==q['href'] and link['data-question-id']==q['id'] and hero.select_one('[data-hero-cta]').get_text()==q['cta']
         assert hero.select_one('[data-hero-question]').get_text()==q['question'] and hero.select_one('[data-hero-category]').get_text()==q['category']
         img=hero.select_one('img')
-        assert img['src']==f"/a/{q['art']}-s.webp" and img['alt']=='' and img['fetchpriority']=='high' and img.get('loading')!='lazy'
+        assert img['src']==f"/a/{q['art']}-s.webp" and img['alt']==model['artAlts'][str(q['art'])] and img['fetchpriority']=='high' and img.get('loading')!='lazy'
         assert img['srcset']==f"/a/{q['art']}-s.webp 600w, /a/{q['art']}.webp 960w"
         assert hero.select_one('[data-hero-controls]').has_attr('hidden') and len(hero.select('button[aria-label]'))==2
         if lang=='ar':
