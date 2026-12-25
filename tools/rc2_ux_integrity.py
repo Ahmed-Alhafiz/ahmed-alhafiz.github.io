@@ -11,11 +11,12 @@ import json
 import hashlib
 from bs4 import BeautifulSoup
 from book_synopsis_integrity import verify as verify_book_synopses
+from author_surface_integrity import verify as verify_author_surfaces
 from no_book_excerpts import verify as verify_no_book_excerpts
 
 ROOT=Path(__file__).resolve().parents[1]
 LOCALES=('ar','en','de','id')
-CONTACTS={'https://medium.com/@AhmedAlhafiz','https://www.instagram.com/ahmed_666_8','mailto:hhafz9924@gmail.com'}
+CONTACTS={'https://www.instagram.com/ahmed_666_8','mailto:hhafz9924@gmail.com'}
 COVERS={'umm-abbas':(900,1253),'sirou-fi-alard':(900,1294),'kitab-al-kutub':(900,1354),'juhayman':(800,1200)}
 
 def check(value,context):
@@ -59,6 +60,7 @@ def cover(img,slug,context,full=False):
 def main():
     portrait_assets()
     verify_book_synopses()
+    verify_author_surfaces()
     verify_no_book_excerpts()
     pages=sorted(p for p in ROOT.rglob('*.html') if '.git' not in p.parts and p.name not in {'404.html','google904951439b331720.html'})
     check(len(pages)>=307,'public page inventory incomplete')
@@ -92,7 +94,7 @@ def main():
             portrait(h.select_one('header img.portrait'),base+' home',small=True);portrait(a.select_one('main img.portrait.large'),base+' profile')
             check(h.select_one('header img.portrait').find_parent('a').get('href')==base+'/about/',base+' portrait about destination')
             check(len(a.select('#contact'))==1,base+' profile contact section')
-            contacts=a.select('#contact a.contact-channel');check(len(contacts)==3 and {x.get('href') for x in contacts}==CONTACTS,base+' official channels')
+            contacts=a.select('#contact a.contact-channel');check(len(contacts)==2 and {x.get('href') for x in contacts}==CONTACTS,base+' official channels')
             check(all(x.select_one('small[dir=ltr]') for x in contacts),base+' unsafe account direction')
             for s in (h,a):check(len(s.select('main img.original-cover.grid'))==4,base+' four works missing')
             if lang=='id':continue

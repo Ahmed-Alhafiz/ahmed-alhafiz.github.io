@@ -28,7 +28,7 @@ driver = webdriver.Chrome(options=opts)
 wait = WebDriverWait(driver, 10)
 driver.set_page_load_timeout(25)
 results=[]
-CONTACTS={"https://medium.com/@AhmedAlhafiz","https://www.instagram.com/ahmed_666_8","mailto:hhafz9924@gmail.com"}
+CONTACTS={"https://www.instagram.com/ahmed_666_8","mailto:hhafz9924@gmail.com"}
 THUMBNAILS={}
 
 def find(sel): return driver.find_element(By.CSS_SELECTOR, sel)
@@ -68,7 +68,7 @@ def case(name,fn):
     if len(results)%50==0:print('RC2_BROWSER_PROGRESS',len(results),flush=True)
 
 def footer_geometry(route):
-    wait.until(lambda _:len(all_('footer .footer-channels a'))==3)
+    wait.until(lambda _:len(all_('footer .footer-channels a'))==2)
     footer=find('footer#site-footer'); links=all_('footer .footer-channels a')
     assert {e.get_attribute('href') for e in links}==CONTACTS,route
     lang=js('return document.documentElement.lang'); root='/' if lang=='ar' else '/'+lang+'/'
@@ -154,12 +154,21 @@ def catalogue(route):
     finally:driver.execute_cdp_cmd('Emulation.setScriptExecutionDisabled',{'value':False})
 
 def cover(route):
-    open_page(route);footer_geometry(route);image_geometry('main button.displayCover img');show('fullcover','main [data-open=fullcover]')
+    open_page(route);footer_geometry(route);image_geometry('main button.displayCover img')
+    assert not all_('main button.displayCover .zoom-hint'),route
+    trigger=find('main button.displayCover');img=find('main button.displayCover img')
+    assert js("""const b=arguments[0],i=arguments[1],r=b.getBoundingClientRect(),s=i.getBoundingClientRect();return b.textContent.trim()===''&&b.getAttribute('aria-label')&&Math.abs(r.width-s.width)<=2&&Math.abs(r.height-s.height)<=2&&getComputedStyle(b).cursor==='zoom-in'""",trigger,img),route
+    click(img)
+    wait.until(lambda _:js('return document.getElementById("fullcover").open'))
     wait.until(lambda _:js('return document.querySelector("#fullcover img").naturalWidth>0'))
     image_geometry('#fullcover img')
     assert js("return document.querySelector('#fullcover img').getBoundingClientRect().width>0")
     driver.switch_to.active_element.send_keys(Keys.ESCAPE)
     wait.until(lambda _:not js('return document.querySelector("#fullcover").open'))
+    trigger.send_keys(Keys.ENTER)
+    wait.until(lambda _:js('return document.getElementById("fullcover").open'))
+    click(find('#fullcover [data-close]'))
+    wait.until(lambda _:not js('return document.getElementById("fullcover").open'))
     if 'sirou-fi-alard' in route:
         links=all_('main a[href^="https://house101.ae/product/"]')
         assert len(links)==2 and len({e.get_attribute('href') for e in links})==1

@@ -21,7 +21,6 @@ AUTHOR_NAME = "أحمد الحافظ — Ahmed Alhafiz"
 ALIASES = ["أحمد الحافظ", "Ahmed Alhafiz", "Ahmad Alhafiz"]
 EMAIL = "mailto:hhafz9924@gmail.com"
 SAME_AS = [
-    "https://medium.com/@AhmedAlhafiz",
     "https://www.instagram.com/ahmed_666_8",
 ]
 MANIFEST_URL = "https://ahmedalhafiz.com/author.json"
@@ -176,7 +175,7 @@ def validate_person(node: dict, context: str, errors: list[str]) -> None:
     if node.get("email") != EMAIL:
         errors.append(f"{context}: official public email missing or inconsistent")
     if node.get("sameAs") != SAME_AS:
-        errors.append(f"{context}: sameAs must contain only the two verified public profiles")
+        errors.append(f"{context}: sameAs must contain only the remaining verified public profile")
     image = node.get("image")
     if not isinstance(image, dict):
         errors.append(f"{context}: ImageObject missing")
@@ -571,7 +570,7 @@ def main() -> None:
         raise SystemExit(1)
     print(
         "Entity integrity passed: canonical bilingual name, Arabic and Latin aliases, one author ID, "
-        "two verified public profiles, one machine-readable manifest, four visible profile editions, "
+        "one verified public profile, one machine-readable manifest, four visible profile editions, "
         "two published and two forthcoming books, four current reference pillars, four multilingual book-to-research graphs, "
         "canonical Juhayman title, and no alias doorway pages."
     )

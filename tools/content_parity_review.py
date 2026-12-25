@@ -16,6 +16,7 @@ from urllib.parse import urljoin, urlsplit, unquote
 
 from bs4 import BeautifulSoup
 from book_synopsis_integrity import allowed_id_synopsis
+from author_surface_integrity import approved_contact_change
 
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = "https://ahmedalhafiz.com"
@@ -156,12 +157,17 @@ def main():
         COUNTS["approved_units"] += len(a)
         for key, node in a.items():
             if key not in b:
+                if approved_contact_change(path,key,raw_text(node),None):
+                    COUNTS["author_approved_contact_withdrawals"] += 1
+                    continue
                 issue("missing_unit", path, attr=key[0], unit=key[1], tag=node.name,
                       href=node.find("a").get("href") if node.find("a") else None)
                 continue
             before, after = raw_text(node), raw_text(b[key])
             if before == after:
                 COUNTS["exact_units"] += 1
+            elif approved_contact_change(path,key,before,after):
+                COUNTS["author_approved_contact_updates"] += 1
             elif allowed_id_synopsis(path,key,before,after):
                 COUNTS["author_approved_synopsis_updates"] += 1
             elif norm(before) == norm(after):

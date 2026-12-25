@@ -198,7 +198,7 @@ function anchorTarget(hash){
 function revealAnchor(target){
  for(let node=target.closest('details');node;node=node.parentElement?.closest('details'))node.open=true;
 }
-// Direct official channels; the static author page also exposes all three
+// Direct official channels; the static author page also exposes both
 // when JavaScript is unavailable. Repeated local preview navigation is safe.
 function restoreFooter(lang){
  const footer=document.querySelector('footer#site-footer');if(!footer)return;
@@ -209,7 +209,7 @@ function restoreFooter(lang){
   group=footer.querySelector('.legacy-contact')||document.createElement('div');
   group.classList.add('footer-channels');group.setAttribute('role','group');group.setAttribute('aria-label',labels[0]);
   group.replaceChildren();
-  for(const [name,href] of [['Medium','https://medium.com/@AhmedAlhafiz'],['Instagram','https://www.instagram.com/ahmed_666_8'],[labels[1],'mailto:hhafz9924@gmail.com']]){
+  for(const [name,href] of [['Instagram','https://www.instagram.com/ahmed_666_8'],[labels[1],'mailto:hhafz9924@gmail.com']]){
    const link=document.createElement('a');link.textContent=name;link.href=href;link.setAttribute('aria-label',name);
    if(href.startsWith('https:')){link.target='_blank';link.rel='me noopener noreferrer';link.dir='ltr'}
    group.append(link)
