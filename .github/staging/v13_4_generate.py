@@ -30,6 +30,13 @@ for p in sorted(ROOT.rglob('*.html')):
         s,n=re.subn(pattern,'',s)
         assert n==2,(rel,n)
         counts['static_contact_links']+=n
+    # Some older layouts retain a static footer contact fallback.
+    pattern=r'<a\b(?=[^>]*\bhref="https://medium\.com/@AhmedAlhafiz")[^>]*>[\s\S]*?</a>'
+    for m in list(re.finditer(pattern,s)):
+        soup=BeautifulSoup(s,'html.parser')
+        hits=soup.select('a[href="'+URL+'"]')
+        assert hits and all(x.find_parent('footer') and not x.has_attr('data-support-unit') for x in hits),(rel,'unclassified anchor')
+        s=once(s,m[0],'',rel);counts['legacy_contact_links']+=1
     def cover(m):
         original=m[0]
         assert original.count('class="zoom-hint"')==1,(rel,'unexpected cover')

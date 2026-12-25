@@ -26,7 +26,8 @@ jobs:
           set -euo pipefail
           test "$REF_NAME" = "review/v13-4-20261225"
           test "$(git rev-parse HEAD)" = "$EXPECTED_SHA"
-          test "$(git rev-parse HEAD^)" = "78a42bc38b496e2612be0baec5eba56f0933b104"
+          git merge-base --is-ancestor "78a42bc38b496e2612be0baec5eba56f0933b104" HEAD
+          test "$(git diff --name-only 78a42bc38b496e2612be0baec5eba56f0933b104 HEAD | sort)" = "$(printf '%s\n' .github/staging/v13_4_generate.py .github/workflows/staged-v13-4.yml | sort)"
           python .github/staging/v13_4_generate.py
           git rm .github/staging/v13_4_generate.py
           git add -A
