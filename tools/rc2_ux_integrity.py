@@ -11,11 +11,12 @@ import json
 import hashlib
 from bs4 import BeautifulSoup
 from book_synopsis_integrity import verify as verify_book_synopses
+from author_surface_integrity import verify as verify_author_surfaces
 from no_book_excerpts import verify as verify_no_book_excerpts
 
 ROOT=Path(__file__).resolve().parents[1]
 LOCALES=('ar','en','de','id')
-CONTACTS={'https://medium.com/@AhmedAlhafiz','https://www.instagram.com/ahmed_666_8','mailto:hhafz9924@gmail.com'}
+CONTACTS={'https://www.instagram.com/ahmed_666_8','mailto:hhafz9924@gmail.com'}
 COVERS={'umm-abbas':(900,1253),'sirou-fi-alard':(900,1294),'kitab-al-kutub':(900,1354),'juhayman':(800,1200)}
 
 def check(value,context):
@@ -59,6 +60,7 @@ def cover(img,slug,context,full=False):
 def main():
     portrait_assets()
     verify_book_synopses()
+    verify_author_surfaces()
     verify_no_book_excerpts()
     pages=sorted(p for p in ROOT.rglob('*.html') if '.git' not in p.parts and p.name not in {'404.html','google904951439b331720.html'})
     check(len(pages)>=307,'public page inventory incomplete')
@@ -76,7 +78,7 @@ def main():
             f=s.footer;check({base+'/about/',base+'/privacy/','#top'}<=links(f),rel+' static footer destinations')
             check(f.select_one('small') and f.select_one('small').get_text(strip=True),rel+' footer identity missing')
             check(f.select_one('[data-open=settings]') is not None and not f.select('[data-open=languages], .langs, [hreflang]'),rel+' footer controls drift')
-            check(len(s.select('script[src="/a/main.js"][defer]'))==1,rel+' footer controller missing')
+            check(len(s.select('script[src="/a/main.js?v=13.4"][defer]'))==1,rel+' footer controller missing or stale')
             check('https://github.com/Ahmed-Alhafiz' not in raw,rel+' GitHub public identity')
             check(not s.select('.identity-links,.shell.nav-wrap,.skip-link'),rel+' legacy layout')
             for block in s.select('script[type="application/ld+json"]'):json.loads(block.get_text())
@@ -92,7 +94,7 @@ def main():
             portrait(h.select_one('header img.portrait'),base+' home',small=True);portrait(a.select_one('main img.portrait.large'),base+' profile')
             check(h.select_one('header img.portrait').find_parent('a').get('href')==base+'/about/',base+' portrait about destination')
             check(len(a.select('#contact'))==1,base+' profile contact section')
-            contacts=a.select('#contact a.contact-channel');check(len(contacts)==3 and {x.get('href') for x in contacts}==CONTACTS,base+' official channels')
+            contacts=a.select('#contact a.contact-channel');check(len(contacts)==2 and {x.get('href') for x in contacts}==CONTACTS,base+' official channels')
             check(all(x.select_one('small[dir=ltr]') for x in contacts),base+' unsafe account direction')
             for s in (h,a):check(len(s.select('main img.original-cover.grid'))==4,base+' four works missing')
             if lang=='id':continue
@@ -107,8 +109,8 @@ def main():
                 check(not b.select('[data-open=passage],dialog#passage,.bookinfo figure'),route+' manuscript excerpt remains')
                 check(b.select_one('.bookacts a[href]') is not None,route+' book action missing')
         except (AssertionError,AttributeError,ValueError) as e:errors.append(str(e))
-    check(cards>=44,'book card count incomplete')
     if errors:raise SystemExit('\n'.join(errors))
+    check(cards>=44,'book card count incomplete')
     print(f'RC2 static UX passed: {len(pages)} localized public surfaces, {cards} original-artwork responsive cards, 12 cover/detail pages, 4 static contact fallbacks. Dynamic footer and geometry verified in browser gate.')
 
 if __name__=='__main__':main()

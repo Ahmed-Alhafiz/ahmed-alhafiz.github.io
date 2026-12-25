@@ -1,0 +1,37 @@
+#!/usr/bin/env python3
+"""Enforce author-directed removal of the Medium account from public surfaces."""
+from pathlib import Path
+import re
+import json
+from bs4 import BeautifulSoup
+ROOT=Path(__file__).resolve().parents[1]
+WITHDRAWN='https://medium.com/@AhmedAlhafiz'
+BEFORE='Saluran eksternal yang saat ini telah dikonfirmasi hanya Medium dan Instagram, selain alamat surel yang tercantum di bagian kontak.'
+AFTER='Saluran eksternal yang dicantumkan adalah Instagram dan alamat surel di bagian kontak. Artikel baru diterbitkan di situs resmi ini.'
+def approved_contact_change(path,key,before,after):
+    if path!='id/about/index.html' or key[0]!='data-support-unit':return False
+    if key[1]=='A058':return before.strip()==BEFORE and after==AFTER
+    if key[1]=='A063':return re.sub(r'\s+','',before)=='Medium@AhmedAlhafiz' and after is None
+    return False
+def verify():
+    pages=0;covers=0
+    for p in ROOT.rglob('*.html'):
+        if '.git' in p.parts:continue
+        rel=p.relative_to(ROOT).as_posix()
+        raw=p.read_text(encoding='utf-8')
+        assert WITHDRAWN.lower() not in raw.lower(),(rel,'withdrawn account')
+        soup=BeautifulSoup(raw,'html.parser');pages+=1
+        for b in soup.select('button.displayCover'):
+            covers+=1
+            assert b.get('data-open')=='fullcover' and b.get('aria-label') and b.get('aria-haspopup')=='dialog',rel
+            assert not b.select('.zoom-hint') and not b.get_text(strip=True),rel
+            assert len(b.select('img.original-cover.single'))==1,rel
+            assert soup.select_one('dialog#fullcover img.original-cover.full'),rel
+        if rel in ('about/index.html','en/about/index.html','de/about/index.html','id/about/index.html'):
+            contacts=soup.select('#contact a.contact-channel')
+            assert len(contacts)==2 and all('medium' not in a['href'].lower() for a in contacts),rel
+    assert covers==12,covers
+    assert WITHDRAWN.lower() not in (ROOT/'a/main.js').read_text(encoding='utf-8').lower()
+    assert WITHDRAWN.lower() not in (ROOT/'author.json').read_text(encoding='utf-8').lower()
+    print('V13_4_AUTHOR_SURFACES',json.dumps({'html_pages':pages,'clickable_covers':covers,'profile_editions':4,'medium_promotional_links':0}),flush=True)
+if __name__=='__main__':verify()

@@ -2,13 +2,13 @@
   "schema_version": 1,
   "project": "ahmed-alhafiz.github.io",
   "source_of_truth": "GitHub",
-  "branch": "review/v13-3-20261225",
-  "head_sha": "e1849e0a3987b0be607e3fecbf77c2eb01004e95",
-  "head_sha_semantics": "Generated combined candidate checkpoint; final cleanup and fresh CI required.",
-  "status": "v13_3_candidate_verification_pending",
+  "branch": "review/v13-4-20261225",
+  "head_sha": "78a42bc38b496e2612be0baec5eba56f0933b104",
+  "head_sha_semantics": "Published V13.3 baseline; V13.4 needs fresh checks.",
+  "status": "v13_4_candidate_verification_pending",
   "updated_at": "2026-12-25",
-  "current_task": "Verify combined V13.3 worker search, editorial graph and mobile assets.",
-  "next_action": "Run protected PR #308 gates and verify live deployment after any successful merge.",
+  "current_task": "Direct cover zoom and remove Medium promotional links.",
+  "next_action": "Verify candidate and publish only after protected gates succeed.",
   "latest_site_audit_checkpoint": {
     "verified_at": "2026-10-03T20:54:44+02:00",
     "pull_request": 148,
@@ -1162,5 +1162,18 @@
       "failed": 4,
       "reason": "Four new lookup tests timed out after correct body matches; explicit Escape behavior and diagnostics added, fresh run required."
     }
+  },
+  "v13_4_checkpoint": {
+    "base": "78a42bc38b496e2612be0baec5eba56f0933b104",
+    "scope": "12 clickable covers without visible enlargement strip; withdraw Medium promotional links and sameAs account; preserve Instagram/email, original assets and articles.",
+    "counts": {
+      "schema_profile_refs": 74,
+      "static_contact_links": 8,
+      "css_refs": 307,
+      "js_refs": 307,
+      "covers": 12,
+      "legacy_contact_links": 1
+    },
+    "prior_release_verified": true
   }
 }

@@ -6,7 +6,7 @@ permissions:
   contents: read
 jobs:
   compare:
-    if: startsWith(github.head_ref, 'review/v13-rc2-') || startsWith(github.head_ref, 'review/v13-1-') || startsWith(github.head_ref, 'review/v13-2-') || startsWith(github.head_ref, 'review/v13-3-')
+    if: startsWith(github.head_ref, 'review/v13-rc2-') || startsWith(github.head_ref, 'review/v13-1-') || startsWith(github.head_ref, 'review/v13-2-') || startsWith(github.head_ref, 'review/v13-3-') || startsWith(github.head_ref, 'review/v13-4-')
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
