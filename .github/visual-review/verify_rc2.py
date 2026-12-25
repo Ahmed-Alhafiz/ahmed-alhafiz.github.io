@@ -27,6 +27,7 @@ opts.page_load_strategy = 'eager'
 driver = webdriver.Chrome(options=opts)
 wait = WebDriverWait(driver, 10)
 driver.set_page_load_timeout(25)
+driver.execute_cdp_cmd('Page.addScriptToEvaluateOnNewDocument',{'source':"window.__documentPolicyViolations=[];addEventListener('securitypolicyviolation',e=>window.__documentPolicyViolations.push({directive:e.violatedDirective,blocked:e.blockedURI}));"})
 results=[]
 CONTACTS={"https://www.instagram.com/ahmed_666_8","mailto:hhafz9924@gmail.com"}
 THUMBNAILS={}
@@ -53,10 +54,14 @@ def open_page(route):
     if reject:
         click(reject[0]);wait.until(lambda _:not all_('#analytics-consent'))
     assert not all_('script[src*="googletagmanager"]'), 'Analytics loaded without consent'
+    assert js("return !!document.querySelector('meta[http-equiv=Content-Security-Policy]')"),route
 
 def case(name,fn):
     try:
-        fn();results.append({'name':name,'pass':True})
+        fn()
+        violations=js('return window.__documentPolicyViolations||[]')
+        assert not violations,('unexpected CSP violation',violations[:4])
+        results.append({'name':name,'pass':True})
     except Exception as exc:
         results.append({'name':name,'pass':False,'error':str(exc)[:1200]})
         print('RC2_BROWSER_FAIL',name,str(exc)[:300],flush=True)
@@ -347,6 +352,46 @@ def privacy(route):
     click(find('#analytics-consent button[data-consent=denied]'))
     wait.until(lambda _:not all_('#analytics-consent'))
 
+
+def policy_probe(route):
+    open_page(route)
+    assert js("""return document.querySelector('meta[http-equiv=Content-Security-Policy]').content.includes("object-src 'none'")""")
+    js("""window.__inlineProbe=false;window.__dataProbe=false;
+          let a=document.createElement('script');a.textContent='window.__inlineProbe=true';document.head.append(a);
+          let b=document.createElement('script');b.src='data:text/javascript,window.__dataProbe=true';document.head.append(b);""")
+    wait.until(lambda _:js('return window.__documentPolicyViolations.length>=2'))
+    assert js('return window.__inlineProbe===false && window.__dataProbe===false'),route
+    violations=js('return window.__documentPolicyViolations')
+    assert all(v['directive'].startswith('script-src') for v in violations),violations
+    js('window.__documentPolicyViolations=[]')
+    print('CSP_BROWSER_BLOCK',route,json.dumps(violations),flush=True)
+
+def consent_tabs(route):
+    open_page(route)
+    original=driver.current_window_handle
+    try:
+        driver.switch_to.new_window('tab')
+        second=driver.current_window_handle
+        open_page(route)
+        click(find('[data-analytics-consent-reset]'))
+        wait.until(lambda _:bool(all_('#analytics-consent')))
+        driver.switch_to.window(original)
+        wait.until(lambda _:bool(all_('#analytics-consent')))
+        click(find('#analytics-consent button[data-consent=denied]'))
+        wait.until(lambda _:not all_('#analytics-consent'))
+        driver.switch_to.window(second)
+        wait.until(lambda _:not all_('#analytics-consent'))
+        assert not all_('script[src*="googletagmanager"]')
+        assert not js('return window.__documentPolicyViolations||[]')
+    finally:
+        if driver.current_window_handle!=original:driver.close()
+        else:
+            for h in driver.window_handles:
+                if h!=original:driver.switch_to.window(h);driver.close()
+        driver.switch_to.window(original)
+    assert not all_('script[src*="googletagmanager"]')
+    print('CONSENT_BROWSER_TABS',route,'passed',flush=True)
+
 try:
     routes=[urlsplit(e.text).path for e in ET.parse('sitemap.xml').findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
     viewport(360,800)
@@ -424,6 +469,10 @@ try:
         lang=source.split('/')[1] if source.split('/')[1] in ('en','de','id') else 'ar'
         case('V13.3 related '+source+' -> '+target,lambda source=source,target=target,lang=lang:related_navigation(source,target,lang))
     case('V13.3 no-worker fallback',fallback_lookup)
+    for route in ('/','/en/','/de/','/id/'):
+        case('V13.6 policy '+route,lambda route=route:policy_probe(route))
+    for route in ('/privacy/','/id/privacy/'):
+        case('V13.6 consent tabs '+route,lambda route=route:consent_tabs(route))
 finally:
     driver.quit()
     for width,items in THUMBNAILS.items():

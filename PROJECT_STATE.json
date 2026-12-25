@@ -3,12 +3,12 @@
   "project": "ahmed-alhafiz.github.io",
   "source_of_truth": "GitHub",
   "branch": "main",
-  "head_sha": "0d842fcef374d7edef9053dae8e760d00ca227d8",
-  "head_sha_semantics": "Last independently verified production baseline V13.4. V13.5 deployment-boundary candidate is a separate review branch; see v13_5_checkpoint.",
-  "status": "v13_4_live_verified_v13_5_boundary_candidate",
+  "head_sha": "7d8e19b127a7ee381ce7bfa7f3f777ade8dface3",
+  "head_sha_semantics": "Last independently verified production V13.5; V13.6 candidate is a separate review branch.",
+  "status": "v13_5_live_verified_v13_6_security_candidate",
   "updated_at": "2026-12-25",
-  "current_task": "Restrict the Pages build to intended public files; preserve public content and repository history.",
-  "next_action": "Verify exact production artifact boundary through protected PR; check deployment and internal URL removal after merge. Google reauthorization and authenticated AdSense diagnosis remain separate.",
+  "current_task": "Document CSP and consent synchronization; verify with protected release gates.",
+  "next_action": "Inspect secret-scan summary and run all candidate gates before merge. Reauthorize Google privately and inspect authenticated AdSense reason.",
   "latest_site_audit_checkpoint": {
     "verified_at": "2026-10-03T20:54:44+02:00",
     "pull_request": 148,
@@ -127,51 +127,40 @@
     "owner_authorized": true
   },
   "last_verified": {
-    "code_sha": "0d842fcef374d7edef9053dae8e760d00ca227d8",
-    "pr": 309,
+    "code_sha": "7d8e19b127a7ee381ce7bfa7f3f777ade8dface3",
+    "pr": 310,
     "checks": {
       "premerge": "6/6 completed successfully",
-      "pr_policy": {
+      "policy": {
         "status": "success",
-        "run": 51804239434
+        "run": 51806602879
       },
       "postmerge": {
         "status": "success",
         "runs": [
-          51804319042,
-          51804319019,
-          51804319057,
-          51804319053,
-          51804319051,
-          51804318990,
-          51804317469
+          51806680001,
+          51806679986,
+          51806679989,
+          51806680004,
+          51806678689
         ]
       },
       "live_audit": {
         "status": "success",
-        "run": 51805307230,
-        "public_routes": 307,
+        "run": 51806859441,
+        "routes": 307,
         "http200": 307,
         "byte_equal": 307,
-        "canonical_match": 307,
-        "language_match": 307,
-        "known_excerpts": 0,
-        "medium_promotional_links": 0,
-        "clickable_covers": 12,
+        "internal_probes_404": 10,
         "browser_passed": 16,
-        "browser_total": 16,
-        "slow_mobile_load_ms": [
-          4028,
-          3953,
-          3901,
-          3942
-        ]
+        "browser_total": 16
       }
     },
     "evidence": {
       "browser_release_tests": 702,
       "protected_reading_pages": 264,
       "public_sitemap_urls": 307,
+      "public_artifact_files_byte_equal": 830,
       "technical_warnings": 22
     }
   },
@@ -1162,6 +1151,22 @@
     "scope": "Exclude internal governance documents, audit reports and tools from Pages without deleting them from Git. Verify actual generated artifact, every canonical page and byte equality of intended public assets. No public page, cover, title, manuscript or article changed.",
     "live_finding": "9 of 10 probed internal URLs returned HTTP 200 on V13.4, including rendered governance Markdown, state JSON and tools; public GitHub repository/history remains accessible.",
     "audit_run": 51805307230,
-    "status": "candidate_pending"
+    "status": "published_live_verified",
+    "merge_sha": "7d8e19b127a7ee381ce7bfa7f3f777ade8dface3",
+    "pages_run": 51806678689,
+    "postdeploy_audit_run": 51806859441,
+    "public_routes_byte_equal": 307,
+    "internal_probes_404": 10,
+    "live_browser_passed": 16
+  },
+  "v13_6_checkpoint": {
+    "base": "7d8e19b127a7ee381ce7bfa7f3f777ade8dface3",
+    "status": "candidate_pending",
+    "scope": "Early CSP and explicit referrer policy on canonical pages plus 404; synchronize cross-tab consent; local and simulated browser tests; no edits to article bodies, original images, CSS, publisher links, SEO metadata, or GA4 configuration.",
+    "csp_limitations": [
+      "HTML meta policy cannot set frame-ancestors or HSTS, nosniff, Permissions-Policy response headers.",
+      "Inline CSS required; GA4 script/collection allowlist is based on non-advertising configuration. Revalidate before new ad integration."
+    ],
+    "secret_scan": "One-time read-only Gitleaks scan of current tree and reachable production history; results pending."
   }
 }
