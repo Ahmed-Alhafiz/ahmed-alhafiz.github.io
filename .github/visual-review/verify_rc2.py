@@ -89,6 +89,7 @@ def snapshot(name):
 
 def geometry(route):
     open_page(route)
+    assert not all_('[data-open=passage],dialog#passage'),route
     footer_geometry(route)
     info=js('''const h=document.querySelector('header.mast'),ids=[...document.querySelectorAll('[id]')].map(e=>e.id);
       const nav=h?.querySelector('nav');
@@ -103,6 +104,7 @@ def geometry(route):
     actual=dict(info['langs'])
     assert all(actual.get(k)==v for k,v in info['alts']),info
     if all_('main.reader'):
+        assert js("""return [...document.querySelectorAll('main .closing > a.cta')].every(e=>{const r=e.getBoundingClientRect(),s=getComputedStyle(e);return !r.width||!r.height||(r.width>=44&&r.height>=44&&r.left>=-1&&r.right<=innerWidth+1&&parseFloat(s.borderRadius)>=7)})"""),route
         show('contents','main .readbar [data-open=contents]')
         dims=js('''const d=document.querySelector('#contents');const b=d.getBoundingClientRect();const links=[...d.querySelectorAll('a.jump')];return {n:links.length,width:d.clientWidth,scroll:d.scrollWidth,outside:links.filter(a=>{const r=a.getBoundingClientRect();return r.left<b.left-1||r.right>b.right+1}).length,missing:links.filter(a=>{try{return !document.getElementById(decodeURIComponent(a.hash.slice(1)))}catch{return true}}).map(a=>a.hash)}''')
         assert dims['n']>0 and dims['scroll']<=dims['width']+1 and not dims['outside'] and not dims['missing'],(route,dims)
@@ -230,13 +232,15 @@ def english_anchor(source,target,label):
 
 def home_novel_link(route):
     open_page(route)
-    assert not all_('main [data-open="passage"]') and not all_('dialog#passage'),route
+    assert not all_('main [data-open="passage"]') and not all_('dialog#passage') and not all_('.opening .prologue blockquote'),route
+    assert all_('.opening .hero-teaser'),route
     links=all_('main .opening .heroacts a.novel-link')
     assert len(links)==1,route
     a=links[0]
     target=urlsplit(a.get_attribute('href')).path
     expected=(route if route in ('/en/','/de/') else '/')+'books/kitab-al-kutub/'
     assert target==expected and a.is_displayed(),(route,target,expected)
+    assert js("return parseFloat(getComputedStyle(arguments[0]).borderRadius)>=7",a),route
     assert js('''const r=arguments[0].getBoundingClientRect();return r.width>0&&r.height>=43&&r.left>=-1&&r.right<=innerWidth+1''',a),route
     if route=='/id/':
         assert 'Dalam bahasa Arab' in a.text and a.get_attribute('hreflang')=='ar'
@@ -256,7 +260,19 @@ def book_synopsis(route):
       return p.length>=3&&p.every(e=>{const r=e.getBoundingClientRect();return e.innerText.trim().length>0&&r.width>0&&r.height>0&&r.left>=-1&&r.right<=innerWidth+1})&&document.documentElement.scrollWidth<=innerWidth+1'''),route
     click(summary)
     wait.until(lambda _:not js('return arguments[0].parentElement.open',summary))
-    assert all_('main button[data-open="passage"]') and all_('dialog#passage'),route
+    assert not all_('main [data-open="passage"]') and not all_('dialog#passage') and not all_('.bookinfo figure'),route
+    links=all_('main .bookacts a[href]')
+    assert links,route
+    assert js("""return [...document.querySelectorAll('main .bookacts a')].every(e=>{const r=e.getBoundingClientRect(),s=getComputedStyle(e);return r.width>=44&&r.height>=44&&r.left>=-1&&r.right<=innerWidth+1&&parseFloat(s.borderRadius)>=7})"""),route
+    if route=='/books/umm-abbas/' and js('return innerWidth') in (390,1440):
+        js('arguments[0].scrollIntoView({block:"center",behavior:"instant"})',links[0])
+        js('return document.fonts.ready')
+        driver.save_screenshot(str(OUT/f'v13-2-book-actions-{js("return innerWidth")}.png'))
+    action=next(e for e in links if urlsplit(e.get_attribute('href')).fragment in ('ordering','research'))
+    fragment=urlsplit(action.get_attribute('href')).fragment
+    click(action)
+    wait.until(lambda _:urlsplit(driver.current_url).fragment==fragment)
+    assert js('return !!document.getElementById(arguments[0])',fragment),route
 
 def privacy(route):
     open_page(route);click(find('[data-analytics-consent-reset]'))

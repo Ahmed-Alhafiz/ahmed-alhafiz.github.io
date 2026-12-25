@@ -1,3 +1,7 @@
+# 2026-12-25 — V13.2 manuscript withdrawal and action refinement
+
+Author requested no manuscript excerpts anywhere. Removed explicit excerpt controls and their actual HTML dialog text in all language editions, book-page quote figures, and the quoted home opening (replaced with fresh non-manuscript teaser copy). Article text, source quotations, book synopses, publication status, artwork, covers, and links preserved. Refined visible navigation actions and publisher cards; shared stylesheet cache-busted. Added a public-source audit using hashes of the removed passages; no text of the manuscripts is copied into the test. Historical Git history, external caches and unrecognized extracts are not guaranteed erased. Release candidate requires protected PR and fresh CI before any publication. Baseline: 5a9ccebcb0b89112f8a412f953dd32984279b4f6. Generated source checkpoint: a494f21e17aeebc5812373c3da74c7901c67935a. Branch-only generation run 51782650082: 540 controls, 276 dialogs, 12 detail-page quote figures and four quoted home openings removed/replaced; 309 HTML pages, 538 text files, 11 PDF text extractions and 9 normalized excerpt fingerprints passed with zero matches. Generator is not part of final PR. Final CI and live deployment remain unverified. See PROJECT_STATE.json.
+
 
 ## 2026-12-25 — V13.1 author synopsis and homepage update, candidate pending
 
