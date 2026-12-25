@@ -1,0 +1,63 @@
+name: Recheck pinned workflow security and first withdrawal deployment
+on:
+  push:
+    branches: [audit/security-pins-verified-20261225]
+permissions:
+  contents: read
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --disable-pip-version-check semgrep==1.190.0
+      - name: Re-scan without mutable action references
+        shell: bash
+        run: |
+          set -euo pipefail
+          semgrep scan --config p/javascript --config p/github-actions --metrics=off --disable-version-check --json --output /tmp/semgrep.json --quiet a assets .github/workflows
+          python - <<'PY'
+          import json,pathlib
+          r=json.loads(pathlib.Path('/tmp/semgrep.json').read_text())
+          findings=[{'rule':f['check_id'],'path':f['path'],'line':f['start']['line'],'severity':f['extra']['severity']} for f in r.get('results',[])]
+          print('STATIC_SECURITY_RECHECK',json.dumps({'count':len(findings),'findings':findings,'errors':len(r.get('errors',[])),'scanned_paths':len(r.get('paths',{}).get('scanned',[]))}),flush=True)
+          assert not r.get('errors') and not findings
+          PY
+      - name: Negative test for mutable references
+        shell: bash
+        run: |
+          python - <<'PY'
+          import pathlib,subprocess
+          p=pathlib.Path('.github/workflows/pr-policy.yml')
+          raw=p.read_text()
+          try:
+              mutated=raw.replace('actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5','actions/checkout@v5')
+              assert mutated!=raw
+              p.write_text(mutated)
+              r=subprocess.run(['python3','.github/governance/validate.py'],capture_output=True,text=True)
+              assert r.returncode!=0 and 'immutable full commit SHA' in r.stdout
+              print('MUTABLE_ACTION_NEGATIVE_TEST PASS',flush=True)
+          finally:p.write_text(raw)
+          subprocess.run(['python3','.github/governance/validate.py'],check=True)
+          PY
+      - name: Confirm first withdrawal live pages and search index bytes
+        shell: bash
+        run: |
+          python - <<'PY'
+          import urllib.request,pathlib,json,concurrent.futures
+          p=json.loads(pathlib.Path('tools/manuscript-withdrawal-batch1.json').read_text())
+          paths=list(p['pages'])+list(p['search'])
+          def probe(rel):
+              route=rel.removesuffix('index.html') if rel.endswith('/index.html') else rel
+              req=urllib.request.Request('https://ahmedalhafiz.com/'+route,headers={'Cache-Control':'no-cache','Accept-Encoding':'identity','User-Agent':'AhmedAlhafiz-public-release-verification/1.0'})
+              with urllib.request.urlopen(req,timeout=25) as r:
+                  return (rel,r.status,r.read()==pathlib.Path(rel).read_bytes())
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:r=list(pool.map(probe,paths))
+          print('BATCH1_LIVE',json.dumps({'checked':len(r),'exact':sum(s==200 and x for _,s,x in r),'failed':[i for i in r if i[1]!=200 or not i[2]]}),flush=True)
+          assert all(s==200 and x for _,s,x in r)
+          PY
