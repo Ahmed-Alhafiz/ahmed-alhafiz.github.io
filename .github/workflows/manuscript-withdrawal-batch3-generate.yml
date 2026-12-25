@@ -1,0 +1,108 @@
+name: Generate exact manuscript withdrawal batch 3
+on:
+  push:
+    branches: [fix/manuscript-withdrawal-batch3-20261225]
+    paths: ['.github/workflows/manuscript-withdrawal-batch3-generate.yml']
+permissions:
+  contents: write
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          ref: fix/manuscript-withdrawal-batch3-20261225
+          fetch-depth: 0
+      - run: python -m pip install --disable-pip-version-check 'beautifulsoup4>=4.12,<5'
+      - name: Apply pinned patches and update only changed search loci
+        shell: bash
+        run: |
+          set -euo pipefail
+          PYTHONPATH=tools python - <<'PY'
+          import json,subprocess
+          from pathlib import Path
+          from bs4 import BeautifulSoup
+          from manuscript_withdrawal_integrity import apply_checked,git_blob,norm
+          manifest=Path('tools/manuscript-withdrawal-batch3.json')
+          plan=json.loads(manifest.read_text())
+          expected={}
+          def loci(raw):
+              soup=BeautifulSoup(raw,'html.parser')
+              nodes=soup.select('[data-locus][id]')
+              result={n['id']:norm(n.get_text()) for n in nodes}
+              assert len(result)==len(nodes)
+              return result
+          for rel,spec in plan['pages'].items():
+              path=Path(rel)
+              raw=path.read_text(encoding='utf-8')
+              changed=apply_checked(raw,spec['current'])
+              a,b=loci(raw),loci(changed)
+              assert a.keys()==b.keys(), (rel,'changed search anchors')
+              delta=[(i,a[i],b[i]) for i in a if a[i]!=b[i]]
+              assert len(delta)==spec['expected_search_changes'], (rel,'unexpected changed loci',len(delta))
+              lang=rel.split('/')[0] if rel.split('/')[0] in ('en','de','id') else 'ar'
+              expected.setdefault('search-'+lang+'.json',{})['/'+rel.removesuffix('index.html')]=delta
+              path.write_text(changed,encoding='utf-8')
+          def compact(v):return json.dumps(v,ensure_ascii=False,separators=(',',':'))
+          count=0
+          for rel,routes in expected.items():
+              path=Path(rel)
+              raw=path.read_text(encoding='utf-8')
+              spec=plan['search'][rel]
+              assert git_blob(raw)==spec['blob'], (rel,'index source mismatch')
+              index=json.loads(raw)
+              patches=[]
+              for route,delta in sorted(routes.items()):
+                  entries=index[route]
+                  checked=[]
+                  for i,old,new in delta:
+                      matches=[n for n,row in enumerate(entries) if row[0]==i]
+                      assert len(matches)==1, (rel,route,i,'index id missing')
+                      n=matches[0]
+                      row=entries[n]
+                      assert norm(row[1])==old,(rel,route,i,'original search text differs from article')
+                      original=compact(row)
+                      replacement=compact([i,new])
+                      assert raw.count(original)==1,(rel,route,i,'index raw token not unique')
+                      start=raw.index(original)
+                      patches.append([start,start+len(original),replacement])
+                      entries[n]=[i,new]
+                      checked.append({'id':i,'text':new})
+                      count+=1
+                  spec['routes'].append({'route':route,'expected':checked})
+              spec['patches']=sorted(patches,key=lambda x:x[0])
+              out=apply_checked(raw,spec)
+              assert json.loads(out)==index, (rel,'unintended index change')
+              path.write_text(out,encoding='utf-8')
+          assert count==83 and len(plan['pages'])==33
+          manifest.write_text(json.dumps(plan,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          changed=set(subprocess.check_output(['git','diff','--name-only'],text=True).splitlines())
+          assert changed==set(plan['pages'])|set(plan['search'])|{str(manifest)},changed
+          print('BATCH3_GENERATION',json.dumps({'editions':len(plan['pages']),'changed_loci':count,'changed_files':len(changed)}),flush=True)
+          PY
+      - name: Verify all batches and compare all new pages to immutable baseline
+        shell: bash
+        run: |
+          set -euo pipefail
+          PYTHONPATH=tools python - <<'PY'
+          import io,json,subprocess,tarfile,tempfile
+          from pathlib import Path
+          from reviewed_content_integrity import compare
+          from manuscript_withdrawal_integrity import verify_search_derivatives
+          plan=json.loads(Path('tools/manuscript-withdrawal-batch3.json').read_text())
+          verify_search_derivatives()
+          with tempfile.TemporaryDirectory() as d:
+              archive=subprocess.check_output(['git','archive','--format=tar',plan['history'],*plan['pages']])
+              with tarfile.open(fileobj=io.BytesIO(archive)) as tf:tf.extractall(d,filter='data')
+              for rel in plan['pages']: assert compare(Path(d),Path('.').resolve(),rel)
+          print('BATCH3_HISTORICAL_PARITY',len(plan['pages']),flush=True)
+          PY
+          git diff --check
+      - name: Commit only validated generated content
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -u
+          git commit -m 'Withdraw verified literary quotations from 33 article editions across four locales'
+          git push origin HEAD:refs/heads/fix/manuscript-withdrawal-batch3-20261225
