@@ -1,5 +1,4 @@
-/* Question portal: retain the site's four existing literary paintings,
-   font families, dark ink, linen and gold. Scoped to the homepage opening. */
+/* Question portal | Manuscript paintings, linen and gold. */
 .home .opening.question-hero{
   --question-height:clamp(380px,104vw,460px);
   display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(var(--question-height),auto);
@@ -91,4 +90,34 @@ html[dir=rtl] .question-hero .question-link svg,html[dir=rtl] .question-hero .qu
 }
 @media(prefers-reduced-motion:reduce){
   .question-hero *, .question-hero *::before,.question-hero *::after{animation:none!important;transition:none!important}
+}
+/* Let the upper register of the miniature show above the question. */
+.home .question-hero .heroacts .question-link{
+ min-height:46px;min-width:0;width:fit-content;max-width:100%;
+ padding:8px 22px;gap:12px;border-radius:10px;border-color:#e4c08a;
+ background:linear-gradient(115deg,#f3dbb3,#e4bf88);
+ color:#21180e;box-shadow:0 3px 14px #0004;line-height:1.45;font-size:18px;
+}
+.home .question-hero .heroacts .question-link:hover{background:#ffdfae;color:#100e0b}
+.home .question-hero .heroacts .question-link svg{width:20px;height:20px}
+.home .question-controls{gap:6px;margin-block-start:9px}
+.question-controls button{position:relative;isolation:isolate}
+.question-controls button:before{
+ content:"";position:absolute;inset:5px;border-radius:50%;border:1px solid #dcb47655;
+ z-index:-1;background:rgb(24 23 22/.76)
+}
+.question-controls button:hover{background:transparent;border-color:transparent}
+.question-controls button:hover:before{border-color:var(--gold)}
+.question-controls button .ic{width:15px;height:15px}
+.question-controls .question-count{min-width:67px;color:var(--paper);font-size:13px}
+@media(max-width:799px){
+ .home .opening.question-hero{--question-height:clamp(394px,106vw,478px)}
+ .home .question-hero .river .painting{height:clamp(230px,75vw,352px)}
+ .home .question-hero .river .painting img{object-position:center 38%}
+ .home .question-hero .river .painting:after{
+  background:linear-gradient(to bottom,transparent 19%,rgb(12 12 14/.12) 36%,rgb(12 12 14/.84) 72%,var(--ink) 99%)
+ }
+ .home .question-hero .prologue,html[lang=id] .home .question-hero .prologue{padding-top:clamp(140px,43vw,212px)}
+ .home .question-hero .prologue .overline{color:#ecc384;text-shadow:0 1px 5px #000}
+ .home .question-hero .prologue .hero-teaser{margin-top:7px;margin-bottom:15px}
 }

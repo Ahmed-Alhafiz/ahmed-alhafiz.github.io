@@ -9,7 +9,7 @@
   try{model=JSON.parse(source.textContent)}catch(_){return}
   const questions=model.questions;
   const lang=document.documentElement.lang;
-  const art=new Set([2,5,8,11]);
+  const art=new Set([2, 5, 8, 11, 105, 108, 109, 110, 111, 112, 113, 115, 116, 117, 201, 203, 204]);
   const pathPattern=/^\/(?:en\/|de\/|id\/)?(?:articles|books)\/[a-z0-9-]+\/$/;
   if(model.lang!==lang||!Array.isArray(questions)||questions.length!==30||
      questions.some((q,i)=>q.id!=='q'+String(i+1).padStart(2,'0')||typeof q.question!=='string'||
