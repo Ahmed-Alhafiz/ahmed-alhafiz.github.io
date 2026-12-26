@@ -8,6 +8,32 @@ from bs4 import BeautifulSoup
 ROOT=Path(__file__).resolve().parents[1]
 ORIGIN='https://ahmedalhafiz.com'
 ART={
+ 'a/105.webp':'bd30ff484af7147e8aa85069e4559ef73e86ffad',
+ 'a/105-s.webp':'3bbb80f84dd0e5c2a2d04adaf2ccc2ce0e1bcd22',
+ 'a/108.webp':'c12756f5ac1c92cc6f352cd721108467dff2ae3a',
+ 'a/108-s.webp':'a70f1dc5ebbacb6ab3e9b8236bf5ccc4422c68be',
+ 'a/109.webp':'6b3a722e9461499958fca5708561eb9e22e13bfb',
+ 'a/109-s.webp':'ae8ffd268c170af8a55c023f4b9d2284c0e40b70',
+ 'a/110.webp':'4af11097b43672d17cd353115c822615ccf4a4c2',
+ 'a/110-s.webp':'7ebcbca505fff4590fd9092bb1591ef6369af223',
+ 'a/111.webp':'c054b15b2041542ddb052b74cb584c37b3c94674',
+ 'a/111-s.webp':'8ed6903d3dcca2166ebf7b9c0646c9e186361e0a',
+ 'a/112.webp':'9e902c793bca859e2ada27d80c139e2f71c5e758',
+ 'a/112-s.webp':'baecd2342f716331c12c7327dfeaea466b8a99d8',
+ 'a/113.webp':'a1512c3e7bac6211b2e12c9f2bf4d7e355759a0c',
+ 'a/113-s.webp':'2a33d80c85aa4d4fee2c4ad23469994391256f9c',
+ 'a/115.webp':'a69430575c8cfea3a9bc0d4713f04cabcb012007',
+ 'a/115-s.webp':'03262dd8d0750e1ef8546ab8dd554c6d024ec48f',
+ 'a/116.webp':'ac2efad09e06358bd80ed8debdd1183a1a1f0ffb',
+ 'a/116-s.webp':'99853ba2283e0b5d5f08753b4e15f1d067b2c431',
+ 'a/117.webp':'6fac6f323b72373321e195ec0b6f55bd6fca3d26',
+ 'a/117-s.webp':'1aaabdaab69c0d142b5d6abbf855e6f0a1d099b6',
+ 'a/201.webp':'37b73ad106a9dc531b46e69aeac90119aa2f89b1',
+ 'a/201-s.webp':'1b45f5c022ab824831ac078f536ae2e69386c74c',
+ 'a/203.webp':'aa310892ea338df5ac3cbb573ac7f9bb608bdcf2',
+ 'a/203-s.webp':'dee22a6c8c770c0fe2aa8f15bf0d07e680d200b2',
+ 'a/204.webp':'ae65be41fd546229a7e6c4126de4fad44422b452',
+ 'a/204-s.webp':'a23a106d5c5439b0efef565f318b4070851e5f02',
  'a/11-s.webp':'30f2d91b64284af33a6bb7bebebb30decbf12c4f',
  'a/11.webp':'e6ea6bb0678cf7ad3a18d7696bb50cc7720359ab',
  'a/2-s.webp':'fef2bfb625277b6e4013ddabdcb8c2a418bdc300',
@@ -25,7 +51,7 @@ def verify():
     for path,sha in ART.items():
         p=ROOT/path
         assert p.is_file() and blob(p)==sha,(path,'approved original art changed')
-    assert all((ROOT/f'a/{n}-s.webp').stat().st_size<90000 for n in (2,5,8,11))
+    assert all((ROOT/f'a/{n}-s.webp').stat().st_size<90000 for n in (2, 5, 8, 11, 105, 108, 109, 110, 111, 112, 113, 115, 116, 117, 201, 203, 204))
     checked=0
     for lang in ('ar','en','de','id'):
         prefix='' if lang=='ar' else '/'+lang
@@ -38,19 +64,19 @@ def verify():
         hero=soup.select_one('.opening[data-question-hero]')
         assert hero['aria-label'] and len(hero.select('img'))==1
         assert len(hero.select('a[href]'))==1,(lang,'one clear primary action')
-        assert len(soup.select('script[src="/a/question-hero.js?v=14.0"][defer]'))==1
-        assert len(soup.select('link[href="/a/question-hero.css?v=14.0"]'))==1
+        assert len(soup.select('script[src="/a/question-hero.js?v=17.0"][defer]'))==1
+        assert len(soup.select('link[href="/a/question-hero.css?v=17.0"]'))==1
         assert not hero.select('blockquote,[data-open=passage],dialog')
         model=json.loads(hero.select_one('#question-hero-data').get_text())
         assert model['lang']==lang and '{n}' in model['countLabel'] and '{total}' in model['countLabel']
         qs=model['questions']
         assert len(qs)==30 and len({q['href'] for q in qs})==30 and len({q['question'] for q in qs})==30
-        assert {q['art'] for q in qs}=={2,5,8,11}
-        assert set(model['artAlts'])=={'2','5','8','11'} and all(model['artAlts'].values())
+        assert {q['art'] for q in qs}=={2, 204, 5, 8, 105, 201, 11, 108, 109, 110, 111, 112, 113, 203, 115, 116, 117}
+        assert set(model['artAlts'])=={str(q['art']) for q in qs} and all(model['artAlts'].values())
         for i,q in enumerate(qs,1):
             href=q['href'];want=prefix+'/'
             assert q['id']==f'q{i:02}' and q['question'][-1] in ('?','؟') and 15<len(q['question'])<=150
-            assert q['category'] and q['cta'] and q['art'] in (2,5,8,11)
+            assert q['category'] and q['cta'] and q['art'] in (2, 5, 8, 11, 105, 108, 109, 110, 111, 112, 113, 115, 116, 117, 201, 203, 204)
             assert re.fullmatch(r'/(?:en/|de/|id/)?(?:articles|books)/[a-z0-9-]+/',href),(lang,href)
             assert href.startswith(want) and href in routes,(lang,href,'missing canonical route')
             target=BeautifulSoup((ROOT/href.lstrip('/')/'index.html').read_text(encoding='utf-8'),'html.parser')

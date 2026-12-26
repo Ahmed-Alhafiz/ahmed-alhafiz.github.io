@@ -17,6 +17,7 @@ BASE='https://ahmedalhafiz.com'
 EXCLUDED={'404.html'}
 VOID_TAGS={'area','base','br','col','embed','hr','img','input','link','meta','param','source','track','wbr'}
 DECORATIVE_ART=re.compile(r'/a/(?:[2-9]|10|11)\.webp\Z')
+ENTRY_ART=re.compile(r'/a/(?:101|102|105|106|108|109|110|111|112|113|115|116|117|118|119|120|122|123|124|125|126|129|130|131|132|133|134|135|136|137|138|140|142|144|146|148|149|150|151|152|153|154|155|156|157|201|202|203|204)\.webp\Z')
 
 @dataclass
 class Page:
@@ -57,7 +58,7 @@ class Parser(HTMLParser):
             if a.get('target','').lower()=='_blank' and 'noopener' not in set(a.get('rel','').lower().split()): self.p.blank_rel_errors+=1
         elif tag=='img':
             self.p.images.append(a)
-            if a.get('alt')=='' and DECORATIVE_ART.fullmatch(a.get('src','')) and parent:
+            if a.get('alt')=='' and parent and (DECORATIVE_ART.fullmatch(a.get('src','')) or (parent['tag']=='a' and ENTRY_ART.fullmatch(a.get('src','')))):
                 classes=set(parent['attrs'].get('class','').split())
                 # Only the known non-informational reader strip is decorative.
                 if parent['tag']=='div' and 'strip' in classes and any(e['tag']=='main' and 'reader' in e['attrs'].get('class','').split() for e in self.elements[:-1]):
