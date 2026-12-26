@@ -1273,5 +1273,21 @@
     "candidate_arabic_items": 93,
     "candidate_public_pages": 313,
     "limits": "No new translations, independent specialist review, ranking or live deployment claim."
+  },
+  "juhayman_22_checkpoint": {
+    "status": "candidate_pending_ci_and_live_verification",
+    "base_sha": "6440c8bbfac0e37d81cc1f30189543cf84e45aa7",
+    "branch": "content/juhayman-22-v2-20261226",
+    "approved_articles": [
+      22
+    ],
+    "languages": [
+      "ar"
+    ],
+    "reference_groups": 15,
+    "search_rows": 65,
+    "candidate_arabic_items": 94,
+    "candidate_public_pages": 314,
+    "limits": "No new translations, independent specialist review, ranking or live deployment claim."
   }
 }
