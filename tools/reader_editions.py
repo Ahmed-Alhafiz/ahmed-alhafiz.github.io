@@ -6,6 +6,10 @@ SNIPPETS = json.loads(Path(__file__).with_name('reader-snippets.json').read_text
 assert len(SNIPPETS) == 22
 assert sum('title' in spec for spec in SNIPPETS.values()) == 18
 assert sum('description' in spec for spec in SNIPPETS.values()) == 5
+COMPANION_PAGE = 'articles/wala-bara-in-islam/index.html'
+PREVIOUS_READING = '/articles/difference-between-ruya-and-dreams/'
+CURRENT_READING = '/articles/how-certainty-becomes-violence/'
+READING_LABEL = 'كيف يتحول اليقين الجماعي إلى عنف؟'
 FAMILY = 'de/articles/umm-abbas-family-fear/index.html'
 SUMMARY = ('Eine literarische Lektüre darüber, wie familiäre Angst in Ahmed Alhafiz’ '
            'geplantem Roman zum Streit um Maryams Stimme wird.')
@@ -40,6 +44,17 @@ def expected_page(rel, original):
         assert block.string.count(SUMMARY) == 1
         script = block.string
         script.replace_with(type(script)(script.replace(SUMMARY, CURRENT)))
+    if rel == COMPANION_PAGE:
+        # Only the two navigation lists. Preserve the argument and its sources.
+        entries = (
+            ('.links-list p', 'https://ahmedalhafiz.com', 'الفرق بين الرؤيا والحلم وحديث النفس'),
+            ('.related-panel li', '', 'الفرق بين الرؤيا والحلم'),
+        )
+        for selector, origin, old_label in entries:
+            link, = original.select(f'{selector} > a[href="{origin}{PREVIOUS_READING}"]')
+            assert link.string == old_label and len(link.contents) == 1
+            link['href'] = origin + CURRENT_READING
+            link.string = READING_LABEL
     return original
 
 
@@ -63,6 +78,14 @@ JUMPS = {
 
 def verify_shortcuts(rel, candidate):
     """Ensure every added shortcut goes to a real, visible section of the same article."""
+    if rel == COMPANION_PAGE:
+        assert not candidate.select(f'a[href$="{PREVIOUS_READING}"]')
+        for area in ('.links-list #line-v13-120', '.related-panel li'):
+            link, = candidate.select(f'{area} > a[href="{CURRENT_READING}"]')
+            assert link.string == READING_LABEL and len(link.contents) == 1
+        index = json.loads(Path(__file__).resolve().parents[1].joinpath('search-ar.json').read_text(encoding='utf-8'))
+        rows = index['/articles/wala-bara-in-islam/']
+        assert [row for row in rows if row[0] == 'line-v13-120'] == [['line-v13-120', READING_LABEL]]
     menus = candidate.select('.answer-paths')
     if rel not in JUMPS:
         assert not menus, (rel, 'unreviewed shortcut navigation')
