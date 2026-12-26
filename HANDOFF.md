@@ -1,3 +1,7 @@
+# 2026-12-26 — Juhayman approved article 22 candidate
+
+Explicit author approval covers the Arabic V2 article on the sun rising from the west and closing of repentance. Exact approved text, 15 reference groups and 65 search rows are protected by a new finite verifier; previous article approvals remain unchanged. The private keyword appendix and manuscript excerpts are excluded. Existing solar artwork is reused as an interpretive illustration. Catalogue, search, book links, feeds, registry, author manifest, sitemap and counts are synchronized. Require all six PR gates and live Pages verification. No ranking or index-coverage claim. Roll back via one reviewed revert.
+
 # 2026-12-26 — Kitab al-Kutub approved articles 17–20 candidate
 
 Explicit author approval covers the Arabic V2 articles on Ibn al-Athir, Hulagu, Qutuz and the Khwarazmian state only. The recovered reading bodies retain 99 reference groups and source links. No new translations or unpublished manuscript excerpts; original cumulative PDF remains outside the repository. Recovery from PDF includes glyph and reading-order repair; independent specialist review and live verification are pending. Discovery surfaces and 308 article search rows are synchronized. The finite addition verifier preserves all historic checks and the Juhayman release. Candidate must pass all required PR gates and live Pages verification. Roll back via one reviewed revert.
