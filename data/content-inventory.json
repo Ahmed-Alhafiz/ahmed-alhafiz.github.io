@@ -29,6 +29,23 @@
   },
   "items": [
     {
+      "slug": "sun-rising-from-west",
+      "url": "https://ahmedalhafiz.com/articles/sun-rising-from-west/",
+      "class": "supporting_brief",
+      "book_cluster": "juhayman",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "طلوع الشمس من مغربها وإغلاق باب التوبة ودلالة الأحاديث وحدود التفسير الفلكي",
+      "does_not_target": [
+        "ترتيب علامات الساعة الكبرى",
+        "حقيقة دابة الأرض وشكلها",
+        "نزول عيسى عليه السلام"
+      ],
+      "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
+      "reason": "Distinct reader question; author-approved Arabic web edition V2; private search analysis excluded."
+    },
+    {
       "slug": "khwarazmian-empire-history",
       "url": "https://ahmedalhafiz.com/articles/khwarazmian-empire-history/",
       "class": "supporting_brief",
@@ -2095,7 +2112,7 @@
   "current_counts": {
     "pillar": 4,
     "pillar_candidate": 0,
-    "supporting_brief": 87,
+    "supporting_brief": 88,
     "literary_guide": 2,
     "hold_for_review": 0
   }
