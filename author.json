@@ -1656,6 +1656,54 @@
       },
       "datePublished": "2026-12-26T22:10:00+01:00",
       "dateModified": "2026-12-26T22:10:00+01:00"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://ahmedalhafiz.com/articles/ibn-al-athir-al-kamil-history/#article",
+      "headline": "ابن الأثير وكتاب الكامل في التاريخ: لماذا تردد في تدوين أخبار المغول؟",
+      "url": "https://ahmedalhafiz.com/articles/ibn-al-athir-al-kamil-history/",
+      "inLanguage": "ar",
+      "author": {
+        "@id": "https://ahmedalhafiz.com/#person"
+      },
+      "datePublished": "2026-12-26T23:13:00+01:00",
+      "dateModified": "2026-12-26T23:13:00+01:00"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://ahmedalhafiz.com/articles/hulagu-khan-history/#article",
+      "headline": "من هو هولاكو خان؟ هل أسلم وكيف مات؟",
+      "url": "https://ahmedalhafiz.com/articles/hulagu-khan-history/",
+      "inLanguage": "ar",
+      "author": {
+        "@id": "https://ahmedalhafiz.com/#person"
+      },
+      "datePublished": "2026-12-26T23:13:00+01:00",
+      "dateModified": "2026-12-26T23:13:00+01:00"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://ahmedalhafiz.com/articles/sayf-al-din-qutuz-history/#article",
+      "headline": "سيف الدين قطز: من هو ولماذا شارك بيبرس في قتله؟",
+      "url": "https://ahmedalhafiz.com/articles/sayf-al-din-qutuz-history/",
+      "inLanguage": "ar",
+      "author": {
+        "@id": "https://ahmedalhafiz.com/#person"
+      },
+      "datePublished": "2026-12-26T23:13:00+01:00",
+      "dateModified": "2026-12-26T23:13:00+01:00"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://ahmedalhafiz.com/articles/khwarazmian-empire-history/#article",
+      "headline": "الدولة الخوارزمية: كيف قامت ولماذا أسقطها المغول؟",
+      "url": "https://ahmedalhafiz.com/articles/khwarazmian-empire-history/",
+      "inLanguage": "ar",
+      "author": {
+        "@id": "https://ahmedalhafiz.com/#person"
+      },
+      "datePublished": "2026-12-26T23:13:00+01:00",
+      "dateModified": "2026-12-26T23:13:00+01:00"
     }
   ],
   "dateModified": "2026-12-26"

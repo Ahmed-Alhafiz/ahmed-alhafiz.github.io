@@ -1,3 +1,7 @@
+# 2026-12-26 — Kitab al-Kutub approved articles 17–20 candidate
+
+Explicit author approval covers the Arabic V2 articles on Ibn al-Athir, Hulagu, Qutuz and the Khwarazmian state only. The recovered reading bodies retain 99 reference groups and source links. No new translations or unpublished manuscript excerpts; original cumulative PDF remains outside the repository. Recovery from PDF includes glyph and reading-order repair; independent specialist review and live verification are pending. Discovery surfaces and 308 article search rows are synchronized. The finite addition verifier preserves all historic checks and the Juhayman release. Candidate must pass all required PR gates and live Pages verification. Roll back via one reviewed revert.
+
 # 2026-12-26 — Juhayman approved articles 20 and 21 candidate
 
 Explicit author approval covers the Arabic V2 articles on the Beast of the Earth and the raising/return of Jesus only. The approved recovered HTML reading bodies are integrated into V17, with 37 reference entries, no internal keyword-study appendices, no unpublished manuscript excerpts and no new translations. The original cumulative private PDF remains outside the repository. New links, search entries, feeds, registry, author manifest, sitemap and counts are synchronized. The historical corpus remains protected by exact existing checks plus the finite addition verifier. The candidate must pass all six required PR gates and live Pages verification. No ranking or index-coverage claim. Roll back via one reviewed revert. Article 22 is not authorized.

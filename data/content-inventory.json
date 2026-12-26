@@ -29,6 +29,74 @@
   },
   "items": [
     {
+      "slug": "khwarazmian-empire-history",
+      "url": "https://ahmedalhafiz.com/articles/khwarazmian-empire-history/",
+      "class": "supporting_brief",
+      "book_cluster": "kitab-al-kutub",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "نشأة الدولة الخوارزمية وانهيارها ونهاية حكم جلال الدين",
+      "does_not_target": [
+        "سيرة جنكيز خان",
+        "سيرة هولاكو",
+        "سقوط بغداد سنة 1258"
+      ],
+      "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
+      "reason": "Distinct reader question; author-approved Arabic V2 web edition; source and review boundaries retained."
+    },
+    {
+      "slug": "sayf-al-din-qutuz-history",
+      "url": "https://ahmedalhafiz.com/articles/sayf-al-din-qutuz-history/",
+      "class": "supporting_brief",
+      "book_cluster": "kitab-al-kutub",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "سيرة سيف الدين قطز وسلطنته واغتياله",
+      "does_not_target": [
+        "تفاصيل معركة عين جالوت",
+        "سيرة الظاهر بيبرس",
+        "سيرة العز بن عبد السلام"
+      ],
+      "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
+      "reason": "Distinct reader question; author-approved Arabic V2 web edition; source and review boundaries retained."
+    },
+    {
+      "slug": "hulagu-khan-history",
+      "url": "https://ahmedalhafiz.com/articles/hulagu-khan-history/",
+      "class": "supporting_brief",
+      "book_cluster": "kitab-al-kutub",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "سيرة هولاكو ومعتقده ووفاته ونقوده",
+      "does_not_target": [
+        "أسباب سقوط بغداد",
+        "إسلام المغول عمومًا",
+        "سيرة بركة خان"
+      ],
+      "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
+      "reason": "Distinct reader question; author-approved Arabic V2 web edition; source and review boundaries retained."
+    },
+    {
+      "slug": "ibn-al-athir-al-kamil-history",
+      "url": "https://ahmedalhafiz.com/articles/ibn-al-athir-al-kamil-history/",
+      "class": "supporting_brief",
+      "book_cluster": "kitab-al-kutub",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "ابن الأثير والكامل في التاريخ وتدوين أخبار المغول",
+      "does_not_target": [
+        "سيرة ابن خلدون",
+        "سيرة ابن كثير",
+        "تفاصيل سقوط بغداد"
+      ],
+      "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
+      "reason": "Distinct reader question; author-approved Arabic V2 web edition; source and review boundaries retained."
+    },
+    {
       "slug": "isa-alayhi-al-salam-descent",
       "url": "https://ahmedalhafiz.com/articles/isa-alayhi-al-salam-descent/",
       "class": "supporting_brief",
@@ -2027,7 +2095,7 @@
   "current_counts": {
     "pillar": 4,
     "pillar_candidate": 0,
-    "supporting_brief": 83,
+    "supporting_brief": 87,
     "literary_guide": 2,
     "hold_for_review": 0
   }
