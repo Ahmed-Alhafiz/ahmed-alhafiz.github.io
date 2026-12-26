@@ -1,3 +1,9 @@
+# 2026-12-26 — V15 reader navigation and discovery candidate
+
+Base 77029d0 (V14.1). Two existing Arabic articles now link to specific answers. Related reading has 32 extra links and four retargeted cards. Reader actions distinguish a work's introduction from ordering options for the two published books. An internal ordering link remains article_to_book with cta_position=article_order. Only an outbound publisher click counts as publisher_purchase_click. No transaction is inferred.
+
+The 18 title revisions and 4 shortened descriptions are listed in tools/reader-snippets.json alongside a separate correction to the German Umm Abbas description. tools/reader_editions.py reproduces the precise changes against historical records and checks six shortcuts. Preserve prior source, date and withdrawal protections. Local checks on the candidate compared 264 article bodies, audited 307 routes and exercised 108 layouts on Chromium and WebKit. Full repository checks and Pages verification belong to the release run.
+
 # 2026-12-25 — V13.6 and legacy Medium cleanup independently verified live
 
 PR #312 merged at 04075ebe8ccdee16b77a085e035472f9ceacbe3e after six required gates passed; Pages 51812202064 and four postmerge workflows succeeded. Independent live run 51812822416: 307/307 HTTP 200, exact source bytes, CSP meta present; zero known promotional Medium links. robots.txt, ads.txt and sitemap.xml were byte-equal, three internal probes returned 404. The six optional HTTP security headers were absent; document-level CSP/referrer policy is not a substitute. Active main ruleset 23053484 protects deletion/force-push, requires PR and six checks, no listed bypass actors; legacy branch-protection API returned 403. No DNS/hosting/account settings changed.

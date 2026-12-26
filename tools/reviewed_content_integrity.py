@@ -24,6 +24,7 @@ from author_surface_integrity import approved_contact_change
 from reviewed_source_integrity import normalized, verify as verify_sources
 from manuscript_withdrawal_integrity import historical_page, verify_search_derivatives
 from edition_dates import expected_articles, expected_record, review_event
+from reader_editions import expected_page, expected_publication, verify_shortcuts
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = '940d2bd428b51d212ac3300876f185ef3bc64773'
@@ -170,7 +171,9 @@ def units(soup):
 
 
 def compare(base, candidate, rel):
-    a,b = historical_page(base,rel),annotations(parse(candidate/rel))
+    a = expected_page(rel, historical_page(base, rel))
+    b = annotations(parse(candidate / rel))
+    verify_shortcuts(rel, b)
     assert a.html.get('lang') == b.html.get('lang') and a.html.get('dir') == b.html.get('dir'), (rel,'locale/direction')
     old_units, new_units = units(a), units(b)
     assert not (new_units.keys()-old_units.keys()), (rel,'unexpected new translation units')
@@ -214,7 +217,7 @@ def verify(base, candidate=ROOT):
         protected.update(p for p in (base/name).rglob('*') if p.is_file() and p.suffix != '.html')
     for p in protected:
         rel=p.relative_to(base)
-        expected = expected_record(rel, p.read_bytes())
+        expected = expected_publication(rel, expected_record(rel, p.read_bytes()))
         assert (candidate/rel).is_file() and expected == (candidate/rel).read_bytes(), (str(rel),'protected publication record changed')
     paths=sorted(str(p.relative_to(base)) for p in base.rglob('*.html') if p.name not in {'404.html','google904951439b331720.html'})
     count=0

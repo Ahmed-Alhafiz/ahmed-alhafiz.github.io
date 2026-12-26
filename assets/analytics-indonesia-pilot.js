@@ -196,6 +196,7 @@
     window.gtag('event', 'article_to_book', {
       article_slug: link.dataset.articleSlug || article[1],
       book_slug: link.dataset.bookSlug || book[1],
+      ...(destination.hash === '#ordering' ? { cta_position: 'article_order' } : {}),
       lang: link.dataset.lang || document.documentElement.lang || ''
     });
   });

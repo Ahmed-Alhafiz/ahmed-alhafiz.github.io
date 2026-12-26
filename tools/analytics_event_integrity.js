@@ -168,6 +168,13 @@ assert.deepEqual(events(contactEnv), []);
 const articleEnv = harness(`${origin}/articles/sleep-paralysis-jathoom/`, 'ar');
 clickLink(articleEnv, '/books/umm-abbas/#ordering');
 assert.deepEqual(events(articleEnv).map((entry) => entry[1]), ['article_to_book']);
+assert.equal(events(articleEnv)[0][2].cta_position, 'article_order');
+for (const consent of [null, 'denied']) {
+  const anonymous = harness(origin+'/articles/sleep-paralysis-jathoom/', 'ar', consent);
+  clickLink(anonymous, '/books/umm-abbas/#ordering');
+  assert.deepEqual(events(anonymous), []);
+}
+
 clickLink(articleEnv, publisher, {}, true);
 assert.equal(events(articleEnv).length, 1);
 

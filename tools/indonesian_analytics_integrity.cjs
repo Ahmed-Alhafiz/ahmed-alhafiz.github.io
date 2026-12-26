@@ -43,6 +43,15 @@ function harness(page, lang = 'id', consent = null, blockedStorage = false) {
   return {window,document,nodes,reset,storage,events,click,googleLoads};
 }
 const article = `${origin}/id/articles/ketindihan-melihat-sosok/`;
+for (const consent of [null, 'denied', 'granted']) {
+  const env = harness(article, 'id', consent);
+  env.click('/books/umm-abbas/#ordering');
+  equal(env.events(), consent === 'granted' ? [{
+    name:'article_to_book', article_slug:'ketindihan-melihat-sosok',
+    book_slug:'umm-abbas', lang:'id', cta_position:'article_order'
+  }] : []);
+}
+
 for (const [slug, book] of [['big-bang-dalam-al-quran', 'sirou-fi-alard'], ['juhaiman-masjidil-haram-1979', 'juhayman']]) {
   const page = `${origin}/id/articles/${slug}/`;
   for (const consent of [null, 'denied']) {
