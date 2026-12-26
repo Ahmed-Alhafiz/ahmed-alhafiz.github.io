@@ -24,6 +24,7 @@ from author_surface_integrity import approved_contact_change
 from reviewed_source_integrity import normalized, verify as verify_sources
 from manuscript_withdrawal_integrity import historical_page, verify_search_derivatives
 from edition_dates import expected_articles, expected_record, review_event
+from reader_editions import check_study, original_outline
 from reader_editions import expected_page, expected_publication, verify_shortcuts
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -174,6 +175,7 @@ def compare(base, candidate, rel):
     a = expected_page(rel, historical_page(base, rel))
     b = annotations(parse(candidate / rel))
     verify_shortcuts(rel, b)
+    check_study(rel, b, candidate)
     assert a.html.get('lang') == b.html.get('lang') and a.html.get('dir') == b.html.get('dir'), (rel,'locale/direction')
     old_units, new_units = units(a), units(b)
     assert not (new_units.keys()-old_units.keys()), (rel,'unexpected new translation units')
@@ -199,7 +201,7 @@ def compare(base, candidate, rel):
     new_targets = {url(x['href'],rel) for x in b.select('a[href]') if not x['href'].startswith('#')}
     assert old_targets <= new_targets, (rel,'original main destination missing',sorted(old_targets-new_targets))
     # Preserve the sequence, not merely the presence, of the actual prose.
-    old,new = body(a,True),body(b,False)
+    old,new = body(a,True),original_outline(rel, body(b,False))
     assert text(old) == text(new), (rel,'ordered complete reading text changed')
     same_links(links(old,rel),links(new,rel),rel)
     assert tables(old) == tables(new), (rel,'table rows/cells/headers changed')
