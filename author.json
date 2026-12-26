@@ -1632,7 +1632,31 @@
       },
       "datePublished": "2026-11-02",
       "dateModified": "2026-11-02"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://ahmedalhafiz.com/articles/dabbat-al-ard/#article",
+      "headline": "دابة الأرض: ما حقيقتها وشكلها ومتى تخرج؟",
+      "url": "https://ahmedalhafiz.com/articles/dabbat-al-ard/",
+      "inLanguage": "ar",
+      "author": {
+        "@id": "https://ahmedalhafiz.com/#person"
+      },
+      "datePublished": "2026-12-26T22:10:00+01:00",
+      "dateModified": "2026-12-26T22:10:00+01:00"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://ahmedalhafiz.com/articles/isa-alayhi-al-salam-descent/#article",
+      "headline": "هل عيسى عليه السلام حي؟ حقيقة رفعه ونزوله في آخر الزمان",
+      "url": "https://ahmedalhafiz.com/articles/isa-alayhi-al-salam-descent/",
+      "inLanguage": "ar",
+      "author": {
+        "@id": "https://ahmedalhafiz.com/#person"
+      },
+      "datePublished": "2026-12-26T22:10:00+01:00",
+      "dateModified": "2026-12-26T22:10:00+01:00"
     }
   ],
-  "dateModified": "2026-11-01"
+  "dateModified": "2026-12-26"
 }
