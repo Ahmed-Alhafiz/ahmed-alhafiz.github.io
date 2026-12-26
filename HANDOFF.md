@@ -1,3 +1,9 @@
+# 2026-12-26 — V15 live and optional measurement notice
+
+PR #320 merged as adada75. Pages 51884704572 deployed the verified tree at 02:35 UTC. Site integrity checked 307 pages with zero errors and zero title or description warnings. Visual review passed 712 cases. Six answer shortcuts and five article-to-ordering paths were exercised on the live domain. IndexNow acknowledged 47 URLs. This is not a measure of index coverage.
+
+Follow-up scope is limited to four notices, their sitemap dates and validation. Explain existing consent-based events, distinguish clicks from purchases and remove the obsolete Medium example. No changes to data collection, consent defaults, external services or editorial content. The two exact Indonesian unit substitutions are checked against the pinned source.
+
 # 2026-12-26 — V15 reader navigation and discovery candidate
 
 Base 77029d0 (V14.1). Two existing Arabic articles now link to specific answers. Related reading has 32 extra links and four retargeted cards. Reader actions distinguish a work's introduction from ordering options for the two published books. An internal ordering link remains article_to_book with cta_position=article_order. Only an outbound publisher click counts as publisher_purchase_click. No transaction is inferred.
