@@ -11,6 +11,58 @@
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
     {
+      "slug": "khwarazmian-empire-history",
+      "title": "الدولة الخوارزمية: كيف قامت ولماذا أسقطها المغول؟",
+      "summary": "كيف قامت الدولة الخوارزمية ولماذا سقطت؟ تحقيق في الصراع العباسي الخوارزمي وحادثة أوترار والغزو المغولي وحكم جلال الدين.",
+      "type": "تحقيق تاريخي وأثري وفقهي",
+      "version": "2.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "author_review_complete_external_review_pending",
+      "book": "kitab-al-kutub",
+      "url": "https://ahmedalhafiz.com/articles/khwarazmian-empire-history/"
+    },
+    {
+      "slug": "sayf-al-din-qutuz-history",
+      "title": "سيف الدين قطز: من هو ولماذا شارك بيبرس في قتله؟",
+      "summary": "سيف الدين قطز: تحقيق في نسبه وسلطنته ونقوده وفتوى العز بن عبد السلام، واختلاف المصادر في أسباب اغتياله ومشاركة بيبرس.",
+      "type": "تحقيق تاريخي وأثري وفقهي",
+      "version": "2.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "author_review_complete_external_review_pending",
+      "book": "kitab-al-kutub",
+      "url": "https://ahmedalhafiz.com/articles/sayf-al-din-qutuz-history/"
+    },
+    {
+      "slug": "hulagu-khan-history",
+      "title": "من هو هولاكو خان؟ هل أسلم وكيف مات؟",
+      "summary": "من هو هولاكو خان؟ قراءة في نشأة الدولة الإيلخانية ونقود بغداد ومعتقد هولاكو ومراسلاته ووفاته وقبره، وحدود ما تثبته المصادر.",
+      "type": "تحقيق تاريخي وأثري وديني",
+      "version": "2.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "author_review_complete_external_review_pending",
+      "book": "kitab-al-kutub",
+      "url": "https://ahmedalhafiz.com/articles/hulagu-khan-history/"
+    },
+    {
+      "slug": "ibn-al-athir-al-kamil-history",
+      "title": "ابن الأثير وكتاب الكامل في التاريخ: لماذا تردد في تدوين أخبار المغول؟",
+      "summary": "من هو ابن الأثير؟ تحقيق في كتاب الكامل في التاريخ، ومنهج جمع الأخبار، وشهادته عن المغول، وحدود معرفة المؤرخ والعبرة والتثبت.",
+      "type": "تحقيق تاريخي وفكري وديني",
+      "version": "2.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "author_review_complete_external_review_pending",
+      "book": "kitab-al-kutub",
+      "url": "https://ahmedalhafiz.com/articles/ibn-al-athir-al-kamil-history/"
+    },
+    {
       "slug": "isa-alayhi-al-salam-descent",
       "title": "هل عيسى عليه السلام حي؟ حقيقة رفعه ونزوله في آخر الزمان",
       "summary": "هل عيسى عليه السلام حي أم مات؟ تحقيق في معنى متوفيك ورافعك إلي، وأحاديث نزول عيسى في آخر الزمان، ومدة بقائه، وحدود تفسير الرفع علميًا.",
