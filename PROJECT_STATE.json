@@ -1234,5 +1234,25 @@
     "text_assets_scanned": 377,
     "manual_review": "Additional direct attributed literary quotations confirmed in several approved Umm Abbas readings and translations. Candidate list includes possible non-manuscript references. Full manuscript comparison unavailable; no article bodies modified in this checkpoint.",
     "next": "Precisely separate verbatim literary passages and translated equivalents from titles, independent literary commentary, scholarly and religious citations. Prepare narrow author-directed editorial changes with derivative-index and baseline tests; preserve publication records and history."
+  },
+  "juhayman_20_21_checkpoint": {
+    "status": "candidate_pending_ci_and_live_verification",
+    "base_sha": "338e61889c5a46384c05aba9414ec4547bd0f462",
+    "branch": "content/juhayman-20-21-20261226",
+    "approved_articles": [
+      20,
+      21
+    ],
+    "unapproved_articles_excluded": [
+      22
+    ],
+    "languages": [
+      "ar"
+    ],
+    "reference_groups": 37,
+    "search_rows": 142,
+    "candidate_arabic_items": 89,
+    "candidate_public_pages": 309,
+    "limits": "No new translations, independent specialist review, ranking or live deployment claim."
   }
 }
