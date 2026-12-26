@@ -221,10 +221,43 @@ function restoreFooter(lang){
   const link=document.createElement('a');link.className='footer-identity';link.href=lang==='ar'?'/':'/'+lang+'/';link.textContent=copyright.textContent;copyright.replaceChildren(link)
  }
 }
+// Keep the static book page as the primary route. A fragment only opens
+// the publisher options on this site. It never initiates a purchase.
+function readerBookActions(lang){
+ const block=$('main.reader > .closing');
+ const about=block?.querySelector('a.cta[href]');
+ if(!about||block.hasAttribute('data-book-actions'))return;
+ const path=about.getAttribute('href');
+ const match=/^\/(?:de\/|en\/)?books\/(umm-abbas|sirou-fi-alard|juhayman|kitab-al-kutub)\/$/.exec(path);
+ if(!match)return;
+ const book=match[1],published=book==='umm-abbas'||book==='sirou-fi-alard';
+ const labels={
+  ar:['عن الرواية','عن الكتاب','الاستفسار عن الطلب','خيارات الشراء'],
+  en:['About the novel','About the book','Ask the publisher','Buying options'],
+  de:['Zum Roman','Zum Buch','Verlag kontaktieren','Kaufoptionen'],
+  id:['Tentang novel','Tentang buku','Hubungi penerbit','Cara membeli']
+ }[lang];
+ if(!labels)return;
+ const label=labels[book==='sirou-fi-alard'?1:0];
+ const spoken=about.getAttribute('aria-label');
+ if(spoken)about.setAttribute('aria-label',label+'. '+spoken);
+ about.prepend(tag('span',label,'book-context'));
+ block.setAttribute('data-book-actions',book);
+ if(!published||$('main a[href="'+path+'#ordering"]'))return;
+ const order=tag('a',labels[book==='umm-abbas'?2:3],'book-order');
+ order.setAttribute('href',path+'#ordering');
+ if(lang==='id'){
+  order.hreflang='ar';
+  // The title already carries a visible language note for the whole group.
+  order.setAttribute('aria-label',order.textContent+'. Dalam bahasa Arab')
+ }
+ block.append(order)
+}
 function begin(){
  stop();
  const lang=document.documentElement.lang,w=phrases[lang],page=document.body.dataset.page;
  restoreFooter(lang);
+ readerBookActions(lang);
 
  const ctrl=new AbortController(),listen=(el,k,fn,opt={})=>{if(el)el.addEventListener(k,fn,{...opt,signal:ctrl.signal})};
  const findAll=buildLookup($('#lookup'),lang,w,listen);
