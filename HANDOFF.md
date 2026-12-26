@@ -1,6 +1,14 @@
+# 2026-12-26 — V15 live, measurement notice and companion links
+
+PR #320 merged as adada75. Pages 51884704572 deployed the verified tree at 02:35 UTC. Site integrity checked 307 pages with zero errors and zero title or description warnings. Visual review passed 712 cases. Six answer shortcuts and five article-to-ordering paths were exercised on the live domain. IndexNow acknowledged 47 URLs. This is not a measure of index coverage.
+
+The four notices and their sitemap dates are updated to explain existing consent-based events, distinguish clicks from purchases and remove the obsolete Medium example. No changes to data collection, consent defaults or external services. The two exact Indonesian unit substitutions are checked against the pinned source.
+
+Live review of 32 new recommendation cards on 28 pages found a separate older recommendation in two lists inside the Arabic article on loyalty. Retarget those two links to the existing article on group certainty and violence, with the same line anchor in search. This is a navigation-only change. The automatic lastmod reminder was reviewed. Preserve the article date, all argument paragraphs and all references.
+
 # 2026-12-26 — V15 reader navigation and discovery candidate
 
-Base 77029d0 (V14.1). Two existing Arabic articles now link to specific answers. Related reading has 32 extra links and four retargeted cards. Reader actions distinguish a work's introduction from ordering options for the two published books. An internal ordering link remains article_to_book with cta_position=article_order. Only an outbound publisher click counts as publisher_purchase_click. No transaction is inferred.
+Base 77029d0 (V14.1). Two existing Arabic articles now link to specific answers. Related reading has 32 new cards and four removals. Reader actions distinguish a work's introduction from ordering options for the two published books. An internal ordering link remains article_to_book with cta_position=article_order. Only an outbound publisher click counts as publisher_purchase_click. No transaction is inferred.
 
 The 18 title revisions and 4 shortened descriptions are listed in tools/reader-snippets.json alongside a separate correction to the German Umm Abbas description. tools/reader_editions.py reproduces the precise changes against historical records and checks six shortcuts. Preserve prior source, date and withdrawal protections. Local checks on the candidate compared 264 article bodies, audited 307 routes and exercised 108 layouts on Chromium and WebKit. Full repository checks and Pages verification belong to the release run.
 

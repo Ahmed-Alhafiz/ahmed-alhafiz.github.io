@@ -10,7 +10,17 @@ WITHDRAWN='https://medium.com/@AhmedAlhafiz'
 BEFORE='Saluran eksternal yang saat ini telah dikonfirmasi hanya Medium dan Instagram, selain alamat surel yang tercantum di bagian kontak.'
 AFTER='Saluran eksternal yang dicantumkan adalah Instagram dan alamat surel di bagian kontak. Artikel baru diterbitkan di situs resmi ini.'
 def approved_contact_change(path,key,before,after):
-    if path!='id/about/index.html' or key[0]!='data-support-unit':return False
+    if key[0]!='data-support-unit':return False
+    if path=='id/privacy/index.html':
+        # Two exact substitutions in the pinned Indonesian edition only.
+        revisions={
+            'P004':('Pembaruan terakhir: 3 Oktober 2026.', 'Pembaruan terakhir: 26 Desember 2026.'),
+            'P023':('seperti Medium, Instagram, dan sumber riset', 'seperti Instagram, situs penerbit, dan sumber riset'),
+        }
+        if key[1] not in revisions:return False
+        old,new=revisions[key[1]]
+        return before.count(old)==1 and after==before.replace(old,new)
+    if path!='id/about/index.html':return False
     if key[1]=='A058':return before.strip()==BEFORE and after==AFTER
     if key[1]=='A063':return re.sub(r'\s+','',before)=='Medium@AhmedAlhafiz' and after is None
     return False
@@ -27,6 +37,9 @@ def verify():
         # Medium links on the author/catalogue surfaces and shared chrome.
         segments=rel.split('/')
         if segments[0] in ('en','de','id'):segments=segments[1:]
+        if segments==['privacy','index.html']:
+            assert 'Medium' not in soup.main.get_text(),(rel,'obsolete external service example')
+            assert len(soup.main.select('button[data-analytics-consent-reset]'))==1,(rel,'consent control')
         author_surface=segments[0] in ('index.html','books','about')
         for link in soup.select('a[href]'):
             dest=urlsplit(link['href'])
