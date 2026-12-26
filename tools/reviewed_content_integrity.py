@@ -27,6 +27,7 @@ from edition_dates import expected_articles, expected_record, review_event
 from reader_editions import check_study, original_outline
 from reader_editions import expected_page, expected_publication, verify_shortcuts
 from juhayman_release_integrity import expected_additions, verify as verify_juhayman_release
+from kitab_release_integrity import expected_kitab_additions, verify as verify_kitab_release
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = '940d2bd428b51d212ac3300876f185ef3bc64773'
@@ -184,7 +185,7 @@ def compare(base, candidate, rel):
         after = new_units.get(key)
         # Two approved new articles change only the catalogue count label.
         catalogue_count = (rel == 'articles/index.html' and key == ('data-unit', 'مقالًا')
-                           and before == '87 / 87 مقالًا' and after == '89 / 89 مقالًا')
+                           and before == '87 / 87 مقالًا' and after == '93 / 93 مقالًا')
         assert before == after or catalogue_count or approved_contact_change(rel,key,before,after) or allowed_id_synopsis(rel,key,before,after), (rel,'approved translation unit drift',key)
     if not READING.fullmatch(rel):
         return False
@@ -223,7 +224,7 @@ def verify(base, candidate=ROOT):
         protected.update(p for p in (base/name).rglob('*') if p.is_file() and p.suffix != '.html')
     for p in protected:
         rel=p.relative_to(base)
-        expected = expected_additions(rel, expected_publication(rel, expected_record(rel, p.read_bytes())))
+        expected = expected_kitab_additions(rel, expected_additions(rel, expected_publication(rel, expected_record(rel, p.read_bytes()))))
         assert (candidate/rel).is_file() and expected == (candidate/rel).read_bytes(), (str(rel),'protected publication record changed')
     paths=sorted(str(p.relative_to(base)) for p in base.rglob('*.html') if p.name not in {'404.html','google904951439b331720.html'})
     count=0
@@ -240,6 +241,7 @@ def verify(base, candidate=ROOT):
     verify_sources(candidate)
     verify_search_derivatives(candidate)
     verify_juhayman_release(candidate)
+    verify_kitab_release(candidate)
     review_event(candidate)
     print(f'Reviewed content integrity passed: {count} ordered complete reading bodies; {len(paths)} approved page/unit surfaces; source targets, metadata, tables, quotations, links and images preserved.')
 

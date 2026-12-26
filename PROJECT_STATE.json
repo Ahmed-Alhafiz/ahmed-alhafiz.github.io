@@ -1254,5 +1254,24 @@
     "candidate_arabic_items": 89,
     "candidate_public_pages": 309,
     "limits": "No new translations, independent specialist review, ranking or live deployment claim."
+  },
+  "kitab_17_20_checkpoint": {
+    "status": "candidate_pending_ci_and_live_verification",
+    "base_sha": "e3b681327d3c9d4406bf22dbdb3c44b7428007c1",
+    "branch": "content/kitab-17-20-20261226",
+    "approved_articles": [
+      17,
+      18,
+      19,
+      20
+    ],
+    "languages": [
+      "ar"
+    ],
+    "reference_groups": 99,
+    "search_rows": 308,
+    "candidate_arabic_items": 93,
+    "candidate_public_pages": 313,
+    "limits": "No new translations, independent specialist review, ranking or live deployment claim."
   }
 }

@@ -438,7 +438,7 @@ try:
         viewport(w,h)
         for prefix in ('','/en','/de','/id'):
             case(f'{w}x{h} menu/language {prefix}/',lambda prefix=prefix:language_and_menu(prefix+'/'))
-        for route in ('/articles/ratq-fatq-big-bang/','/en/articles/sleep-paralysis-jathoom/','/de/articles/umm-abbas-family-fear/','/id/articles/ketindihan-melihat-sosok/','/articles/dabbat-al-ard/','/articles/isa-alayhi-al-salam-descent/'):
+        for route in ('/articles/ratq-fatq-big-bang/','/en/articles/sleep-paralysis-jathoom/','/de/articles/umm-abbas-family-fear/','/id/articles/ketindihan-melihat-sosok/','/articles/dabbat-al-ard/','/articles/isa-alayhi-al-salam-descent/','/articles/ibn-al-athir-al-kamil-history/','/articles/hulagu-khan-history/','/articles/sayf-al-din-qutuz-history/','/articles/khwarazmian-empire-history/'):
             case(f'{w}x{h} reader {route}',lambda route=route:geometry(route))
     viewport(390,844)
     for prefix in ('','/en','/de','/id'):
