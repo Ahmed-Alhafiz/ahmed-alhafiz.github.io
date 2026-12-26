@@ -35,6 +35,13 @@ def expected_page(rel, original):
             meta, = original.select('meta[name=description]')
             assert meta['content'] == before, rel
             meta['content'] = after
+    if rel == 'guides/arabic-psychological-horror/index.html':
+        # The Arabic guide predates publication. Retain the original review dates.
+        ending = 'والديني من دون أن تكون هذه الصفحة مراجعة للعمل أو ادعاءً بانتشاره قبل صدوره.'
+        replacement = ('والديني. صدرت الرواية عن دار غراب. يقدّمها هذا الدليل مثالًا على الرعب النفسي، '
+                       'ولا يقيّم جودتها أو مدى انتشارها.')
+        passage, = [p for p in original.main.select('p') if p.string and p.string.endswith(ending)]
+        passage.string = passage.string.removesuffix(ending) + replacement
     if rel == FAMILY:
         # The novel is published. Drop the obsolete "planned" modifier only.
         cover, = [e for e in original.select('img[alt]') if e['alt'] == OLD_ALT]
@@ -101,3 +108,74 @@ def verify_shortcuts(rel, candidate):
     for link in links:
         heading, = candidate.select(link['href'])
         assert heading.name == 'h2' and heading.find_parent('article') and not heading.has_attr('hidden')
+
+
+# Each new web text is pinned in full in addition to the pre-existing outline test.
+# Values are SHA-256 of parsed .prose, original PDF, then the displayed reading time.
+STUDIES = {
+    'articles/bayah-in-islam/index.html': (
+        'adbd863f027aa2b6175ef03d831742099064edc22cb298339cc1a34782c345a3',
+        '708016d60feb76b0861a69b3eeb70503f1c565ca712c2da29a2846ec5108c167', 28),
+    'articles/battle-of-ayn-jalut/index.html': (
+        '6a673786fe07cf791b01d594a765b2f21dc62e907c4389bef89224f534da6912',
+        '116ed51938e232afe315cf78b92f8715a2e47d93eb049ff3825a776ba7d1c29d', 37),
+}
+
+
+def check_study(rel, candidate, root):
+    if rel not in STUDIES:
+        return
+    from hashlib import sha256
+    prose_hash, pdf_hash, minutes = STUDIES[rel]
+    prose, = candidate.select('main .prose')
+    assert sha256(str(prose).encode('utf-8')).hexdigest() == prose_hash, (rel, 'study body changed')
+    assert sha256((root / rel).with_name('article.pdf').read_bytes()).hexdigest() == pdf_hash, rel
+    assert candidate.select_one('.stamp .estimate').get_text() == f'{minutes} دقيقة'
+    route = '/' + rel.removesuffix('index.html')
+    index = json.loads((root / 'search-ar.json').read_text(encoding='utf-8'))
+    assert index[route] == [
+        [node['id'], ' '.join(node.get_text().split())] for node in prose.select('[data-locus]')
+    ], (rel, 'search differs from visible text')
+    targets = [a['href'] for a in prose.select('.study-map a')]
+    assert targets == [f'#study-{n}' for n in range(1, 13)]
+    menu = [a['href'] for a in candidate.select('#contents a.jump')]
+    assert [s for s in menu if s in targets] == targets and len(set(menu)) == len(menu)
+    for href in menu:
+        assert len(prose.select(href)) == 1, (rel, href)
+    assert {a['href'] for a in prose.select('sup.cite a')} == {
+        '#' + source['id'] for source in prose.select('ol.refs > li')
+    }
+
+
+def original_outline(rel, prose):
+    """Project both hash-checked expansions back onto their original reading order.
+
+    All original sentences, list items, references, PDF links and reading anchors
+    must still compare to the immutable source, independently of the edition hashes.
+    """
+    if rel not in STUDIES:
+        return prose
+    from bs4 import BeautifulSoup
+    result = BeautifulSoup('<div class="prose"></div>', 'html.parser').div
+    selectors = [
+        '#line-v13-1', '#line-v13-2', '#sub-1', '#line-v13-4', '#line-v13-5',
+        '#sub-2', '.study-map ol',
+    ]
+    if rel == 'articles/bayah-in-islam/index.html':
+        selectors.extend(('#line-v13-7', '#line-v13-8'))
+    else:
+        selectors.extend(('#sub-3', '#line-v13-8', '#sub-4', '#line-v13-10',
+                          '#sub-5', '#line-v13-12', '#sub-6', '#line-v13-14',
+                          'ol.refs', '#line-v13-15'))
+    for selector in selectors:
+        part, = prose.select(selector)
+        if selector == '.study-map ol':
+            for anchor in part.select('li > a'):
+                anchor.unwrap()
+        for citation in part.select('sup.cite'):
+            previous = citation.previous_sibling
+            if isinstance(previous, str):
+                previous.replace_with(previous.rstrip())
+            citation.decompose()
+        result.append(part)
+    return result

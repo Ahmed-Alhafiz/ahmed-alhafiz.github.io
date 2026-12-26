@@ -1,0 +1,36 @@
+/* Extended Arabic articles. No script is needed to read the text or its sources. */
+.study-nav{
+ display:flex;align-items:center;flex-wrap:wrap;gap:0 1.15em;
+ margin-block:1.35em;border-block:1px solid var(--line);padding:.38em 0;
+ font:500 17px/1.65 Nsk,serif
+}
+.study-nav .study-map[open]{flex-basis:100%}
+.study-map summary{cursor:pointer;color:var(--gold);padding-block:10px}
+.study-map summary::marker{font-size:.72em}
+.study-nav a[href]{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.study-nav a[href]:is(:focus-visible,:hover),.study-map summary:hover{text-decoration:underline}
+.study-map ol{font-size:max(18px,.92em);margin:.4em 0 .6em;padding-inline-start:1.75em}
+.study-map li{margin:0;border-bottom:1px solid var(--line)}
+.study-map li::marker{color:var(--soft)}
+.study-map li a{padding:.32em 0}
+.prose .cite{line-height:0;font:500 max(.62em,14px)/0 Sans,sans-serif;vertical-align:.28em}
+.prose .cite a{display:inline-block;line-height:1.72;min-width:24px;text-align:center;text-decoration:none}
+.prose .cite a:hover{text-decoration:underline}
+.prose :is(.ref,.chronology,h2,h3,summary):target{color:var(--gold);background:var(--tint)}
+.prose :is([id],.ref){scroll-margin-block-start:92px}
+.prose .refs{padding-inline-start:1.85em}
+.prose .ref{overflow-wrap:anywhere}
+.prose .ref:target{border-top-color:var(--gold)}
+.prose .ref:target a{color:var(--paper)}
+.prose .chronology{margin:1em 0 1.4em;table-layout:fixed;line-height:1.62;font-size:clamp(16px,.84em,22px)}
+.chronology :is(td,th){min-width:0;padding:clamp(4px,1vw,12px);overflow-wrap:anywhere}
+.chronology th:first-child{width:24%}
+.chronology caption{text-align:start;color:var(--soft);padding-block:0 .7em}
+.prose .evidence{padding:.4em 0 .85em;margin-inline:0;border-block:1px solid var(--line)}
+.evidence h3{margin:.5em 0 1em}
+.evidence ol{list-style:none;padding-inline-start:0;margin-inline-start:.35em}
+.evidence li{position:relative;margin:0;padding:0 1.1em 1.2em 0;color:var(--soft);font-size:max(17px,.85em)}
+.evidence li:last-child{padding-bottom:0}
+.evidence strong{font-size:1.13em;color:var(--paper)}
+.evidence li::before{content:"";position:absolute;inset:auto 0 auto auto;top:.82em;width:.47em;height:.47em;border-radius:50%;background:var(--gold)}
+.evidence li:not(:last-child)::after{content:"";position:absolute;top:1.3em;bottom:-.82em;right:.21em;border-right:1px solid var(--line)}

@@ -1,6 +1,6 @@
 """Reproduce the dated editorial changes on the immutable publication record.
 
-Only the three withdrawal batches changed article prose. Use their merge times,
+Use the withdrawal merge times and dates for the reading and guide revisions,
 never the date a build is run. Generic layout edits are not article revisions.
 """
 from pathlib import Path
@@ -22,6 +22,13 @@ REVISIONS = {
     for rel in plan["pages"]
 }
 assert len(REVISIONS) == 57
+# Original PDFs retained. Both Arabic landing pages now also carry the studies.
+REVISIONS.update({
+    ORIGIN + "articles/bayah-in-islam/": "2026-12-26T13:52:00Z",
+    ORIGIN + "articles/battle-of-ayn-jalut/": "2026-12-26T13:52:00Z",
+})
+assert len(REVISIONS) == 59
+REVISIONS[ORIGIN + "guides/arabic-psychological-horror/"] = "2026-12-26T13:57:00Z"
 FEEDS = {
     Path(prefix + "articles/feed." + suffix)
     for prefix in ("", "de/", "en/", "id/") for suffix in ("xml", "json")
@@ -80,7 +87,11 @@ def expected_record(rel, original):
         old, = re.findall(r"<updated>([^<]+)</updated>", header)
         latest = max(REVISIONS[url] for url in seen)
         result = header.replace(f"<updated>{old}</updated>", f"<updated>{latest}</updated>") + sep + body
-    assert seen == {url for url in REVISIONS if url.startswith(ORIGIN + rel.parent.as_posix() + "/")}, rel
+    # Each locale feed contains both articles and its editorial guides.
+    prefix = ORIGIN + "/".join(rel.parts[:-2])
+    prefix = prefix.rstrip("/") + "/"
+    assert seen == {url for url in REVISIONS
+                    if url.startswith((prefix + "articles/", prefix + "guides/"))}, rel
     return result.encode("utf-8")
 
 
