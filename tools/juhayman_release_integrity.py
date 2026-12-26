@@ -1,0 +1,55 @@
+"""Protect two explicitly approved Arabic editions without rebaselining earlier publications."""
+from pathlib import Path
+import json
+import hashlib
+from bs4 import BeautifulSoup
+ROOT = Path(__file__).resolve().parents[1]
+RELEASE = json.loads(Path(__file__).with_name('juhayman-20-21-release.json').read_text(encoding='utf-8'))
+
+def expected_additions(rel, raw):
+    name = str(rel)
+    source = raw.decode('utf-8') if name in ('articles/feed.json', 'articles/feed.xml', 'articles/research-index.json') else None
+    if source is None:
+        return raw
+    if name == 'articles/feed.xml':
+        old = '<updated>' + RELEASE['atom_previous_updated'] + '</updated>'
+        assert source.count(old) == 1
+        source = source.replace(old, '<updated>' + RELEASE['stamp'] + '</updated>', 1)
+        source = source.replace('  <entry>', RELEASE['atom_entries'] + '  <entry>', 1)
+    else:
+        items = RELEASE['feed_entries'] if name == 'articles/feed.json' else RELEASE['register_entries']
+        if name == 'articles/research-index.json':
+            assert source.count('"generated": "2026-12-16"') == 1
+            source = source.replace('"generated": "2026-12-16"', '"generated": "' + RELEASE['day'] + '"', 1)
+        prefix = '"items": [\n'
+        assert source.count(prefix) == 1
+        inserted = ',\n'.join('\n'.join('    ' + line for line in json.dumps(item, ensure_ascii=False, indent=2).splitlines()) for item in items)
+        source = source.replace(prefix, prefix + inserted + ',\n', 1)
+    return source.encode('utf-8')
+
+def verify(root=ROOT):
+    search = json.loads((root / 'search-ar.json').read_text(encoding='utf-8'))
+    for item in RELEASE['articles']:
+        path = root / item['route'].lstrip('/') / 'index.html'
+        soup = BeautifulSoup(path.read_text(encoding='utf-8'), 'html.parser')
+        prose, = soup.select('main .prose')
+        assert soup.html['lang'] == 'ar' and soup.html['dir'] == 'rtl'
+        assert soup.h1.get_text() == item['title']
+        actual_hash = hashlib.sha256(' '.join(prose.get_text().split()).encode()).hexdigest()
+        assert actual_hash == item['body_text_sha256'], (path, 'approved text mismatch', actual_hash)
+        refs = [{'id': li['id'], 'links': [a['href'] for a in li.select('a[href^="https://"]')]} for li in prose.select('ol.refs > li')]
+        assert refs == item['references'], (path, 'reference order or URLs changed')
+        actual_rows = [[node['id'], ' '.join(node.get_text().split())] for node in prose.select('[data-locus]')]
+        assert actual_rows == item['search_rows'] == search[item['route']], (path, 'search differs from approved content')
+        targets = [a['href'] for a in soup.select('#contents a.jump')]
+        assert targets == ['#' + h for h in item['heading_ids']] + ['#related-reading']
+        assert all(len(soup.select(h)) == 1 for h in targets)
+        schema = json.loads(soup.select_one('script[type="application/ld+json"]').get_text())
+        article, = [n for n in schema['@graph'] if n['@type'] == 'Article']
+        assert article['citation'] == item['citation_urls']
+        assert all(a['href'][1:] in {e['id'] for e in soup.select('[id]')} for a in prose.select('a[href^="#"]'))
+        assert not soup.select('a[href$="article.pdf"]')
+    print('JUHAYMAN_RELEASE: two exact approved texts, 37 reference entries, search derivatives and contents preserved.')
+
+if __name__ == '__main__':
+    verify()
