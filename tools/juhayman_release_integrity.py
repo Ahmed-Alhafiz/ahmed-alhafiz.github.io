@@ -13,8 +13,12 @@ def expected_additions(rel, raw):
         return raw
     if name == 'articles/feed.xml':
         old = '<updated>' + RELEASE['atom_previous_updated'] + '</updated>'
-        assert source.count(old) == 1
-        source = source.replace(old, '<updated>' + RELEASE['stamp'] + '</updated>', 1)
+        # The newest prior article may have the same timestamp as the feed header.
+        # Only the feed header is revised; historical entry timestamps remain intact.
+        header, marker, entries = source.partition('  <entry>')
+        assert marker and header.count(old) == 1
+        header = header.replace(old, '<updated>' + RELEASE['stamp'] + '</updated>', 1)
+        source = header + marker + entries
         source = source.replace('  <entry>', RELEASE['atom_entries'] + '  <entry>', 1)
     else:
         items = RELEASE['feed_entries'] if name == 'articles/feed.json' else RELEASE['register_entries']
