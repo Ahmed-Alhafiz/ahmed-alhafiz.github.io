@@ -182,7 +182,10 @@ def compare(base, candidate, rel):
     assert not (new_units.keys()-old_units.keys()), (rel,'unexpected new translation units')
     for key, before in old_units.items():
         after = new_units.get(key)
-        assert before == after or approved_contact_change(rel,key,before,after) or allowed_id_synopsis(rel,key,before,after), (rel,'approved translation unit drift',key)
+        # Two approved new articles change only the catalogue count label.
+        catalogue_count = (rel == 'articles/index.html' and key == ('data-unit', 'مقالًا')
+                           and before == '87 / 87 مقالًا' and after == '89 / 89 مقالًا')
+        assert before == after or catalogue_count or approved_contact_change(rel,key,before,after) or allowed_id_synopsis(rel,key,before,after), (rel,'approved translation unit drift',key)
     if not READING.fullmatch(rel):
         return False
     assert len(a.select('h1')) == len(b.select('h1')) == 1 and text(a.h1) == text(b.h1), (rel,'visible title changed')
