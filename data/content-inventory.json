@@ -29,6 +29,23 @@
   },
   "items": [
     {
+      "slug": "smoke-sign-of-the-hour",
+      "url": "https://ahmedalhafiz.com/articles/smoke-sign-of-the-hour/",
+      "class": "supporting_brief",
+      "book_cluster": "juhayman",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "الدخان من علامات الساعة، تفسير سورة الدخان والخلاف حول وقوعه وصحة أخبار مدته",
+      "does_not_target": [
+        "ترتيب علامات الساعة الكبرى",
+        "طلوع الشمس من مغربها وإغلاق باب التوبة",
+        "حقيقة دابة الأرض وشكلها"
+      ],
+      "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
+      "reason": "Distinct reader question; author-approved Arabic web edition V2; private search analysis excluded."
+    },
+    {
       "slug": "sun-rising-from-west",
       "url": "https://ahmedalhafiz.com/articles/sun-rising-from-west/",
       "class": "supporting_brief",

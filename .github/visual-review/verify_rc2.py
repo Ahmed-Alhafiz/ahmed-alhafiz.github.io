@@ -438,7 +438,7 @@ try:
         viewport(w,h)
         for prefix in ('','/en','/de','/id'):
             case(f'{w}x{h} menu/language {prefix}/',lambda prefix=prefix:language_and_menu(prefix+'/'))
-        for route in ('/articles/ratq-fatq-big-bang/','/en/articles/sleep-paralysis-jathoom/','/de/articles/umm-abbas-family-fear/','/id/articles/ketindihan-melihat-sosok/','/articles/dabbat-al-ard/','/articles/isa-alayhi-al-salam-descent/','/articles/ibn-al-athir-al-kamil-history/','/articles/hulagu-khan-history/','/articles/sayf-al-din-qutuz-history/','/articles/khwarazmian-empire-history/','/articles/sun-rising-from-west/'):
+        for route in ('/articles/ratq-fatq-big-bang/','/en/articles/sleep-paralysis-jathoom/','/de/articles/umm-abbas-family-fear/','/id/articles/ketindihan-melihat-sosok/','/articles/dabbat-al-ard/','/articles/isa-alayhi-al-salam-descent/','/articles/ibn-al-athir-al-kamil-history/','/articles/hulagu-khan-history/','/articles/sayf-al-din-qutuz-history/','/articles/khwarazmian-empire-history/','/articles/sun-rising-from-west/','/articles/smoke-sign-of-the-hour/'):
             case(f'{w}x{h} reader {route}',lambda route=route:geometry(route))
     viewport(390,844)
     for prefix in ('','/en','/de','/id'):
@@ -475,6 +475,7 @@ try:
     viewport(320,800)
     for source,target,lang in (
         ('/articles/sun-rising-from-west/','/articles/dabbat-al-ard/','ar'),
+        ('/articles/smoke-sign-of-the-hour/','/articles/sun-rising-from-west/','ar'),
         ('/articles/dabbat-al-ard/','/articles/isa-alayhi-al-salam-descent/','ar'),
         ('/articles/isa-alayhi-al-salam-descent/','/articles/dabbat-al-ard/','ar'),
         ('/articles/bayah-in-islam/','/articles/wala-bara-in-islam/','ar'),

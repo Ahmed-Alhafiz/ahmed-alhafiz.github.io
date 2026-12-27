@@ -1,3 +1,7 @@
+# 2026-12-27 — Juhayman approved article 23 candidate
+
+Explicit author approval covers the Arabic V2 article about smoke as a sign of the Hour. The HTML source was re-rendered and all ten PDF pages' extracted text matched the approved PDF. The web edition preserves the complete approved reading body, 20 reference groups and 70 search rows; excludes the private editorial appendix. No new translations or manuscript excerpts. An existing night-sky artwork is reused as an interpretive illustration. Earlier release guards remain active. Require all six PR gates and live Pages verification. No ranking or index-coverage claim. Roll back via one reviewed revert.
+
 # 2026-12-26 — Juhayman approved article 22 candidate
 
 Explicit author approval covers the Arabic V2 article on the sun rising from the west and closing of repentance. Exact approved text, 15 reference groups and 65 search rows are protected by a new finite verifier; previous article approvals remain unchanged. The private keyword appendix and manuscript excerpts are excluded. Existing solar artwork is reused as an interpretive illustration. Catalogue, search, book links, feeds, registry, author manifest, sitemap and counts are synchronized. Require all six PR gates and live Pages verification. No ranking or index-coverage claim. Roll back via one reviewed revert.
