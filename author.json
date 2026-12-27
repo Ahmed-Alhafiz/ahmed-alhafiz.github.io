@@ -1764,6 +1764,30 @@
       },
       "datePublished": "2026-12-27T18:32:46+01:00",
       "dateModified": "2026-12-27T18:32:46+01:00"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://ahmedalhafiz.com/articles/panic-attack-or-heart-attack/#article",
+      "headline": "نوبة الهلع أم أزمة قلبية؟ ماذا تفعل في الدقائق الأولى؟",
+      "url": "https://ahmedalhafiz.com/articles/panic-attack-or-heart-attack/",
+      "inLanguage": "ar",
+      "author": {
+        "@id": "https://ahmedalhafiz.com/#person"
+      },
+      "datePublished": "2026-12-27T18:42:11+01:00",
+      "dateModified": "2026-12-27T18:42:11+01:00"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://ahmedalhafiz.com/articles/does-crying-hurt-the-deceased/#article",
+      "headline": "هل الميت يشعر بمن يبكي عليه؟ وهل البكاء على الميت يعذّبه؟",
+      "url": "https://ahmedalhafiz.com/articles/does-crying-hurt-the-deceased/",
+      "inLanguage": "ar",
+      "author": {
+        "@id": "https://ahmedalhafiz.com/#person"
+      },
+      "datePublished": "2026-12-27T18:50:22+01:00",
+      "dateModified": "2026-12-27T18:50:22+01:00"
     }
   ],
   "dateModified": "2026-12-27"
