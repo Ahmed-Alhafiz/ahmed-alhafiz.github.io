@@ -1,3 +1,9 @@
+# 2026-12-27 — Juhayman approved article 23 candidate
+
+Explicit author approval covers the Arabic V2 article about smoke as a sign of the Hour. The HTML source was re-rendered and all ten PDF pages' extracted text matched the approved PDF. The web edition preserves the complete approved reading body, 20 reference groups and 70 search rows; excludes the private editorial appendix. No new translations or manuscript excerpts. An existing night-sky artwork is reused as an interpretive illustration. Earlier release guards remain active. Require all six PR gates and live Pages verification. No ranking or index-coverage claim. Roll back via one reviewed revert.
+
+Reconciled with the concurrent V18 release e08f163, preserving its English shortcuts, study PDFs, mobile improvements and verification changes. Full fresh CI required.
+
 # 2026-12-27 — V18 | Public study editions, mobile loading and English article navigation
 
 Base 77bd54813a479b4d884336e697be9f4e6e9096bc. Keep the seven Arabic additions following V17. No article added or removed here. The 314 canonical pages keep their URLs. The four localized homepages now choose the current question before loading its image. Questions linked to paintings 2, 5, 8 and 11 can also use an 800 px rendition. With scripting off, the first question, link and illustration remain available.

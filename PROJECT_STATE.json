@@ -1289,5 +1289,20 @@
     "candidate_arabic_items": 94,
     "candidate_public_pages": 314,
     "limits": "No new translations, independent specialist review, ranking or live deployment claim."
+  },
+  "juhayman_23_checkpoint": {
+    "status": "candidate_pending_ci_and_live_verification",
+    "base_sha": "77bd54813a479b4d884336e697be9f4e6e9096bc",
+    "branch": "content/juhayman-23-v2-20261227",
+    "approved_articles": [
+      23
+    ],
+    "version": "V2",
+    "approved_pdf_sha256": "24d2186d2098ce07e507984b7f941695d1a9f4c0b88fff5d3d2e8a6dce30f699",
+    "reference_groups": 20,
+    "search_rows": 70,
+    "candidate_arabic_items": 95,
+    "candidate_public_pages": 315,
+    "limits": "No new translations, independent specialist review, ranking or live deployment claim."
   }
 }
