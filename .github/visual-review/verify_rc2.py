@@ -268,9 +268,7 @@ def home_question_portal(route):
         assert js("return document.querySelector('[data-hero-count]').getAttribute('aria-label').length>0")
         art=q['art']
         assert find('.question-hero img').get_attribute('alt')==model['artAlts'][str(art)],(route,q['id'],'art description')
-        allowed=[f'/a/{art}-s.webp', f'/a/{art}.webp']
-        if art in (2,5,8,11):
-            allowed.append(f'/a/{art}-hero.webp')
+        allowed=[f'/a/{art}-s.webp', f'/a/{art}-hero.webp', f'/a/{art}.webp']
         wait.until(lambda _:js("const e=document.querySelector('.question-hero img');return e.complete&&e.naturalWidth>0&&arguments[0].includes(new URL(e.currentSrc).pathname)",allowed))
         assert js("""const r=document.querySelector('.question-hero'),q=r.querySelector('.hero-teaser').getBoundingClientRect(),a=r.querySelector('[data-hero-link]').getBoundingClientRect(),p=r.querySelector('[data-hero-controls]').getBoundingClientRect();
           return document.documentElement.scrollWidth<=innerWidth+1&&q.width>0&&q.height>0&&q.bottom<=a.top+1&&a.bottom<=p.top+1&&
