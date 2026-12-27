@@ -7,9 +7,22 @@
     "profile": "https://ahmedalhafiz.com/about/"
   },
   "review_register": "https://ahmedalhafiz.com/research-status/",
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
+    {
+      "slug": "smoke-sign-of-the-hour",
+      "title": "الدخان من علامات الساعة: هل ظهر أم لم يظهر؟",
+      "summary": "هل ظهر الدخان من علامات الساعة؟ تحقيق في آيات سورة الدخان وحديث ابن مسعود والخلاف بين الطبري وابن كثير، وصحة أخبار الأربعين يومًا، والتفسير العلمي للدخان.",
+      "type": "تحقيق ديني وعلمي وفلسفي",
+      "version": "2.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "author_review_complete_external_review_pending",
+      "book": "juhayman",
+      "url": "https://ahmedalhafiz.com/articles/smoke-sign-of-the-hour/"
+    },
     {
       "slug": "sun-rising-from-west",
       "title": "طلوع الشمس من مغربها: متى يُغلق باب التوبة؟",
