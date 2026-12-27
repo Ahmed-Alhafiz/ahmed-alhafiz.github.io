@@ -138,5 +138,103 @@
       "a/207-s.webp": "4718b7e6bff8df5ae4dbab9c2c486777084aaedf48ff278b90ad8559115dc3d7",
       "a/207.webp": "075567ad0f703d442d2e9d6b85519be122fc79892566f5ab5b6d4fb9088749d3"
     }
+  },
+  {
+    "index": {
+      "slug": "panic-attack-or-heart-attack",
+      "title": "نوبة الهلع أم أزمة قلبية؟ ماذا تفعل في الدقائق الأولى؟",
+      "summary": "تتشابه أعراض نوبات الهلع وبعض الطوارئ القلبية. متى تتصل بالإسعاف فورًا، وكيف تساعد شخصًا في نوبة مألوفة له، وماذا تفعل إذا بدأت تتجنّب الخروج خوفًا من تكرارها؟",
+      "type": "إسعاف أولي وقراءة نفسية وإيمانية",
+      "version": "1.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "editorial_check_complete_external_review_pending",
+      "book": "umm-abbas",
+      "url": "https://ahmedalhafiz.com/articles/panic-attack-or-heart-attack/",
+      "primary_sources": [
+        "https://www.nhs.uk/symptoms/chest-pain/",
+        "https://www.nhs.uk/symptoms/shortness-of-breath/",
+        "https://www.anzcor.org/assets/generated-anzcor-guideline-pdfs/guideline-9-2-8-first-aid-management-of-rapid-breathing-including-panic-attack-269.pdf?v=1790644546#page=3",
+        "https://www.nhs.uk/conditions/heart-attack/",
+        "https://www.nimh.nih.gov/health/publications/panic-disorder-when-fear-overwhelms",
+        "https://www.nhs.uk/mental-health/conditions/panic-disorder/",
+        "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/",
+        "https://www.sja.org.uk/first-aid-advice/panic-attack/",
+        "https://www.mindwell-leeds.org.uk/myself/exploring-your-mental-health/panic/helping-someone-during-a-panic-attack/how-can-i-help-someone-having-panic-attacks/",
+        "https://sunnah.com/muslim/45/100",
+        "https://pubmed.ncbi.nlm.nih.gov/29558505/",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura20-aya67.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura20-aya68.html",
+        "https://sunnah.com/bukhari:6346",
+        "https://www.nice.org.uk/guidance/cg113/chapter/Recommendations",
+        "https://pubmed.ncbi.nlm.nih.gov/29368665/"
+      ]
+    },
+    "stamp": "2026-12-27T18:42:11+01:00",
+    "html_sha256": "2bd1ff9e41bd1692c04839d6f1dfd8861ca58d14d0141084ac2ec1f438268580",
+    "linked_from": [
+      "/articles/functional-seizures-vs-epilepsy/",
+      "/articles/fear-physical-symptoms-umm-abbas/"
+    ],
+    "art": {
+      "a/thumbs/208-t.webp": "565d08f63a30933b26a6c3876e3b8675b69b1c49e6a40c219865b932baac1c31",
+      "a/208-s.webp": "644759bb680b6faf4eadeb82a794e222917825038441a967f6fdb9125338ad0b",
+      "a/208.webp": "c716e54548c3196c7191c7a1c313853463d75ae69decc27488e20c4ef0b90157"
+    }
+  },
+  {
+    "index": {
+      "slug": "does-crying-hurt-the-deceased",
+      "title": "هل الميت يشعر بمن يبكي عليه؟ وهل البكاء على الميت يعذّبه؟",
+      "summary": "هل البكاء على الميت يعذّبه؟ ما ثبت في سماع الميت، وكيف نفهم روايات عمر وعائشة والفرق بين الدموع والنياحة؟ ولماذا يعود الحزن بعد شهور؟",
+      "type": "دراسة في أحاديث الجنائز ونفسية الفقد",
+      "version": "1.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "editorial_check_complete_external_review_pending",
+      "book": "umm-abbas",
+      "url": "https://ahmedalhafiz.com/articles/does-crying-hurt-the-deceased/",
+      "primary_sources": [
+        "https://sunnah.com/bukhari:1304",
+        "https://sunnah.com/bukhari:1303",
+        "https://binbaz.org.sa/fatwas/11189/%D8%B5%D8%AD%D8%A9-%D8%B3%D9%85%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D9%8A%D8%AA-%D9%84%D8%A7%D9%87%D9%84-%D8%A7%D9%84%D8%AF%D9%86%D9%8A%D8%A7",
+        "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/grief-bereavement-loss/",
+        "https://sunnah.com/bukhari:1290",
+        "https://sunnah.com/bukhari:1292",
+        "https://sunnah.com/bukhari:1286",
+        "https://sunnah.com/muslim:932c",
+        "https://sunnah.com/bukhari:3978",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura6-aya164.html",
+        "https://islamqa.info/ar/answers/69931",
+        "https://ibnbaz.org/fatwas/8760/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D9%86%D9%8A%D8%A7%D8%AD%D8%A9-%D9%88%D8%A7%D9%84%D9%81%D8%B1%D9%82-%D8%A8%D9%8A%D9%86%D9%87%D8%A7-%D9%88%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D8%A1",
+        "https://sunnah.com/bukhari:1294",
+        "https://dorar.net/hadith/sharh/9648",
+        "https://sunnah.com/bukhari:1338",
+        "https://sunnah.com/bukhari:3976",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura12-aya84.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura12-aya86.html",
+        "https://pubmed.ncbi.nlm.nih.gov/17312291/",
+        "https://journals.sagepub.com/doi/full/10.1177/0030222817691870",
+        "https://dictionary.apa.org/stages-of-grief",
+        "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+        "https://sunnah.com/muslim:963a",
+        "https://sunnah.com/bukhari:1388",
+        "https://sunnah.com/muslim:1631",
+        "https://sunnah.com/tirmidhi:998"
+      ]
+    },
+    "stamp": "2026-12-27T18:50:22+01:00",
+    "html_sha256": "4b12293781d3949982af44e203cfe253aa46f4ae62adedc85dabdaa7c45d51f5",
+    "linked_from": [
+      "/articles/cyberbullying-university-rumor-stigma/",
+      "/articles/umm-abbas-family-fear/"
+    ],
+    "art": {
+      "a/thumbs/209-t.webp": "e11fc38214661b2e63b102473972fac1c85b7678b1774cf3b861363cf9dc1d13",
+      "a/209-s.webp": "5919d2d477c5541707dcbb868d8dfd53ded51f13dc7e9ebf393b734e691ca8ca",
+      "a/209.webp": "5baad3849a8dc52f7b63e5567b2a0c885b2c5961e02c826433e22051f602a537"
+    }
   }
 ]

@@ -1,3 +1,9 @@
+# 2026-12-27 — V22 | First response to panic symptoms and grieving a loved one
+
+Base 0e7c3e637009746815e2785d89a16a5b55460597. Add /articles/panic-attack-or-heart-attack/ and /articles/does-crying-hurt-the-deceased/ to the Arabic Umm Abbas collection. The work now has 30 articles and one separate literary guide. The Arabic site has 99 articles plus one guide across the four works. The first page opens with emergency guidance before the fictional example, distinguishes an episode from a disorder and explains when help is needed. The second compares primary narrations on tears and lament with research on grief over time. Both works of short fiction are original to the respective articles. No private manuscript material or personal data is released.
+
+There are 16 and 26 external references respectively. Specialist review is pending. Check the three responsive images per article, both search surfaces, the four incoming links, the chapter navigation and the evidence register. Recheck the older content and the article feeds alongside tools/arabic_publications.py. Confirm live publication after deployment. Search engine inclusion and traffic are measured separately. Revert this entire change together to roll back.
+
 # 2026-12-27 — V21 | Telepathy and supplication during insomnia
 
 Base 20b326d53a95d86c615cf289dc65d6da0929dcb8. The two Arabic studies at /articles/telepathy-real-or-haram/ and /articles/dua-for-insomnia/ bring the Umm Abbas article count to 28, plus the separate reading guide. The Arabic catalogue has 98 entries including that guide. Each study has 20 external references and an illustration in three sizes. The first explains why a coincidence cannot establish someone's intentions. The second distinguishes reports of different strength, a personal prayer and the findings of sleep research. Neither replaces specialist advice. Independent specialist review remains pending.

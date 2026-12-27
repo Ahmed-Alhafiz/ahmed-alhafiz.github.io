@@ -11,6 +11,78 @@
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
     {
+      "slug": "does-crying-hurt-the-deceased",
+      "title": "هل الميت يشعر بمن يبكي عليه؟ وهل البكاء على الميت يعذّبه؟",
+      "summary": "هل البكاء على الميت يعذّبه؟ ما ثبت في سماع الميت، وكيف نفهم روايات عمر وعائشة والفرق بين الدموع والنياحة؟ ولماذا يعود الحزن بعد شهور؟",
+      "type": "دراسة في أحاديث الجنائز ونفسية الفقد",
+      "version": "1.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "editorial_check_complete_external_review_pending",
+      "book": "umm-abbas",
+      "url": "https://ahmedalhafiz.com/articles/does-crying-hurt-the-deceased/",
+      "primary_sources": [
+        "https://sunnah.com/bukhari:1304",
+        "https://sunnah.com/bukhari:1303",
+        "https://binbaz.org.sa/fatwas/11189/%D8%B5%D8%AD%D8%A9-%D8%B3%D9%85%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D9%8A%D8%AA-%D9%84%D8%A7%D9%87%D9%84-%D8%A7%D9%84%D8%AF%D9%86%D9%8A%D8%A7",
+        "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/grief-bereavement-loss/",
+        "https://sunnah.com/bukhari:1290",
+        "https://sunnah.com/bukhari:1292",
+        "https://sunnah.com/bukhari:1286",
+        "https://sunnah.com/muslim:932c",
+        "https://sunnah.com/bukhari:3978",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura6-aya164.html",
+        "https://islamqa.info/ar/answers/69931",
+        "https://ibnbaz.org/fatwas/8760/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D9%86%D9%8A%D8%A7%D8%AD%D8%A9-%D9%88%D8%A7%D9%84%D9%81%D8%B1%D9%82-%D8%A8%D9%8A%D9%86%D9%87%D8%A7-%D9%88%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D8%A1",
+        "https://sunnah.com/bukhari:1294",
+        "https://dorar.net/hadith/sharh/9648",
+        "https://sunnah.com/bukhari:1338",
+        "https://sunnah.com/bukhari:3976",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura12-aya84.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura12-aya86.html",
+        "https://pubmed.ncbi.nlm.nih.gov/17312291/",
+        "https://journals.sagepub.com/doi/full/10.1177/0030222817691870",
+        "https://dictionary.apa.org/stages-of-grief",
+        "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+        "https://sunnah.com/muslim:963a",
+        "https://sunnah.com/bukhari:1388",
+        "https://sunnah.com/muslim:1631",
+        "https://sunnah.com/tirmidhi:998"
+      ]
+    },
+    {
+      "slug": "panic-attack-or-heart-attack",
+      "title": "نوبة الهلع أم أزمة قلبية؟ ماذا تفعل في الدقائق الأولى؟",
+      "summary": "تتشابه أعراض نوبات الهلع وبعض الطوارئ القلبية. متى تتصل بالإسعاف فورًا، وكيف تساعد شخصًا في نوبة مألوفة له، وماذا تفعل إذا بدأت تتجنّب الخروج خوفًا من تكرارها؟",
+      "type": "إسعاف أولي وقراءة نفسية وإيمانية",
+      "version": "1.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "editorial_check_complete_external_review_pending",
+      "book": "umm-abbas",
+      "url": "https://ahmedalhafiz.com/articles/panic-attack-or-heart-attack/",
+      "primary_sources": [
+        "https://www.nhs.uk/symptoms/chest-pain/",
+        "https://www.nhs.uk/symptoms/shortness-of-breath/",
+        "https://www.anzcor.org/assets/generated-anzcor-guideline-pdfs/guideline-9-2-8-first-aid-management-of-rapid-breathing-including-panic-attack-269.pdf?v=1790644546#page=3",
+        "https://www.nhs.uk/conditions/heart-attack/",
+        "https://www.nimh.nih.gov/health/publications/panic-disorder-when-fear-overwhelms",
+        "https://www.nhs.uk/mental-health/conditions/panic-disorder/",
+        "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/",
+        "https://www.sja.org.uk/first-aid-advice/panic-attack/",
+        "https://www.mindwell-leeds.org.uk/myself/exploring-your-mental-health/panic/helping-someone-during-a-panic-attack/how-can-i-help-someone-having-panic-attacks/",
+        "https://sunnah.com/muslim/45/100",
+        "https://pubmed.ncbi.nlm.nih.gov/29558505/",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura20-aya67.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura20-aya68.html",
+        "https://sunnah.com/bukhari:6346",
+        "https://www.nice.org.uk/guidance/cg113/chapter/Recommendations",
+        "https://pubmed.ncbi.nlm.nih.gov/29368665/"
+      ]
+    },
+    {
       "slug": "dua-for-insomnia",
       "title": "دعاء الأرق عند عدم النوم هل صحّ حديث «اللهم غارت النجوم»؟",
       "summary": "دعاء الأرق لمن لم يستطع النوم، وما ثبت من أذكار النوم والاستيقاظ ليلًا. كيف تزيد مراقبة الساعة قلقك، ومتى يحتاج الأرق المتكرّر إلى علاج؟",

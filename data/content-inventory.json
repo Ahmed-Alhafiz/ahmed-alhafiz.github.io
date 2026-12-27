@@ -2175,12 +2175,46 @@
       ],
       "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
       "reason": "A distinct Arabic reader question with sources linked next to the evidence and a separate literary discussion."
+    },
+    {
+      "slug": "panic-attack-or-heart-attack",
+      "url": "https://ahmedalhafiz.com/articles/panic-attack-or-heart-attack/",
+      "class": "supporting_brief",
+      "book_cluster": "umm-abbas",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "التصرّف وقت الأعراض المتشابهة مع الطوارئ القلبية، ومساعدة المرافق، ثم ملاحظة أثر الخوف من تكرار نوبة الهلع على قرارات الحياة اليومية.",
+      "does_not_target": [
+        "تشخيص الصرع",
+        "أسباب الأعراض الجسدية عمومًا",
+        "تبدد الشخصية"
+      ],
+      "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
+      "reason": "A distinct Arabic reader question with sources linked next to the evidence and a separate literary discussion."
+    },
+    {
+      "slug": "does-crying-hurt-the-deceased",
+      "url": "https://ahmedalhafiz.com/articles/does-crying-hurt-the-deceased/",
+      "class": "supporting_brief",
+      "book_cluster": "umm-abbas",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "ما يصحّ في شعور الميت ببكاء أهله، والفرق بين دمع المحبّ والنياحة، وعودة الحزن في ظل العادات التي تتغير بعد غياب الأحبة.",
+      "does_not_target": [
+        "تفسير رؤيا الميت",
+        "التواصل مع الأرواح",
+        "التنمّر الإلكتروني"
+      ],
+      "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
+      "reason": "A distinct Arabic reader question with sources linked next to the evidence and a separate literary discussion."
     }
   ],
   "current_counts": {
     "pillar": 4,
     "pillar_candidate": 0,
-    "supporting_brief": 92,
+    "supporting_brief": 94,
     "literary_guide": 2,
     "hold_for_review": 0
   }
