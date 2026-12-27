@@ -11,6 +11,37 @@
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
     {
+      "slug": "coffee-cup-reading-ruling",
+      "title": "هل قراءة الفنجان حرام ولو للتسلية؟ وكيف تعرف القارئة شيئًا عنك؟",
+      "summary": "ما حكم قراءة الفنجان للتسلية، وكيف تبدو أسرارك معروفة للقارئة؟ دراسة ٢٢ جلسة قهوة وتجربة فورر، ومعنى حديث الأربعين ليلة لمن سأل عرّافًا.",
+      "type": "دراسة في علم النفس وحكم العرافة",
+      "version": "1.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "editorial_check_complete_external_review_pending",
+      "book": "umm-abbas",
+      "url": "https://ahmedalhafiz.com/articles/coffee-cup-reading-ruling/",
+      "primary_sources": [
+        "https://binbaz.org.sa/fatwas/13517/%D8%AD%D9%83%D9%85-%D9%82%D8%B1%D8%A7%D8%A1%D8%A9-%D8%A7%D9%84%D9%81%D9%86%D8%AC%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D9%83%D9%81-%D9%88%D8%A7%D9%84%D9%88%D8%AF%D8%B9",
+        "https://sunnah.com/muslim:2230",
+        "https://quran.com/27/65",
+        "https://quran.com/72/26-27",
+        "https://pubmed.ncbi.nlm.nih.gov/32908146/",
+        "https://criticalthinkingtext.wordpress.com/wp-content/uploads/2015/04/forer_the-fallacy-of-personal-validation_1949.pdf",
+        "https://www.benjamins.com/online/prag/articles/prag.18.3.05mas",
+        "https://open.metu.edu.tr/handle/11511/111090",
+        "https://quran.com/17/36",
+        "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Behavioral_Decision_Theory/Fischhoff_1975_Hindsight_is_not_equal_to_foresight.pdf",
+        "https://sunnah.com/bukhari:5762",
+        "https://www.islamweb.net/ar/library/content/53/6712/%D8%A8%D8%A7%D8%A8-%D8%AA%D8%AD%D8%B1%D9%8A%D9%85-%D8%A7%D9%84%D9%83%D9%87%D8%A7%D9%86%D8%A9-%D9%88%D8%A5%D8%AA%D9%8A%D8%A7%D9%86-%D8%A7%D9%84%D9%83%D9%87%D8%A7%D9%86",
+        "https://quran.com/39/53",
+        "https://binbaz.org.sa/fatwas/24556/%D8%AD%D9%83%D9%85-%D9%85%D9%86-%D8%A7%D8%AA%D9%89-%D8%A7%D9%88-%D8%B3%D8%A7%D9%84-%D9%83%D8%A7%D9%87%D9%86%D8%A7-%D8%A7%D9%88-%D8%B9%D8%B1%D8%A7%D9%81%D8%A7",
+        "https://www.sciencedirect.com/science/article/pii/S2211695826000395",
+        "https://quran.com/49/12"
+      ]
+    },
+    {
       "slug": "smoke-sign-of-the-hour",
       "title": "الدخان من علامات الساعة: هل ظهر أم لم يظهر؟",
       "summary": "هل ظهر الدخان من علامات الساعة؟ تحقيق في آيات سورة الدخان وحديث ابن مسعود والخلاف بين الطبري وابن كثير، وصحة أخبار الأربعين يومًا، والتفسير العلمي للدخان.",

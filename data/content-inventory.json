@@ -2124,12 +2124,29 @@
       "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; specialist_review_pending",
       "german_url": "https://ahmedalhafiz.com/de/articles/religious-ocd-scrupulosity/",
       "german_title": "Religiöse Zwangsstörung: Wenn Gebet und Waschung zum Zwang werden"
+    },
+    {
+      "slug": "coffee-cup-reading-ruling",
+      "url": "https://ahmedalhafiz.com/articles/coffee-cup-reading-ruling/",
+      "class": "supporting_brief",
+      "book_cluster": "umm-abbas",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "حكم قراءة الفنجان للتسلية، وتفسير شعور السائل بأن القارئة تعرف تفاصيله، ومعنى حديث الأربعين ليلة",
+      "does_not_target": [
+        "التخلص من الطلاسم",
+        "حكم سحر المحبة",
+        "تشخيص الإصابة بالسحر"
+      ],
+      "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
+      "reason": "A distinct Arabic reader question with sources linked next to the evidence and a separate literary discussion."
     }
   ],
   "current_counts": {
     "pillar": 4,
     "pillar_candidate": 0,
-    "supporting_brief": 89,
+    "supporting_brief": 90,
     "literary_guide": 2,
     "hold_for_review": 0
   }
