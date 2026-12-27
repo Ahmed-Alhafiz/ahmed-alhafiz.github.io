@@ -2,6 +2,20 @@
 
 Explicit author approval covers the Arabic V2 article about smoke as a sign of the Hour. The HTML source was re-rendered and all ten PDF pages' extracted text matched the approved PDF. The web edition preserves the complete approved reading body, 20 reference groups and 70 search rows; excludes the private editorial appendix. No new translations or manuscript excerpts. An existing night-sky artwork is reused as an interpretive illustration. Earlier release guards remain active. Require all six PR gates and live Pages verification. No ranking or index-coverage claim. Roll back via one reviewed revert.
 
+Reconciled with the concurrent V18 release e08f163, preserving its English shortcuts, study PDFs, mobile improvements and verification changes. Full fresh CI required.
+
+# 2026-12-27 — V18 | Public study editions, mobile loading and English article navigation
+
+Base 77bd54813a479b4d884336e697be9f4e6e9096bc. Keep the seven Arabic additions following V17. No article added or removed here. The 314 canonical pages keep their URLs. The four localized homepages now choose the current question before loading its image. Questions linked to paintings 2, 5, 8 and 11 can also use an 800 px rendition. With scripting off, the first question, link and illustration remain available.
+
+The English articles about memory gaps and river civilizations have revised search titles, descriptions, openings and three direct section links each. Only their revision dates changed. The English feeds, sharing metadata, structured data and internal search agree. The original article dates and bodies after the introductions are preserved.
+
+The two Arabic study downloads on bayah and Ayn Jalut keep their previous URLs. Seven passages quoted from the books were removed. The public editions identify the source digest and retain the original author and creation date. The source files and their original credentials remain in history. Credentials for the source have not been attributed to the revised copies. Original and current PDF hashes are pinned separately. Other protected downloads still require byte equality.
+
+Local checks included 18 audit and behavior scripts, approved article and feed comparisons, negative PDF tests, layout comparison of all 38 pages, 194 link destinations and 64 outline entries. Chromium and WebKit simulations covered all languages, 32 initial selections with a fixed date, eight script-disabled openings and 48 section jumps. No changes to analytics consent or ad delivery. These are pre-release checks. They do not predict indexing, ad approval or field performance.
+
+Roll back with a reviewed revert of this release, preserving later changes. A full revert would restore the withdrawn quotations. Keep the two revised downloads and their checks in place if only presentation needs to roll back.
+
 # 2026-12-26 — Juhayman approved article 22 candidate
 
 Explicit author approval covers the Arabic V2 article on the sun rising from the west and closing of repentance. Exact approved text, 15 reference groups and 65 search rows are protected by a new finite verifier; previous article approvals remain unchanged. The private keyword appendix and manuscript excerpts are excluded. Existing solar artwork is reused as an interpretive illustration. Catalogue, search, book links, feeds, registry, author manifest, sitemap and counts are synchronized. Require all six PR gates and live Pages verification. No ranking or index-coverage claim. Roll back via one reviewed revert.

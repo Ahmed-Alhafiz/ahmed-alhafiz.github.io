@@ -1,11 +1,11 @@
-"""Reproduce the finite V15 reader edits from the pinned original edition."""
+"""Reproduce the finite reader edits through V18 from the pinned original edition."""
 from pathlib import Path
 import json
 
 SNIPPETS = json.loads(Path(__file__).with_name('reader-snippets.json').read_text(encoding='utf-8'))
-assert len(SNIPPETS) == 22
-assert sum('title' in spec for spec in SNIPPETS.values()) == 18
-assert sum('description' in spec for spec in SNIPPETS.values()) == 5
+assert len(SNIPPETS) == 24
+assert sum('title' in spec for spec in SNIPPETS.values()) == 20
+assert sum('description' in spec for spec in SNIPPETS.values()) == 7
 COMPANION_PAGE = 'articles/wala-bara-in-islam/index.html'
 PREVIOUS_READING = '/articles/difference-between-ruya-and-dreams/'
 CURRENT_READING = '/articles/how-certainty-becomes-violence/'
@@ -22,6 +22,18 @@ RECORDS = {
 }
 
 
+ENGLISH_LEADS = {
+    "en/articles/memory-gaps-unremembered-actions/index.html": [
+        "When the trace of an action remains but the memory is missing: a medical and religious reading of Maryam’s scenes and the Dark Margin, separating a clue from its cause.",
+        "A memory gap is a stretch of time or part of an event you cannot recall. In the novel Umm Abbas, Maryam finds messages sent from her account. What can the messages tell her, and what would she need a witness to confirm?"
+    ],
+    "en/articles/river-civilizations-water-state/index.html": [
+        "A river supplies water, sediment and transport. Cities and states require a society to organize work, records, maintenance and fair access amid flood and drought.",
+        "A river could irrigate a field and carry its grain to market. It could also wash away the harvest. How did communities along the Nile, the Tigris and the Euphrates manage that risk? And why did some Indus cities grow beside old river channels?"
+    ]
+}
+
+
 def expected_page(rel, original):
     """Only alter exact original snippets. Never derive expectations from candidate HTML."""
     for field, (before, after) in SNIPPETS.get(rel, {}).items():
@@ -35,6 +47,22 @@ def expected_page(rel, original):
             meta, = original.select('meta[name=description]')
             assert meta['content'] == before, rel
             meta['content'] = after
+    if rel in ENGLISH_LEADS:
+        before, after = ENGLISH_LEADS[rel]
+        deck, = original.select('p.article-deck')
+        assert deck.string == before
+        deck.string = after
+        old, revised = SNIPPETS[rel]['description']
+        matches = 0
+        for tag in original.select('script[type="application/ld+json"]'):
+            obj = json.loads(tag.string)
+            for record in obj.get('@graph', [obj]):
+                if record.get('@type') == 'Article':
+                    assert record['description'] == old
+                    record['description'] = revised
+                    matches += 1
+            tag.string = type(tag.string)(json.dumps(obj, ensure_ascii=False))
+        assert matches == 1
     if rel == 'guides/arabic-psychological-horror/index.html':
         # The Arabic guide predates publication. Retain the original review dates.
         ending = 'والديني من دون أن تكون هذه الصفحة مراجعة للعمل أو ادعاءً بانتشاره قبل صدوره.'
@@ -74,6 +102,10 @@ def expected_publication(rel, raw):
 
 
 JUMPS = {
+    'en/articles/memory-gaps-unremembered-actions/index.html': (
+        ('#section-6', 'When to get urgent help'), ('#section-2', 'What a memory gap means'), ('#section-3', 'Possible causes')),
+    'en/articles/river-civilizations-water-state/index.html': (
+        ('#mesopotamia', 'Mesopotamian canals'), ('#indus', 'The Indus exception'), ('#egypt', 'The Nile flood')),
     'articles/magic-with-personal-photo/index.html': (
         ('#section-1', 'صورة على الهاتف'), ('#section-5', 'هل الأعراض دليل؟'),
         ('#section-6', 'وصلني تهديد')),
@@ -98,7 +130,16 @@ def verify_shortcuts(rel, candidate):
         assert not menus, (rel, 'unreviewed shortcut navigation')
         return
     menu, = menus
-    assert menu.name == 'nav' and menu.get('aria-label') == 'انتقل إلى سؤالك'
+    if rel in ENGLISH_LEADS:
+        _, lead = ENGLISH_LEADS[rel]
+        assert candidate.select_one('p.article-deck').get_text() == lead
+        path = '/' + rel.removesuffix('index.html')
+        search = json.loads(Path(__file__).resolve().parents[1].joinpath('search-en.json').read_text(encoding='utf-8'))
+        assert [row for row in search[path] if row[0] == 'line-v13-1'] == [['line-v13-1', lead]]
+        assert candidate.select_one('meta[property="og:title"]')['content'] == candidate.title.string
+        assert candidate.select_one('meta[property="og:description"]')['content'] == SNIPPETS[rel]['description'][1]
+    label = 'Jump to a section' if rel in ENGLISH_LEADS else 'انتقل إلى سؤالك'
+    assert menu.name == 'nav' and menu.get('aria-label') == label
     assert menu.find_previous_sibling().get('id') == 'answer'
     assert not menu.select('[hidden],[data-locus],[data-unit],[data-support-unit],[data-supplement]')
     links = menu.find_all(True)
@@ -111,15 +152,36 @@ def verify_shortcuts(rel, candidate):
 
 
 # Each new web text is pinned in full in addition to the pre-existing outline test.
-# Values are SHA-256 of parsed .prose, original PDF, then the displayed reading time.
+# Values are SHA-256 of parsed .prose, the public PDF edition, then reading time.
 STUDIES = {
     'articles/bayah-in-islam/index.html': (
         'adbd863f027aa2b6175ef03d831742099064edc22cb298339cc1a34782c345a3',
-        '708016d60feb76b0861a69b3eeb70503f1c565ca712c2da29a2846ec5108c167', 28),
+        '256147a174f28bb17a9d0f61a4ef18f84c88b8579d5ff2b48b7ca3a080c5a85e', 28),
     'articles/battle-of-ayn-jalut/index.html': (
         '6a673786fe07cf791b01d594a765b2f21dc62e907c4389bef89224f534da6912',
-        '116ed51938e232afe315cf78b92f8715a2e47d93eb049ff3825a776ba7d1c29d', 37),
+        '0f232370254f8dccb12655d369e129879590eca9806ead9c778877fa4fb76fdf', 37),
 }
+
+
+# Keep the immutable editions pinned alongside the approved derivatives.
+ORIGINAL_STUDY_PDFS = {
+    'articles/bayah-in-islam/article.pdf':
+        '708016d60feb76b0861a69b3eeb70503f1c565ca712c2da29a2846ec5108c167',
+    'articles/battle-of-ayn-jalut/article.pdf':
+        '116ed51938e232afe315cf78b92f8715a2e47d93eb049ff3825a776ba7d1c29d',
+}
+
+
+def verify_publication(rel, original, candidate):
+    """Only these two PDF editions may differ, and both endpoints are pinned."""
+    from hashlib import sha256
+    name = str(rel)
+    if name in ORIGINAL_STUDY_PDFS:
+        assert sha256(original).hexdigest() == ORIGINAL_STUDY_PDFS[name], name
+        key = str(rel.with_name('index.html'))
+        assert sha256(candidate).hexdigest() == STUDIES[key][1], name
+    else:
+        assert candidate == original, (name, 'protected publication record changed')
 
 
 def check_study(rel, candidate, root):

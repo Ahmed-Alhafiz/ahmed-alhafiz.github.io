@@ -24,7 +24,7 @@ from author_surface_integrity import approved_contact_change
 from reviewed_source_integrity import normalized, verify as verify_sources
 from manuscript_withdrawal_integrity import historical_page, verify_search_derivatives
 from edition_dates import expected_articles, expected_record, review_event
-from reader_editions import check_study, original_outline
+from reader_editions import check_study, original_outline, verify_publication
 from reader_editions import expected_page, expected_publication, verify_shortcuts
 from juhayman_release_integrity import expected_additions, verify as verify_juhayman_release
 from kitab_release_integrity import expected_kitab_additions, verify as verify_kitab_release
@@ -227,7 +227,8 @@ def verify(base, candidate=ROOT):
     for p in protected:
         rel=p.relative_to(base)
         expected = expected_23(rel, expected_22(rel, expected_kitab_additions(rel, expected_additions(rel, expected_publication(rel, expected_record(rel, p.read_bytes()))))))
-        assert (candidate/rel).is_file() and expected == (candidate/rel).read_bytes(), (str(rel),'protected publication record changed')
+        assert (candidate/rel).is_file(), str(rel)
+        verify_publication(rel, expected, (candidate/rel).read_bytes())
     paths=sorted(str(p.relative_to(base)) for p in base.rglob('*.html') if p.name not in {'404.html','google904951439b331720.html'})
     count=0
     for rel in paths:

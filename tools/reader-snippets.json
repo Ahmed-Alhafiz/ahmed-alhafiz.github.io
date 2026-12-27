@@ -105,6 +105,12 @@
       "Wie entsteht Eisen in Sternen? Und was hat Feuer damit zu tun?"
     ]
   },
+  "de/articles/umm-abbas-family-fear/index.html": {
+    "description": [
+      "Eine Lektüre von Ahmed Alhafiz’ geplantem Roman Umm Abbas: familiäre Angst, Maryams Stimme und der unterschiedliche Umgang von Arzt und religiösen Helfern.",
+      "Eine Lektüre von Ahmed Alhafiz’ Roman Umm Abbas: familiäre Angst, Maryams Stimme und der unterschiedliche Umgang von Arzt und religiösen Helfern."
+    ]
+  },
   "de/articles/universe-expansion-wa-inna-lamusiun/index.html": {
     "title": [
       "Woher wissen wir, dass sich das Universum ausdehnt? Rotverschiebung und Koran 51:47",
@@ -129,10 +135,24 @@
       "Was hat die Schrift am menschlichen Gedächtnis verändert? Tontafeln, der Papyrus Rhind und Bagdads Bibliotheken zeigen, was Aufzeichnungen auslassen."
     ]
   },
-  "de/articles/umm-abbas-family-fear/index.html": {
+  "en/articles/memory-gaps-unremembered-actions/index.html": {
+    "title": [
+      "Why Do I Do Things I Don’t Remember? Memory Gaps Explained",
+      "What Is a Memory Gap? Why You May Forget Things You Did"
+    ],
     "description": [
-      "Eine Lektüre von Ahmed Alhafiz’ geplantem Roman Umm Abbas: familiäre Angst, Maryams Stimme und der unterschiedliche Umgang von Arzt und religiösen Helfern.",
-      "Eine Lektüre von Ahmed Alhafiz’ Roman Umm Abbas: familiäre Angst, Maryams Stimme und der unterschiedliche Umgang von Arzt und religiösen Helfern."
+      "Why do I do things I don’t remember? Learn causes of memory gaps and missing time, including sleep, dissociation, focal seizures, and when to seek help.",
+      "A memory gap is a period or event you cannot recall. Explore the role of sleep and memory, what a witness can tell you and when to seek urgent help."
+    ]
+  },
+  "en/articles/river-civilizations-water-state/index.html": {
+    "title": [
+      "Why Did Ancient Civilizations Grow Around Rivers? | Ahmed Alhafiz",
+      "Why Did Early Civilizations Begin Near Rivers?"
+    ],
+    "description": [
+      "Why did ancient civilizations grow around rivers? Compare Mesopotamia, the Indus and Egypt to see how water, farming and institutions shaped cities and states.",
+      "Rivers supplied water, fertile soil and transport. Compare Egypt, Mesopotamia and the Indus Valley to see why some cities grew beside abandoned channels."
     ]
   }
 }
