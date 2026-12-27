@@ -1307,8 +1307,8 @@
         "عرض نموذج كمومي بوصفه حقيقة مثبتة",
         "استخدام الكتاب بوصفه دليلًا"
       ],
-      "next_action": "measure_query_fit_after_translation_publication_and_seek_independent_review",
-      "reason": "Arabic source article plus a faithful English edition preserving the same sections, claims, source set, scientific and theological boundaries, and stated limits; search optimization is confined to natural English title and metadata phrasing.",
+      "next_action": "measure_arabic_query_fit_and_review_language_editions_separately",
+      "reason": "Arabic edition 2.0 expands the scientific and theological evidence. Other languages retain the first edition until separate review.",
       "indonesian_url": "https://ahmedalhafiz.com/id/articles/sebelum-big-bang/",
       "indonesian_title": "Apa yang Ada Sebelum Big Bang? Batas Pengetahuan Sains",
       "indonesian_translation_review": "complete_internal_semantic_and_editorial_review; independent_specialist_review_not_performed",
