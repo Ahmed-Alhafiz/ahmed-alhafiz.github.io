@@ -1,0 +1,24 @@
+/* Match the article language while retaining a generous touch target. */
+html[lang=en] .reader .answer-paths {
+  font: 600 15px/1.45 Sans, sans-serif;
+  gap: 0 1.2rem;
+  margin-block: 1.25rem 1.65rem;
+}
+html[lang=en] .reader .answer-paths a[href^="#"] {
+  display: inline-flex;
+  align-items: center;
+  min-height: 46px;
+  max-width: 100%;
+  gap: .6em;
+  color: var(--gold);
+  text-decoration: none;
+  padding: 5px 0;
+}
+html[lang=en] .reader .answer-paths a[href]:is(:focus-visible,:hover) {
+  color: var(--paper);
+  text-decoration: underline;
+}
+@media (min-width: 521px) and (max-width: 789px) {
+  html[lang=en] .reader .answer-paths { display: grid; grid-template-columns: 1fr; }
+  html[lang=en] .reader .answer-paths a+a { border-block-start: 1px solid var(--line); }
+}

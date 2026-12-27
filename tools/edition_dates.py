@@ -29,6 +29,11 @@ REVISIONS.update({
 })
 assert len(REVISIONS) == 59
 REVISIONS[ORIGIN + "guides/arabic-psychological-horror/"] = "2026-12-26T13:57:00Z"
+REVISIONS.update({
+    ORIGIN + "en/articles/memory-gaps-unremembered-actions/": "2026-12-27T00:01:00Z",
+    ORIGIN + "en/articles/river-civilizations-water-state/": "2026-12-27T00:01:00Z",
+})
+assert len(REVISIONS) == 62
 FEEDS = {
     Path(prefix + "articles/feed." + suffix)
     for prefix in ("", "de/", "en/", "id/") for suffix in ("xml", "json")

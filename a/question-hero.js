@@ -18,12 +18,20 @@
   const question=root.querySelector('[data-hero-question]');
   const link=root.querySelector('[data-hero-link]');
   const cta=root.querySelector('[data-hero-cta]');
-  const image=root.querySelector('.painting img');
+  // Keep the first question's illustration in noscript. Pick the actual
+  // question before inserting an image so mobile clients fetch just one.
+  const painting=root.querySelector('.painting');
+  const image=document.createElement('img');
+  image.width=600;
+  image.height=480;
+  image.setAttribute('fetchpriority','high');
+  image.sizes='(max-width:799px) 100vw, 630px';
+  const medium=new Set([2,5,8,11]);
   const controls=root.querySelector('[data-hero-controls]');
   const counter=root.querySelector('[data-hero-count]');
   const previous=root.querySelector('[data-hero-prev]');
   const next=root.querySelector('[data-hero-next]');
-  if(!category||!question||!link||!cta||!image||!controls||!counter||!previous||!next)return;
+  if(!category||!question||!link||!cta||!painting||!controls||!counter||!previous||!next)return;
 
   const key='ahmedalhafiz.questionHero.v1';
   const day=Math.floor(Date.now()/86400000);
@@ -73,7 +81,8 @@
     image.alt=model.artAlts[q.art];
     const src='/a/'+q.art+'-s.webp';
     if(image.getAttribute('src')!==src){
-      image.srcset=src+' 600w, /a/'+q.art+'.webp 960w';
+      const middle=medium.has(q.art)?', /a/'+q.art+'-hero.webp 800w':'';
+      image.srcset=src+' 600w'+middle+', /a/'+q.art+'.webp 960w';
       image.src=src;
     }
     counter.textContent=fmt.format(current+1)+' / '+fmt.format(questions.length);
@@ -111,4 +120,5 @@
   document.addEventListener('visibilitychange',impression);
   controls.hidden=false;
   paint(current);
+  painting.appendChild(image);
 })();
