@@ -24,6 +24,7 @@ from author_surface_integrity import approved_contact_change
 from reviewed_source_integrity import normalized, verify as verify_sources
 from manuscript_withdrawal_integrity import historical_page, verify_search_derivatives
 from edition_dates import expected_articles, expected_record, review_event
+from arabic_publications import READINGS, feed_bytes, verify_readings
 from arabic_reader19 import verify_19, expected_19
 from reader_editions import check_study, original_outline, verify_publication
 from reader_editions import expected_page, expected_publication, verify_shortcuts
@@ -187,9 +188,9 @@ def compare(base, candidate, rel):
     assert not (new_units.keys()-old_units.keys()), (rel,'unexpected new translation units')
     for key, before in old_units.items():
         after = new_units.get(key)
-        # Two approved new articles change only the catalogue count label.
+        # Only the catalogue counter changes as checked Arabic publications are added.
         catalogue_count = (rel == 'articles/index.html' and key == ('data-unit', 'مقالًا')
-                           and before == '87 / 87 مقالًا' and after == '95 / 95 مقالًا')
+                           and before == '87 / 87 مقالًا' and after == f'{95+len(READINGS)} / {95+len(READINGS)} مقالًا')
         assert before == after or catalogue_count or approved_contact_change(rel,key,before,after) or allowed_id_synopsis(rel,key,before,after), (rel,'approved translation unit drift',key)
     if not READING.fullmatch(rel):
         return False
@@ -230,7 +231,7 @@ def verify(base, candidate=ROOT):
         rel=p.relative_to(base)
         expected = expected_23(rel, expected_22(rel, expected_kitab_additions(rel, expected_additions(rel, expected_publication(rel, expected_record(rel, p.read_bytes()))))))
         assert (candidate/rel).is_file(), str(rel)
-        verify_publication(rel, expected_19(rel, expected), (candidate/rel).read_bytes())
+        verify_publication(rel, feed_bytes(rel, expected_19(rel, expected)), (candidate/rel).read_bytes())
     paths=sorted(str(p.relative_to(base)) for p in base.rglob('*.html') if p.name not in {'404.html','google904951439b331720.html'})
     count=0
     for rel in paths:
@@ -249,6 +250,7 @@ def verify(base, candidate=ROOT):
     verify_kitab_release(candidate)
     verify_22(candidate)
     verify_23(candidate)
+    verify_readings(candidate)
     review_event(candidate)
     print(f'Reviewed content integrity passed: {count} ordered complete reading bodies; {len(paths)} approved page/unit surfaces; source targets, metadata, tables, quotations, links and images preserved.')
 

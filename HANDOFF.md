@@ -1,3 +1,11 @@
+# 2026-12-27 — V20 | Arabic study on coffee-cup reading
+
+Base 86bb365bfa94a6f53033d4c077a1a04b0530e175. Add /articles/coffee-cup-reading-ruling/ to Umm Abbas. The Arabic site now lists 96 entries, including the separate guide to psychological horror. Umm Abbas has 26 articles plus that guide. This article distinguishes resemblance, conversation and a claim about the unseen. It includes a fictional family scenario, a discussion of the experiments and the limits of the observations, 16 external references and a reading of the first chapter. Independent specialist review remains pending. All three responsive images derive from an original cup illustration. No manuscript pages or private briefs are distributed.
+
+Add links from the articles on love magic and exploitation, the book and its chapter, Arabic search, feeds, author graph, sitemap, public review notes and evidence register. Preserve the earlier article text and anchors. Validate the new study, evidence list, assets, contents, search rows and incoming links via tools/arabic_publications.py and its edition manifest. Review future additions independently and include each in the protected register. Historical checks still apply to the existing pages.
+
+Check both Arabic search surfaces, the chapter list, jump menu, sources and mobile layout before release. Confirm the final URL, version and links on production. Measure search inclusion and outcomes separately. Revert this entire change together to roll back the added page, its links and generated indexes.
+
 # 2026-12-27 — V19 | Arabic article revision and reading links
 
 Production base 2f5d55b2f0466aed5ca375b74c03a3052c29a9ce. Replace the Arabic before-big-bang study in place, keeping its first publication date, 80 existing fragment IDs, all original reference destinations, table, book note, questions and related links. The new edition connects the account of Imran ibn Husayn with the scope of early-universe observations and physical models. External specialist review is still pending. The other language editions retain the previous text. Update the Arabic search derivative, article catalogue, register and feeds. No new URL or translated content.
