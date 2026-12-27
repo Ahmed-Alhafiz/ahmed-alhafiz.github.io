@@ -16,12 +16,19 @@ class El{
  getBoundingClientRect(){return this.rect}
 }
 function boot(lang,{host='ahmedalhafiz.com',consent=null,state=null,blocked=false,day=launch}={}){
- const selectors=['[data-hero-category]','[data-hero-question]','[data-hero-link]','[data-hero-cta]','.painting img','[data-hero-controls]','[data-hero-count]','[data-hero-prev]','[data-hero-next]'];
+ const selectors=['[data-hero-category]','[data-hero-question]','[data-hero-link]','[data-hero-cta]','.painting','[data-hero-controls]','[data-hero-count]','[data-hero-prev]','[data-hero-next]'];
  const nodes=Object.fromEntries(selectors.map(s=>[s,new El()]));
  const link=nodes['[data-hero-link]'],doc=new El(),events=[],raf=[],winEvents={};
  let saved=state,observer;
  class Clock extends Date{static now(){return day}}
  class IO{constructor(cb){observer=cb}observe(){}}
+ doc.createElement=tag=>{assert.equal(tag,'img');return new El()};
+ nodes['.painting'].appendChild=image=>{
+  assert.equal(image.attrs.fetchpriority,'high');
+  assert.match(image.src,/^\/a\/\d+-s\.webp$/);
+  assert(!nodes['.painting img']);
+  nodes['.painting img']=image;
+ };
  doc.documentElement={lang};doc.visibilityState='visible';
  doc.querySelector=s=>s==='[data-question-hero]'?{querySelector:k=>nodes[k]}:null;
  doc.getElementById=id=>id==='question-hero-data'?{textContent:JSON.stringify(models[lang])}:null;
@@ -40,7 +47,11 @@ function boot(lang,{host='ahmedalhafiz.com',consent=null,state=null,blocked=fals
   assert.equal(nodes['[data-hero-question]'].textContent,q.question);
   assert.equal(nodes['[data-hero-category]'].textContent,q.category);
   assert.equal(nodes['[data-hero-cta]'].textContent,q.cta);
-  assert.equal(nodes['.painting img'].alt,models[lang].artAlts[q.art]);
+  const picture=nodes['.painting img'];
+  assert.equal(picture.alt,models[lang].artAlts[q.art]);
+  assert.equal(picture.src,'/a/'+q.art+'-s.webp');
+  const medium=[2,5,8,11].includes(q.art)?', /a/'+q.art+'-hero.webp 800w':'';
+  assert.equal(picture.srcset,picture.src+' 600w'+medium+', /a/'+q.art+'.webp 960w');
   assert.equal(nodes['[data-hero-controls]'].hidden,false);
  };
  return {nodes,link,events,doc,flush,observe,assertQuestion,state:()=>saved,

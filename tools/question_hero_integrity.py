@@ -8,6 +8,10 @@ from bs4 import BeautifulSoup
 ROOT=Path(__file__).resolve().parents[1]
 ORIGIN='https://ahmedalhafiz.com'
 ART={
+ 'a/2-hero.webp':'19664d58f647fe50f5bc579e013db1373f32681e',
+ 'a/5-hero.webp':'0e11449b60e386c33ab09821cad216d96ecec671',
+ 'a/8-hero.webp':'d255edce4f31d3355afeedc66cd49dcf7bbb300c',
+ 'a/11-hero.webp':'23e1ab48f490cb7f1b0548ff4831c524f3819a48',
  'a/105.webp':'bd30ff484af7147e8aa85069e4559ef73e86ffad',
  'a/105-s.webp':'3bbb80f84dd0e5c2a2d04adaf2ccc2ce0e1bcd22',
  'a/108.webp':'c12756f5ac1c92cc6f352cd721108467dff2ae3a',
@@ -52,6 +56,8 @@ def verify():
         p=ROOT/path
         assert p.is_file() and blob(p)==sha,(path,'approved original art changed')
     assert all((ROOT/f'a/{n}-s.webp').stat().st_size<90000 for n in (2, 5, 8, 11, 105, 108, 109, 110, 111, 112, 113, 115, 116, 117, 201, 203, 204))
+    for n in (2, 5, 8, 11):
+        assert (ROOT/f'a/{n}-hero.webp').stat().st_size < (ROOT/f'a/{n}.webp').stat().st_size
     checked=0
     for lang in ('ar','en','de','id'):
         prefix='' if lang=='ar' else '/'+lang
@@ -64,7 +70,7 @@ def verify():
         hero=soup.select_one('.opening[data-question-hero]')
         assert hero['aria-label'] and len(hero.select('img'))==1
         assert len(hero.select('a[href]'))==1,(lang,'one clear primary action')
-        assert len(soup.select('script[src="/a/question-hero.js?v=17.0"][defer]'))==1
+        assert len(soup.select('script[src="/a/question-hero.js?v=18.0"][defer]'))==1
         assert len(soup.select('link[href="/a/question-hero.css?v=17.0"]'))==1
         assert not hero.select('blockquote,[data-open=passage],dialog')
         model=json.loads(hero.select_one('#question-hero-data').get_text())
@@ -88,7 +94,7 @@ def verify():
         q=qs[0];link=hero.select_one('[data-hero-link]')
         assert link['href']==q['href'] and link['data-question-id']==q['id'] and hero.select_one('[data-hero-cta]').get_text()==q['cta']
         assert hero.select_one('[data-hero-question]').get_text()==q['question'] and hero.select_one('[data-hero-category]').get_text()==q['category']
-        img=hero.select_one('img')
+        img,=hero.select('.painting > noscript > img')
         assert img['src']==f"/a/{q['art']}-s.webp" and img['alt']==model['artAlts'][str(q['art'])] and img['fetchpriority']=='high' and img.get('loading')!='lazy'
         assert img['srcset']==f"/a/{q['art']}-s.webp 600w, /a/{q['art']}.webp 960w"
         assert hero.select_one('[data-hero-controls]').has_attr('hidden') and len(hero.select('button[aria-label]'))==2
