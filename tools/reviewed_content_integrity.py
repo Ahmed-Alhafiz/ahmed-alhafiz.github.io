@@ -24,6 +24,7 @@ from author_surface_integrity import approved_contact_change
 from reviewed_source_integrity import normalized, verify as verify_sources
 from manuscript_withdrawal_integrity import historical_page, verify_search_derivatives
 from edition_dates import expected_articles, expected_record, review_event
+from arabic_reader19 import verify_19, expected_19
 from reader_editions import check_study, original_outline, verify_publication
 from reader_editions import expected_page, expected_publication, verify_shortcuts
 from juhayman_release_integrity import expected_additions, verify as verify_juhayman_release
@@ -178,6 +179,7 @@ def units(soup):
 def compare(base, candidate, rel):
     a = expected_page(rel, historical_page(base, rel))
     b = annotations(parse(candidate / rel))
+    verify_19(rel, a, b, candidate)
     verify_shortcuts(rel, b)
     check_study(rel, b, candidate)
     assert a.html.get('lang') == b.html.get('lang') and a.html.get('dir') == b.html.get('dir'), (rel,'locale/direction')
@@ -228,7 +230,7 @@ def verify(base, candidate=ROOT):
         rel=p.relative_to(base)
         expected = expected_23(rel, expected_22(rel, expected_kitab_additions(rel, expected_additions(rel, expected_publication(rel, expected_record(rel, p.read_bytes()))))))
         assert (candidate/rel).is_file(), str(rel)
-        verify_publication(rel, expected, (candidate/rel).read_bytes())
+        verify_publication(rel, expected_19(rel, expected), (candidate/rel).read_bytes())
     paths=sorted(str(p.relative_to(base)) for p in base.rglob('*.html') if p.name not in {'404.html','google904951439b331720.html'})
     count=0
     for rel in paths:

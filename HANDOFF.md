@@ -1,3 +1,11 @@
+# 2026-12-27 — V19 | Arabic article revision and reading links
+
+Production base 2f5d55b2f0466aed5ca375b74c03a3052c29a9ce. Replace the Arabic before-big-bang study in place, keeping its first publication date, 80 existing fragment IDs, all original reference destinations, table, book note, questions and related links. The new edition connects the account of Imran ibn Husayn with the scope of early-universe observations and physical models. External specialist review is still pending. The other language editions retain the previous text. Update the Arabic search derivative, article catalogue, register and feeds. No new URL or translated content.
+
+Test titles and descriptions on sleep paralysis, the age of the universe, Baghdad in 1258 and the major signs. Add three question shortcuts on each of four articles. Add paths to Qutuz from Ayn Jalut and Baybars and to the smoke article from the signs discussion. The source edition and Arabic search derivative are pinned alongside the unchanged historical controls. Only the revised study changes its sitemap date. The new navigation does not change substantive publication dates on the other studies.
+
+Pre-integration checks passed on 315 public pages, the 16 affected historical surfaces and feed files, and both Chromium and WebKit at 320, 360, 390, 430, 768 and 1366 px. Local checks exercised 144 same-page jumps, 12 contents menus and 36 article transitions. Retain the production workflow gates and verify the actual served HTML before claiming publication. Search engine inclusion and outcomes must be measured independently after recrawling. Roll back by reverting this release as a unit, including its registry, guards, feeds, search and reader files.
+
 # 2026-12-27 — V18.1 | Responsive images for all 17 question paintings
 
 Base 553be9e6ad3c82819b5e4270eb890f666ca582a6. Retain the intervening Arabic article and its visual checks. The public mobile measurement after V18 showed a 960 px image on a screen needing about 721 px. The remaining 13 approved paintings now have 800 px WebP versions rendered from the same source artwork. Every question keeps its 600 and 960 px choices. The first question shares the same sizes and candidates when scripting is disabled. Prioritize the existing deferred question script without changing execution order.

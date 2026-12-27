@@ -102,6 +102,10 @@ def expected_publication(rel, raw):
 
 
 JUMPS = {
+    'articles/sleep-paralysis-jathoom/index.html': (('#presence', 'الإحساس بوجود شخص'), ('#during', 'وقت الجاثوم'), ('#doctor', 'متى أراجع الطبيب؟')),
+    'articles/age-of-universe-13-8-billion-years/index.html': (('#rough', 'طريقة الحساب'), ('#cmb', 'أقدم ضوء'), ('#checks', 'أعمار النجوم')),
+    'articles/before-big-bang-science-limits/index.html': (('#layers', 'ما الذي نعرفه؟'), ('#models', 'هل سبقنا كون؟'), ('#first-order', 'حديث بدء الخلق')),
+    'articles/major-signs-of-the-hour-in-order/index.html': (('#section-2', 'العلامات العشر'), ('#section-3', 'الترتيب الثابت'), ('#section-6', 'هل ظهر الدخان؟')),
     'en/articles/memory-gaps-unremembered-actions/index.html': (
         ('#section-6', 'When to get urgent help'), ('#section-2', 'What a memory gap means'), ('#section-3', 'Possible causes')),
     'en/articles/river-civilizations-water-state/index.html': (

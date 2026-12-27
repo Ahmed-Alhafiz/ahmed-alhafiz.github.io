@@ -1,0 +1,12 @@
+/* Logical fragment IDs and the numbered Arabic headings share one tap target size. */
+html[lang=ar] .reader .answer-paths a[href^="#"]{
+ display:inline-flex;align-items:center;min-height:46px;max-width:100%;
+ gap:.55em;color:var(--gold);text-decoration:none;padding:4px 0
+}
+html[lang=ar] .reader .answer-paths a[href]:is(:focus-visible,:hover){
+ color:var(--paper);text-decoration:underline;text-underline-offset:.25em
+}
+@media(min-width:521px) and (max-width:680px){
+ html[lang=ar] .reader .answer-paths{display:grid;grid-template-columns:1fr;gap:0}
+ html[lang=ar] .reader .answer-paths a+a{border-block-start:1px solid var(--line)}
+}
