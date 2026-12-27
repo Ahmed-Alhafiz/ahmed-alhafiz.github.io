@@ -1,3 +1,11 @@
+# 2026-12-27 — V21 | Telepathy and supplication during insomnia
+
+Base 20b326d53a95d86c615cf289dc65d6da0929dcb8. The two Arabic studies at /articles/telepathy-real-or-haram/ and /articles/dua-for-insomnia/ bring the Umm Abbas article count to 28, plus the separate reading guide. The Arabic catalogue has 98 entries including that guide. Each study has 20 external references and an illustration in three sizes. The first explains why a coincidence cannot establish someone's intentions. The second distinguishes reports of different strength, a personal prayer and the findings of sleep research. Neither replaces specialist advice. Independent specialist review remains pending.
+
+Update the reading lists, search, book, four contextual links, feeds, author graph, sitemap, public review notes and evidence register. Preserve the earlier article bodies and anchors. Validate content, assets, search, related links and historical surfaces with the site checks and tools/arabic_publications.py. No private research files or manuscript pages are distributed.
+
+Confirm both live paths after deployment and measure search inclusion and outcomes separately. Revert the complete release together to undo the new pages, their links and the related index updates.
+
 # 2026-12-27 — V20 | Arabic study on coffee-cup reading
 
 Base 86bb365bfa94a6f53033d4c077a1a04b0530e175. Add /articles/coffee-cup-reading-ruling/ to Umm Abbas. The Arabic site now lists 96 entries, including the separate guide to psychological horror. Umm Abbas has 26 articles plus that guide. This article distinguishes resemblance, conversation and a claim about the unseen. It includes a fictional family scenario, a discussion of the experiments and the limits of the observations, 16 external references and a reading of the first chapter. Independent specialist review remains pending. All three responsive images derive from an original cup illustration. No manuscript pages or private briefs are distributed.
