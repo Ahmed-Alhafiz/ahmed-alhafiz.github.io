@@ -50,8 +50,8 @@ function boot(lang,{host='ahmedalhafiz.com',consent=null,state=null,blocked=fals
   const picture=nodes['.painting img'];
   assert.equal(picture.alt,models[lang].artAlts[q.art]);
   assert.equal(picture.src,'/a/'+q.art+'-s.webp');
-  const medium=[2,5,8,11].includes(q.art)?', /a/'+q.art+'-hero.webp 800w':'';
-  assert.equal(picture.srcset,picture.src+' 600w'+medium+', /a/'+q.art+'.webp 960w');
+  assert.equal(picture.sizes,'(max-width:799px) 100vw, clamp(630px, 68vw, 796px)');
+  assert.equal(picture.srcset,picture.src+' 600w, /a/'+q.art+'-hero.webp 800w, /a/'+q.art+'.webp 960w');
   assert.equal(nodes['[data-hero-controls]'].hidden,false);
  };
  return {nodes,link,events,doc,flush,observe,assertQuestion,state:()=>saved,

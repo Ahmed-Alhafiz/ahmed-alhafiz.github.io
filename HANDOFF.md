@@ -1,3 +1,11 @@
+# 2026-12-27 — V18.1 | Responsive images for all 17 question paintings
+
+Base 553be9e6ad3c82819b5e4270eb890f666ca582a6. Retain the intervening Arabic article and its visual checks. The public mobile measurement after V18 showed a 960 px image on a screen needing about 721 px. The remaining 13 approved paintings now have 800 px WebP versions rendered from the same source artwork. Every question keeps its 600 and 960 px choices. The first question shares the same sizes and candidates when scripting is disabled. Prioritize the existing deferred question script without changing execution order.
+
+The 17 medium files total 1,371,218 bytes compared with 2,201,168 for the 17 large files, counting each painting once. These numbers compare the sets, not page traffic. The reader downloads only the browser's selection. Before integration, Chromium and WebKit selected the intended 800 px candidates for all 240 localized question cases at 390 CSS pixels and 2x density. Additional 1x, 1.75x and 3x checks covered the alternate sizes. The local script checks pin all 51 files and verify consent, language and destinations. No text, artwork subjects, article URLs, dates or tracking changes here.
+
+Revert this follow-up alone through a reviewed change if needed. That keeps the public V18 study editions, new article and query improvements in place.
+
 # 2026-12-27 — Juhayman approved article 23 candidate
 
 Explicit author approval covers the Arabic V2 article about smoke as a sign of the Hour. The HTML source was re-rendered and all ten PDF pages' extracted text matched the approved PDF. The web edition preserves the complete approved reading body, 20 reference groups and 70 search rows; excludes the private editorial appendix. No new translations or manuscript excerpts. An existing night-sky artwork is reused as an interpretive illustration. Earlier release guards remain active. Require all six PR gates and live Pages verification. No ranking or index-coverage claim. Roll back via one reviewed revert.
