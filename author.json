@@ -1740,6 +1740,30 @@
       },
       "datePublished": "2026-12-27T13:20:45+01:00",
       "dateModified": "2026-12-27T13:20:45+01:00"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://ahmedalhafiz.com/articles/telepathy-real-or-haram/#article",
+      "headline": "هل التخاطر حرام؟ وهل تفكيرك بشخص يعني أنه يفكّر فيك؟",
+      "url": "https://ahmedalhafiz.com/articles/telepathy-real-or-haram/",
+      "inLanguage": "ar",
+      "author": {
+        "@id": "https://ahmedalhafiz.com/#person"
+      },
+      "datePublished": "2026-12-27T13:38:09+01:00",
+      "dateModified": "2026-12-27T13:38:09+01:00"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://ahmedalhafiz.com/articles/dua-for-insomnia/#article",
+      "headline": "دعاء الأرق عند عدم النوم هل صحّ حديث «اللهم غارت النجوم»؟",
+      "url": "https://ahmedalhafiz.com/articles/dua-for-insomnia/",
+      "inLanguage": "ar",
+      "author": {
+        "@id": "https://ahmedalhafiz.com/#person"
+      },
+      "datePublished": "2026-12-27T18:32:46+01:00",
+      "dateModified": "2026-12-27T18:32:46+01:00"
     }
   ],
   "dateModified": "2026-12-27"

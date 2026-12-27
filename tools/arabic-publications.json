@@ -42,5 +42,101 @@
       "a/205-s.webp": "d5b5c0227d2c4afbb1900254c5539155bf72b427d20091542f39abda103d6988",
       "a/205.webp": "27f89692138640e8200d68c0ddd40cfa08680e0daca55cbf80deca2819d89ae7"
     }
+  },
+  {
+    "index": {
+      "slug": "telepathy-real-or-haram",
+      "title": "هل التخاطر حرام؟ وهل تفكيرك بشخص يعني أنه يفكّر فيك؟",
+      "summary": "هل التخاطر حقيقي؟ ماذا يعني أن تفكّر في شخص فيتّصل بك؟ حكم التخاطر الروحي، وقصة عمر وسارية، وحديث الأرواح، وما وجده الباحثون في ٢٦ تجربة اتصال.",
+      "type": "بحث في تجارب الاتصال ودلالة النصوص",
+      "version": "1.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "editorial_check_complete_external_review_pending",
+      "book": "umm-abbas",
+      "url": "https://ahmedalhafiz.com/articles/telepathy-real-or-haram/",
+      "primary_sources": [
+        "https://sunnah.com/bukhari:5269",
+        "https://www.islamweb.net/ar/fatwa/292501/",
+        "https://openpsychologyjournal.com/VOLUME/2/PAGE/12/",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura17-aya36.html",
+        "https://binbaz.org.sa/fatwas/19225/%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D9%82-%D9%84%D8%A7-%D9%8A%D9%82%D8%B9%C2%A0%D8%A8%D8%A7%D9%84%D9%86%D9%8A%D8%A9-%D8%AF%D9%88%D9%86-%D8%A7%D9%84%D9%84%D9%81%D8%B8-%D8%A7%D9%88-%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8%D8%A9%C2%A0",
+        "https://www.stat.berkeley.edu/~aldous/157/Papers/diaconis_mosteller.pdf",
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2015.00888/full",
+        "https://www.uniklinik-freiburg.de/fileadmin/mediapool/07_kliniken/psy_psychosomatik/telephone_experiments_Open_psycholgy_2009.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/37709571/",
+        "https://www.sciencedirect.com/science/article/abs/pii/S1550830723001805",
+        "https://journals.lub.lu.se/jaex/article/view/25934",
+        "https://www.sheldrake.org/files/pdfs/papers/Telecommunication%20Telepathy_A%20Meta-Analysis_06-2025.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/18095790/",
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105225",
+        "https://sunnah.com/bukhari:3336",
+        "https://islamqa.info/ar/answers/3864",
+        "https://islamqa.info/ar/answers/12778",
+        "https://islamweb.net/ar/fatwa/130567/",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura27-aya65.html",
+        "https://sunnah.com/bukhari:6064"
+      ]
+    },
+    "stamp": "2026-12-27T13:38:09+01:00",
+    "html_sha256": "cf535ace2adad7e4343c10e9bc848811dea4001a446496b7cb6db4fdddab5677",
+    "linked_from": [
+      "/articles/diagnostic-uncertainty-family-fear-coercive-authority/",
+      "/articles/qarin-islam-thoughts-control/"
+    ],
+    "art": {
+      "a/thumbs/206-t.webp": "37d99e4ca2d325c5161ae9a26a933616a0bb682c807e130f0a8b5251b0c03492",
+      "a/206-s.webp": "fd1cd693712aeed3fc411276af97046ca4436e68aa3295ffeba5e7e2b4e5e253",
+      "a/206.webp": "f4ad210d6a22a9afb3ed8d430488a0055e5085975b0db0afeaa7235df148dbe4"
+    }
+  },
+  {
+    "index": {
+      "slug": "dua-for-insomnia",
+      "title": "دعاء الأرق عند عدم النوم هل صحّ حديث «اللهم غارت النجوم»؟",
+      "summary": "دعاء الأرق لمن لم يستطع النوم، وما ثبت من أذكار النوم والاستيقاظ ليلًا. كيف تزيد مراقبة الساعة قلقك، ومتى يحتاج الأرق المتكرّر إلى علاج؟",
+      "type": "تخريج أدعية ودراسة في طب النوم",
+      "version": "1.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "editorial_check_complete_external_review_pending",
+      "book": "umm-abbas",
+      "url": "https://ahmedalhafiz.com/articles/dua-for-insomnia/",
+      "primary_sources": [
+        "https://sunnah.com/bukhari:6324",
+        "https://islamqa.info/ar/answers/324924",
+        "https://dorar.net/h/N824iK19/osoul",
+        "https://dorar.net/h/cmOtogIl",
+        "https://islamqa.info/ar/answers/106614",
+        "https://sunnah.com/tirmidhi:3523",
+        "https://dorar.net/h/okMBZYRg/osoul",
+        "https://sunnah.com/muslim/48/127",
+        "https://sunnah.com/bukhari:247",
+        "https://sunnah.com/bukhari:5017",
+        "https://sunnah.com/bukhari:2311",
+        "https://sunnah.com/bukhari:1154",
+        "https://dorar.net/hadith/sharh/1862",
+        "https://www.nhlbi.nih.gov/health/insomnia/diagnosis",
+        "https://pubmed.ncbi.nlm.nih.gov/16793001/",
+        "https://www.nhs.uk/conditions/insomnia/",
+        "https://pictonpcn.nhs.uk/mental-health-services/sleep-hygiene/",
+        "https://www.nhs.uk/conditions/sleep-apnoea/",
+        "https://pubmed.ncbi.nlm.nih.gov/33164742/",
+        "https://pubmed.ncbi.nlm.nih.gov/26054060/"
+      ]
+    },
+    "stamp": "2026-12-27T18:32:46+01:00",
+    "html_sha256": "9901c82ac09c5941605d098c877137bacd02b61d53523c7fb9f2cdfdcd3b164d",
+    "linked_from": [
+      "/articles/jinn-dream-fear-meaning/",
+      "/articles/sleep-paralysis-jathoom/"
+    ],
+    "art": {
+      "a/thumbs/207-t.webp": "bb5f8af7c35819ed8099aa03b059ef37bcb2c7e8790cb2b7d752d6220ccbf5e3",
+      "a/207-s.webp": "4718b7e6bff8df5ae4dbab9c2c486777084aaedf48ff278b90ad8559115dc3d7",
+      "a/207.webp": "075567ad0f703d442d2e9d6b85519be122fc79892566f5ab5b6d4fb9088749d3"
+    }
   }
 ]

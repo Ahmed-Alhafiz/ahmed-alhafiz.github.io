@@ -11,6 +11,76 @@
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
     {
+      "slug": "dua-for-insomnia",
+      "title": "دعاء الأرق عند عدم النوم هل صحّ حديث «اللهم غارت النجوم»؟",
+      "summary": "دعاء الأرق لمن لم يستطع النوم، وما ثبت من أذكار النوم والاستيقاظ ليلًا. كيف تزيد مراقبة الساعة قلقك، ومتى يحتاج الأرق المتكرّر إلى علاج؟",
+      "type": "تخريج أدعية ودراسة في طب النوم",
+      "version": "1.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "editorial_check_complete_external_review_pending",
+      "book": "umm-abbas",
+      "url": "https://ahmedalhafiz.com/articles/dua-for-insomnia/",
+      "primary_sources": [
+        "https://sunnah.com/bukhari:6324",
+        "https://islamqa.info/ar/answers/324924",
+        "https://dorar.net/h/N824iK19/osoul",
+        "https://dorar.net/h/cmOtogIl",
+        "https://islamqa.info/ar/answers/106614",
+        "https://sunnah.com/tirmidhi:3523",
+        "https://dorar.net/h/okMBZYRg/osoul",
+        "https://sunnah.com/muslim/48/127",
+        "https://sunnah.com/bukhari:247",
+        "https://sunnah.com/bukhari:5017",
+        "https://sunnah.com/bukhari:2311",
+        "https://sunnah.com/bukhari:1154",
+        "https://dorar.net/hadith/sharh/1862",
+        "https://www.nhlbi.nih.gov/health/insomnia/diagnosis",
+        "https://pubmed.ncbi.nlm.nih.gov/16793001/",
+        "https://www.nhs.uk/conditions/insomnia/",
+        "https://pictonpcn.nhs.uk/mental-health-services/sleep-hygiene/",
+        "https://www.nhs.uk/conditions/sleep-apnoea/",
+        "https://pubmed.ncbi.nlm.nih.gov/33164742/",
+        "https://pubmed.ncbi.nlm.nih.gov/26054060/"
+      ]
+    },
+    {
+      "slug": "telepathy-real-or-haram",
+      "title": "هل التخاطر حرام؟ وهل تفكيرك بشخص يعني أنه يفكّر فيك؟",
+      "summary": "هل التخاطر حقيقي؟ ماذا يعني أن تفكّر في شخص فيتّصل بك؟ حكم التخاطر الروحي، وقصة عمر وسارية، وحديث الأرواح، وما وجده الباحثون في ٢٦ تجربة اتصال.",
+      "type": "بحث في تجارب الاتصال ودلالة النصوص",
+      "version": "1.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "editorial_check_complete_external_review_pending",
+      "book": "umm-abbas",
+      "url": "https://ahmedalhafiz.com/articles/telepathy-real-or-haram/",
+      "primary_sources": [
+        "https://sunnah.com/bukhari:5269",
+        "https://www.islamweb.net/ar/fatwa/292501/",
+        "https://openpsychologyjournal.com/VOLUME/2/PAGE/12/",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura17-aya36.html",
+        "https://binbaz.org.sa/fatwas/19225/%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D9%82-%D9%84%D8%A7-%D9%8A%D9%82%D8%B9%C2%A0%D8%A8%D8%A7%D9%84%D9%86%D9%8A%D8%A9-%D8%AF%D9%88%D9%86-%D8%A7%D9%84%D9%84%D9%81%D8%B8-%D8%A7%D9%88-%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8%D8%A9%C2%A0",
+        "https://www.stat.berkeley.edu/~aldous/157/Papers/diaconis_mosteller.pdf",
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2015.00888/full",
+        "https://www.uniklinik-freiburg.de/fileadmin/mediapool/07_kliniken/psy_psychosomatik/telephone_experiments_Open_psycholgy_2009.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/37709571/",
+        "https://www.sciencedirect.com/science/article/abs/pii/S1550830723001805",
+        "https://journals.lub.lu.se/jaex/article/view/25934",
+        "https://www.sheldrake.org/files/pdfs/papers/Telecommunication%20Telepathy_A%20Meta-Analysis_06-2025.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/18095790/",
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105225",
+        "https://sunnah.com/bukhari:3336",
+        "https://islamqa.info/ar/answers/3864",
+        "https://islamqa.info/ar/answers/12778",
+        "https://islamweb.net/ar/fatwa/130567/",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura27-aya65.html",
+        "https://sunnah.com/bukhari:6064"
+      ]
+    },
+    {
       "slug": "coffee-cup-reading-ruling",
       "title": "هل قراءة الفنجان حرام ولو للتسلية؟ وكيف تعرف القارئة شيئًا عنك؟",
       "summary": "ما حكم قراءة الفنجان للتسلية، وكيف تبدو أسرارك معروفة للقارئة؟ دراسة ٢٢ جلسة قهوة وتجربة فورر، ومعنى حديث الأربعين ليلة لمن سأل عرّافًا.",
