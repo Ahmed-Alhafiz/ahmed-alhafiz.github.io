@@ -2243,12 +2243,29 @@
       ],
       "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
       "reason": "A distinct Arabic reader question with sources linked next to the evidence and a separate literary discussion."
+    },
+    {
+      "slug": "last-abbasid-caliph",
+      "url": "https://ahmedalhafiz.com/articles/last-abbasid-caliph/",
+      "class": "supporting_brief",
+      "book_cluster": "kitab-al-kutub",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "تعيين آخر خلفاء بني العباس في كلّ من بغداد والقاهرة، وفحص خبر التنازل وحدود سلطة المتوكل الثالث.",
+      "does_not_target": [
+        "أسباب سقوط بغداد",
+        "سيرة الظاهر بيبرس",
+        "تاريخ توسّع المغول"
+      ],
+      "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
+      "reason": "A distinct Arabic reader question with sources linked next to the evidence and a separate literary discussion."
     }
   ],
   "current_counts": {
     "pillar": 4,
     "pillar_candidate": 0,
-    "supporting_brief": 96,
+    "supporting_brief": 97,
     "literary_guide": 2,
     "hold_for_review": 0
   }

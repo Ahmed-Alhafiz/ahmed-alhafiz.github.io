@@ -1,3 +1,9 @@
+# 2026-12-28 — V25 | The last Abbasid caliphs in Baghdad and Cairo
+
+Base 88c8f4dd9146a4c9487e37ce56943be154d1049a. The Arabic article at /articles/last-abbasid-caliph/ follows the Baghdad siege in the reading order. Kitab al-Kutub now has 21 articles. The Arabic library has 102 articles and one separate guide. The two chapter neighbours and the Baybars link keep their original article text. Reuse the approved throne and seals artwork at its native aspect ratio.
+
+The 16 references distinguish the Cairo succession, the disputed transfer ceremony and the account of the two families mediated by Banister. The discussion of the novel is a literary reading. Independent specialist review is pending. No manuscript pages, private metrics or translations were added. Check the mobile reading flow and sources, book counts, search records, feeds, public lists, schema and sitemap. Confirm the live route after deployment. Search performance needs later measurement. Revert this complete release and its index changes together if necessary.
+
 # 2026-12-28 — V24 | Arabic paper, evidence and catalogue counts
 
 Base 8bfc39739e65b3eb8d8485856106938ca0eb1ebe. Keep /articles/found-talisman-paper-what-to-do/ and its publication date. This second Arabic edition opens with the practical question, distinguishes a possible threat from an unknown inscription, adds three jumps and two sources (Qur’an 2:102 and the 2019 simulation). The two sisters are fictional. The discussion of chapter two releases no manuscript text. No translations changed. Reconcile the Arabic home and books counts with the catalogue, distinguishing the guide from the 101 articles. The existing integrity suite compares against the same historical tree, now with explicit changes for this page, and verifies the counts.
