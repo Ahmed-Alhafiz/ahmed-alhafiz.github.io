@@ -34,6 +34,8 @@ REVISIONS.update({
     ORIGIN + "en/articles/river-civilizations-water-state/": "2026-12-27T00:01:00Z",
 })
 assert len(REVISIONS) == 62
+# Revised Arabic reading, original publication retained.
+REVISIONS[ORIGIN + "articles/found-talisman-paper-what-to-do/"] = "2026-12-28T01:13:04Z"
 FEEDS = {
     Path(prefix + "articles/feed." + suffix)
     for prefix in ("", "de/", "en/", "id/") for suffix in ("xml", "json")

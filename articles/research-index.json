@@ -731,10 +731,10 @@
     },
     {
       "slug": "found-talisman-paper-what-to-do",
-      "title": "وجدت ورقة فيها طلاسم: كيف تتصرف؟",
-      "summary": "ماذا تفعل إذا وجدت ورقة فيها طلاسم؟ تعرف على الحكم الشرعي، والخلاف في التمائم القرآنية، وكيفية التعامل مع الورقة، وحدود ربطها بالضرر والخوف.",
+      "title": "ماذا تفعل إذا وجدت ورقة فيها طلاسم؟ وهل هي سحر مكتوب؟",
+      "summary": "وجود اسمك أو حروف غريبة على ورقة لا يكفي لإثبات السحر. كيف تتصرف إذا لمستها، ومتى تحتفظ بها، وكيف تتخلص منها إن كان فيها قرآن؟",
       "type": "قراءة دينية وعلمية وأدبية",
-      "version": "1.0",
+      "version": "2.0",
       "languages": [
         "ar",
         "en",
@@ -753,7 +753,9 @@
       "primary_sources": [
         "https://www.islamweb.net/ar/fatwa/308644/ماذا-يفعل-من-وجد-ورقة-فيها-طلاسم",
         "https://sunnah.com/muslim:2200",
-        "https://binbaz.org.sa/fatwas/3572/%D8%AD%D9%83%D9%85-%D8%AA%D8%B9%D9%84%D9%8A%D9%82-%D8%A7%D9%84%D8%AA%D9%85%D8%A7%D9%89%D9%85-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B5%D8%A8%D9%8A%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D9%85%D8%B1%D8%B6%D9%89"
+        "https://binbaz.org.sa/fatwas/3572/%D8%AD%D9%83%D9%85-%D8%AA%D8%B9%D9%84%D9%8A%D9%82-%D8%A7%D9%84%D8%AA%D9%85%D8%A7%D9%89%D9%85-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B5%D8%A8%D9%8A%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D9%85%D8%B1%D8%B6%D9%89",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya102.html",
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.00024/full"
       ]
     },
     {
