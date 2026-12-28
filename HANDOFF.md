@@ -1,3 +1,9 @@
+# 2026-12-28 — V23 | Duhayma and the reports on community divisions
+
+Base 24277ba2e71f55073b178350c8740ac24513362e. Add /articles/fitnat-al-duhayma/ and /articles/saved-sect-hadith/ to the Arabic Juhayman collection. Its 21 Arabic articles bring the site to 101 articles plus one separate guide. The first study discusses the dispute about the chain of transmission and explains the limits of dating events. The second distinguishes reports about the number of groups from variants about their fate. It includes a comparison of the routes and a discussion of how the groups were counted. Neither article releases excerpts of the novel.
+
+The studies link to 22 and 26 external sources respectively. Independent specialist review remains pending. Test the three image sizes per article, both search surfaces, the four incoming links, chapter navigation and the evidence register. Status dates in Arabic and English match the latest inventory and retain the earlier history. Recheck earlier content and the article feeds alongside tools/arabic_publications.py. Confirm live publication after deployment. Search engine inclusion and traffic are measured separately. Revert this entire change together to roll back.
+
 # 2026-12-27 — V22 | First response to panic symptoms and grieving a loved one
 
 Base 0e7c3e637009746815e2785d89a16a5b55460597. Add /articles/panic-attack-or-heart-attack/ and /articles/does-crying-hurt-the-deceased/ to the Arabic Umm Abbas collection. The work now has 30 articles and one separate literary guide. The Arabic site has 99 articles plus one guide across the four works. The first page opens with emergency guidance before the fictional example, distinguishes an episode from a disorder and explains when help is needed. The second compares primary narrations on tears and lament with research on grief over time. Both works of short fiction are original to the respective articles. No private manuscript material or personal data is released.

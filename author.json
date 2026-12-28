@@ -1788,7 +1788,31 @@
       },
       "datePublished": "2026-12-27T18:50:22+01:00",
       "dateModified": "2026-12-27T18:50:22+01:00"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://ahmedalhafiz.com/articles/fitnat-al-duhayma/#article",
+      "headline": "هل نحن في فتنة الدهيماء؟ وما صحة حديث الأحلاس والسرّاء؟",
+      "url": "https://ahmedalhafiz.com/articles/fitnat-al-duhayma/",
+      "inLanguage": "ar",
+      "author": {
+        "@id": "https://ahmedalhafiz.com/#person"
+      },
+      "datePublished": "2026-12-28T01:52:42+01:00",
+      "dateModified": "2026-12-28T01:52:42+01:00"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://ahmedalhafiz.com/articles/saved-sect-hadith/#article",
+      "headline": "من هي الفرقة الناجية؟ هل صحّ حديث «كلها في النار إلا واحدة»؟",
+      "url": "https://ahmedalhafiz.com/articles/saved-sect-hadith/",
+      "inLanguage": "ar",
+      "author": {
+        "@id": "https://ahmedalhafiz.com/#person"
+      },
+      "datePublished": "2026-12-28T01:52:42+01:00",
+      "dateModified": "2026-12-28T01:52:42+01:00"
     }
   ],
-  "dateModified": "2026-12-27"
+  "dateModified": "2026-12-28"
 }
