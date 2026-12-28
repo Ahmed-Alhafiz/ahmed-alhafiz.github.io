@@ -102,6 +102,7 @@ def expected_publication(rel, raw):
 
 
 JUMPS = {
+    'articles/found-talisman-paper-what-to-do/index.html': (('#section-7', 'كيف أتخلّص منها؟'), ('#section-4', 'لمستُها، فماذا أفعل؟'), ('#section-3', 'إن كان فيها قرآن')),
     'articles/sleep-paralysis-jathoom/index.html': (('#presence', 'الإحساس بوجود شخص'), ('#during', 'وقت الجاثوم'), ('#doctor', 'متى أراجع الطبيب؟')),
     'articles/age-of-universe-13-8-billion-years/index.html': (('#rough', 'طريقة الحساب'), ('#cmb', 'أقدم ضوء'), ('#checks', 'أعمار النجوم')),
     'articles/before-big-bang-science-limits/index.html': (('#layers', 'ما الذي نعرفه؟'), ('#models', 'هل سبقنا كون؟'), ('#first-order', 'حديث بدء الخلق')),

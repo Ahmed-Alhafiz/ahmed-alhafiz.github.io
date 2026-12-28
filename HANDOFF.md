@@ -1,3 +1,9 @@
+# 2026-12-28 — V24 | Arabic paper, evidence and catalogue counts
+
+Base 8bfc39739e65b3eb8d8485856106938ca0eb1ebe. Keep /articles/found-talisman-paper-what-to-do/ and its publication date. This second Arabic edition opens with the practical question, distinguishes a possible threat from an unknown inscription, adds three jumps and two sources (Qur’an 2:102 and the 2019 simulation). The two sisters are fictional. The discussion of chapter two releases no manuscript text. No translations changed. Reconcile the Arabic home and books counts with the catalogue, distinguishing the guide from the 101 articles. The existing integrity suite compares against the same historical tree, now with explicit changes for this page, and verifies the counts.
+
+Local checks cover XML, JSON, original anchors, the 11 sources, JavaScript syntax, RTL layout at 320, 390, 412 and 1366 px, answer links and the four book filters. The local sample does not include every unmodified image. Rely on CI for the complete tree, then check the public article, book links and counts after Pages. No measured improvement in search can be attributed to this release at launch. Roll back by reverting this merge as a unit and rechecking the preserved article URL, feeds and four counts.
+
 # 2026-12-28 — V23 | Duhayma and the reports on community divisions
 
 Base 24277ba2e71f55073b178350c8740ac24513362e. Add /articles/fitnat-al-duhayma/ and /articles/saved-sect-hadith/ to the Arabic Juhayman collection. Its 21 Arabic articles bring the site to 101 articles plus one separate guide. The first study discusses the dispute about the chain of transmission and explains the limits of dating events. The second distinguishes reports about the number of groups from variants about their fate. It includes a comparison of the routes and a discussion of how the groups were counted. Neither article releases excerpts of the novel.

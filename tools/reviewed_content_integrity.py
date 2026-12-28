@@ -26,6 +26,7 @@ from manuscript_withdrawal_integrity import historical_page, verify_search_deriv
 from edition_dates import expected_articles, expected_record, review_event
 from arabic_publications import READINGS, feed_bytes, verify_readings
 from arabic_reader19 import verify_19, expected_19
+from talisman_edition import revise_paper, paper_feed, verify_counts, paper_schema
 from reader_editions import check_study, original_outline, verify_publication
 from reader_editions import expected_page, expected_publication, verify_shortcuts
 from juhayman_release_integrity import expected_additions, verify as verify_juhayman_release
@@ -181,16 +182,21 @@ def compare(base, candidate, rel):
     a = expected_page(rel, historical_page(base, rel))
     b = annotations(parse(candidate / rel))
     verify_19(rel, a, b, candidate)
+    revise_paper(rel, a, b, candidate)
     verify_shortcuts(rel, b)
     check_study(rel, b, candidate)
     assert a.html.get('lang') == b.html.get('lang') and a.html.get('dir') == b.html.get('dir'), (rel,'locale/direction')
     old_units, new_units = units(a), units(b)
+    # A literary guide is counted in the total. Preserve the historical unit key for comparison.
+    if rel == 'articles/index.html':
+        assert ('data-unit', 'مقالًا') in old_units and ('data-unit', 'مقالًا') not in new_units
+        new_units[('data-unit', 'مقالًا')] = new_units.pop(('data-unit', 'مادة'))
     assert not (new_units.keys()-old_units.keys()), (rel,'unexpected new translation units')
     for key, before in old_units.items():
         after = new_units.get(key)
         # Only the catalogue counter changes as checked Arabic publications are added.
         catalogue_count = (rel == 'articles/index.html' and key == ('data-unit', 'مقالًا')
-                           and before == '87 / 87 مقالًا' and after == f'{95+len(READINGS)} / {95+len(READINGS)} مقالًا')
+                           and before == '87 / 87 مقالًا' and after == f'{95+len(READINGS)} / {95+len(READINGS)} مادة')
         assert before == after or catalogue_count or approved_contact_change(rel,key,before,after) or allowed_id_synopsis(rel,key,before,after), (rel,'approved translation unit drift',key)
     if not READING.fullmatch(rel):
         return False
@@ -200,7 +206,7 @@ def compare(base, candidate, rel):
         old = [x.get('content') for x in a.select(f'meta[name="{key}"]')]
         new = [x.get('content') for x in b.select(f'meta[name="{key}"]')]
         assert old == new, (rel,'metadata changed',key)
-    expected = expected_articles(rel, article_schema(a))
+    expected = paper_schema(rel, expected_articles(rel, article_schema(a)))
     assert expected == article_schema(b), (rel, 'complete Article structured data changed')
     # A moved author/review/date/section note must still be represented in the
     # actual main document (including its openable notes dialog), not JSON-LD.
@@ -231,7 +237,8 @@ def verify(base, candidate=ROOT):
         rel=p.relative_to(base)
         expected = expected_23(rel, expected_22(rel, expected_kitab_additions(rel, expected_additions(rel, expected_publication(rel, expected_record(rel, p.read_bytes()))))))
         assert (candidate/rel).is_file(), str(rel)
-        verify_publication(rel, feed_bytes(rel, expected_19(rel, expected)), (candidate/rel).read_bytes())
+        record = feed_bytes(rel, expected_19(rel, expected))
+        verify_publication(rel, paper_feed(rel, record), (candidate/rel).read_bytes())
     paths=sorted(str(p.relative_to(base)) for p in base.rglob('*.html') if p.name not in {'404.html','google904951439b331720.html'})
     count=0
     for rel in paths:
@@ -251,6 +258,7 @@ def verify(base, candidate=ROOT):
     verify_22(candidate)
     verify_23(candidate)
     verify_readings(candidate)
+    verify_counts(candidate)
     review_event(candidate)
     print(f'Reviewed content integrity passed: {count} ordered complete reading bodies; {len(paths)} approved page/unit surfaces; source targets, metadata, tables, quotations, links and images preserved.')
 
