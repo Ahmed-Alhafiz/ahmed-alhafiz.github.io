@@ -1,3 +1,9 @@
+# 2026-12-28 — V27 | Horoscopes, astronomy and astrology
+
+Base 7ddda7697335c74be766c16321fffbfcbd5c6d82. Added /articles/horoscopes-astronomy-and-astrology/ as the 23rd Arabic Kitab al-Kutub article. The Arabic index has 104 articles and one guide. Related links from the waqf, Tusi and Ibn Khaldun pages leave their existing prose intact. Reused the site's domes and planetary paths illustration.
+
+The 22 references cover legal interpretations, the two distinct Bukhari reports, the observatory, apparent retrograde motion, the original Forer table, the Wyman and Vyse abstract and the Swedish marriage study. Fiction and evidence are distinguished. No private manuscript pages, traffic figures or translations were added. Independent specialist review remains pending. Check navigation and large type on mobile, the book totals, sources, search, structured data, feeds and sitemap. Verify the public route after deployment. Measure search performance later. Revert this entire change including the cross-links and index records if required.
+
 # 2026-12-28 — V26 | Waqf and continuing charity
 
 Base 23d68aae8797ad93e207c0b64adba0e625c27f01. Added /articles/waqf-and-sadaqah-jariyah/ after Ibn al-Athir in the Arabic Kitab al-Kutub chapter. The book has 22 articles. The Arabic index has 103 articles plus one separate guide. Cross-links from Ibn al-Athir, Bayt al-Hikma and Izz ibn Abd al-Salam preserve all three article bodies. Reused the responsive stone well artwork.
