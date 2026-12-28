@@ -54,6 +54,17 @@ def revise_paper(rel, before, current, root):
     assert {a['href'] for a in current.select('article sup a')} == {'#ref-'+str(i) for i in range(1, 12)}
 
 
+PREVIOUS_TIME = '2026-12-25T16:45:15Z'
+
+
+def paper_schema(rel, data):
+    if rel == PAGE:
+        article, = data.values()
+        assert article['url'] == URL and article['dateModified'] == PREVIOUS_TIME
+        article['dateModified'] = ED['stamp']
+    return data
+
+
 def paper_feed(rel, raw):
     name = str(rel)
     if name not in {'articles/feed.json','articles/feed.xml','articles/research-index.json'}:
@@ -63,7 +74,9 @@ def paper_feed(rel, raw):
         old, = [e for e in re.findall(r'<entry>.*?</entry>', data, re.S) if '<id>'+URL+'</id>' in e]
         assert '<title>'+ED['previous']+'</title>' in old and ED['original_summary'] in old
         entry = old.replace(ED['previous'], escape(ED['title'])).replace(ED['original_summary'], escape(ED['summary']))
-        assert '<updated>'+ED['stamp']+'</updated>' in entry
+        previous = '<updated>'+PREVIOUS_TIME+'</updated>'
+        assert entry.count(previous) == 1
+        entry = entry.replace(previous, '<updated>'+ED['stamp']+'</updated>')
         header, marker, entries = data.replace(old, entry).partition('<entry>')
         from datetime import datetime
         stamps = re.findall(r'<updated>([^<]+)</updated>', entries)
@@ -75,8 +88,8 @@ def paper_feed(rel, raw):
     assert row['title'] == ED['previous'] and row['summary'] == ED['original_summary']
     row.update(title=ED['title'], summary=ED['summary'])
     if name.endswith('feed.json'):
-        assert row['date_modified'] == ED['stamp'] and row['content_text'] == ED['original_summary']
-        row['content_text'] = ED['summary']
+        assert row['date_modified'] == PREVIOUS_TIME and row['content_text'] == ED['original_summary']
+        row.update(content_text=ED['summary'], date_modified=ED['stamp'])
     else:
         assert row['version'] == '1.0'
         row['version'] = '2.0'

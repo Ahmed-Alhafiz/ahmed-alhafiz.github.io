@@ -26,7 +26,7 @@ from manuscript_withdrawal_integrity import historical_page, verify_search_deriv
 from edition_dates import expected_articles, expected_record, review_event
 from arabic_publications import READINGS, feed_bytes, verify_readings
 from arabic_reader19 import verify_19, expected_19
-from talisman_edition import revise_paper, paper_feed, verify_counts
+from talisman_edition import revise_paper, paper_feed, verify_counts, paper_schema
 from reader_editions import check_study, original_outline, verify_publication
 from reader_editions import expected_page, expected_publication, verify_shortcuts
 from juhayman_release_integrity import expected_additions, verify as verify_juhayman_release
@@ -206,7 +206,7 @@ def compare(base, candidate, rel):
         old = [x.get('content') for x in a.select(f'meta[name="{key}"]')]
         new = [x.get('content') for x in b.select(f'meta[name="{key}"]')]
         assert old == new, (rel,'metadata changed',key)
-    expected = expected_articles(rel, article_schema(a))
+    expected = paper_schema(rel, expected_articles(rel, article_schema(a)))
     assert expected == article_schema(b), (rel, 'complete Article structured data changed')
     # A moved author/review/date/section note must still be represented in the
     # actual main document (including its openable notes dialog), not JSON-LD.
