@@ -93,7 +93,7 @@ def paper_feed(rel, raw):
     else:
         assert row['version'] == '1.0'
         row['version'] = '2.0'
-        row['primary_sources'].extend(ED['sources'])
+        row['arabic_additional_sources'] = ED['sources']
     return (json.dumps(doc, ensure_ascii=False, indent=2)+'\n').encode('utf-8')
 
 
