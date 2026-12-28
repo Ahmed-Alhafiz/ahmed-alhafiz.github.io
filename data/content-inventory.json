@@ -2260,12 +2260,29 @@
       ],
       "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
       "reason": "A distinct Arabic reader question with sources linked next to the evidence and a separate literary discussion."
+    },
+    {
+      "slug": "waqf-and-sadaqah-jariyah",
+      "url": "https://ahmedalhafiz.com/articles/waqf-and-sadaqah-jariyah/",
+      "class": "supporting_brief",
+      "book_cluster": "kitab-al-kutub",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "تعريف الوقف والتمييز بينه وبين الصدقة الجارية وشرح عمل الناظر وتدبير نفقات الصيانة في ضوء الحديث والوثائق.",
+      "does_not_target": [
+        "سيرة العز بن عبد السلام",
+        "تاريخ بيت الحكمة",
+        "إجراءات تسجيل وقف في بلد معيّن"
+      ],
+      "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
+      "reason": "A distinct Arabic reader question with sources linked next to the evidence and a separate literary discussion."
     }
   ],
   "current_counts": {
     "pillar": 4,
     "pillar_candidate": 0,
-    "supporting_brief": 97,
+    "supporting_brief": 98,
     "literary_guide": 2,
     "hold_for_review": 0
   }

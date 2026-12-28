@@ -11,6 +11,40 @@
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
     {
+      "slug": "waqf-and-sadaqah-jariyah",
+      "title": "ما هو الوقف في الإسلام؟ وما الفرق بينه وبين الصدقة الجارية؟",
+      "summary": "معنى الوقف في الإسلام وأمثلة من أرض عمر وبئر رومة. هل كل صدقة جارية وقف؟ من يدفع ثمن إصلاح البئر، وهل يتقاضى ناظر الوقف أجرًا؟",
+      "type": "فقه الوقف وتاريخ الأوقاف",
+      "version": "1.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "editorial_check_complete_external_review_pending",
+      "book": "kitab-al-kutub",
+      "url": "https://ahmedalhafiz.com/articles/waqf-and-sadaqah-jariyah/",
+      "primary_sources": [
+        "https://awqaf.gov.sa/ar/knowledge-center/endowment-terms",
+        "https://sunnah.com/bukhari:2772",
+        "https://sunnah.com/muslim:1631",
+        "https://app.turath.io/book/1711?page=2429",
+        "https://www.dar-alifta.org/ar/fatwaresearch/details/256/%D8%A7%D9%84%D9%81%D8%B1%D9%82-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%88%D9%82%D9%81-%D9%88%D8%A7%D9%84%D8%B5%D8%AF%D9%82%D8%A9-%D8%A7%D9%84%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9",
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura3-aya92.html",
+        "https://sunnah.com/bukhari:1461",
+        "https://sunnah.com/bukhari:2320",
+        "https://sunnah.com/muslim:1004a",
+        "https://sunnah.com/bukhari:2778",
+        "https://sunnah.com/tirmidhi:3703",
+        "https://www.dar-alifta.org/ar/fatwa/details/14055/%D8%A3%D8%AC%D8%B1%D8%A9-%D9%86%D8%A7%D8%B8%D8%B1-%D8%A7%D9%84%D9%88%D9%82%D9%81",
+        "https://sunnah.com/bukhari:2270",
+        "https://scribetools.com/en/library/fiqh/%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%88%D8%B9%D8%A9-%D8%A7%D9%84%D9%81%D9%82%D9%87%D9%8A%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%D9%8A%D8%A9/mfk44-b524f143/text/0010",
+        "https://downloads.hindawi.org/books/18197281.pdf#page=90",
+        "https://www.smithschool.ox.ac.uk/sites/default/files/2022-03/From-Rights-to-Results.pdf#page=18",
+        "https://www.unesco.org/en/memory-world/deed-endowment-rab-i-rashidi-rab-i-rashidi-endowment-13th-century-manuscript",
+        "https://www.iranicaonline.org/articles/rab-e-rashidi/",
+        "https://khalilicollections.org/collections/islamic-art/khalili-collection-islamic-art-the-jami-al-tawarikh-of-rashid-al-din-mss727-folio-14b/"
+      ]
+    },
+    {
       "slug": "last-abbasid-caliph",
       "title": "من هو آخر خلفاء الدولة العباسية؟ المستعصم أم المتوكل الثالث؟",
       "summary": "المستعصم بالله آخر خلفاء بغداد سنة ١٢٥٨م، والمتوكل الثالث آخرهم في القاهرة سنة ١٥١٧م. ما الذي بقي له من الحكم؟ وهل تنازل عن الخلافة لسليم الأول؟",
