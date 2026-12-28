@@ -1,3 +1,9 @@
+# 2026-12-28 — V26 | Waqf and continuing charity
+
+Base 23d68aae8797ad93e207c0b64adba0e625c27f01. Added /articles/waqf-and-sadaqah-jariyah/ after Ibn al-Athir in the Arabic Kitab al-Kutub chapter. The book has 22 articles. The Arabic index has 103 articles plus one separate guide. Cross-links from Ibn al-Athir, Bayt al-Hikma and Izz ibn Abd al-Salam preserve all three article bodies. Reused the responsive stone well artwork.
+
+The 19 references distinguish juristic readings, documented endowment conditions and field data on repairs in Kenya. The well vignette and the novel are identified as fiction. Independent specialist review remains pending. No manuscript pages, private metrics or translations were added. Verify the mobile reading flow, references and book totals as well as feeds, search, structured data and sitemap. Check the public URL on deployment and measure search performance later. Revert this entire release including navigation and indexes together if needed.
+
 # 2026-12-28 — V25 | The last Abbasid caliphs in Baghdad and Cairo
 
 Base 88c8f4dd9146a4c9487e37ce56943be154d1049a. The Arabic article at /articles/last-abbasid-caliph/ follows the Baghdad siege in the reading order. Kitab al-Kutub now has 21 articles. The Arabic library has 102 articles and one separate guide. The two chapter neighbours and the Baybars link keep their original article text. Reuse the approved throne and seals artwork at its native aspect ratio.
