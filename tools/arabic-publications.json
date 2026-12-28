@@ -432,5 +432,55 @@
       "a/211-s.webp": "ae166de7e89983526bcb4d97f59c7708a460bd69ae4d233cac78a19457e21a4c",
       "a/thumbs/211-t.webp": "5f99ee3eb5e250e0b95a57bdc924bf2cb7573043ecf5e76f6c961fc790c16d32"
     }
+  },
+  {
+    "index": {
+      "slug": "horoscopes-astronomy-and-astrology",
+      "title": "هل الأبراج حرام؟ حكم قراءتها للتسلية والفرق بين الفلك والتنجيم",
+      "summary": "هل تحرم قراءة الأبراج للتسلية دون تصديق، أو لمعرفة صفات الشخصية؟ ما معنى حديث الأربعين ليلة؟ وماذا وجدت دراسة عن توافق الأبراج في الزواج والطلاق؟",
+      "type": "علم الفلك وحكم التنجيم",
+      "version": "1.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "editorial_check_complete_external_review_pending",
+      "book": "kitab-al-kutub",
+      "url": "https://ahmedalhafiz.com/articles/horoscopes-astronomy-and-astrology/",
+      "primary_sources": [
+        "https://alfiqhi.org/fatwa/854/%D9%82%D8%B1%D8%A3%D8%A1%D8%A9-%D8%A7%D9%84%D8%A7%D8%A8%D8%B1%D8%A7%D8%AC-%D9%84%D9%84%D8%AA%D8%B3%D9%84%D9%8A%D8%A9",
+        "https://www.islamweb.com/ar/fatwa/print.php?id=234760",
+        "https://www.dar-alifta.org/ar/Fatwa/Details/16995/%D8%A7%D9%84%D9%81%D8%B1%D9%82-%D8%A8%D9%8A%D9%86-%D8%B9%D9%84%D9%85-%D8%A7%D9%84%D9%81%D9%84%D9%83-%D9%88%D8%A7%D9%84%D8%AA%D9%86%D8%AC%D9%8A%D9%85-%D8%A7%D9%84%D9%85%D9%86%D9%87%D9%8A-%D8%B9%D9%86%D9%87-%D8%B4%D8%B1%D8%B9%D9%8B%D8%A7",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura85-aya1.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura6-aya97.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura27-aya65.html",
+        "https://sunnah.com/abudawud:3905",
+        "https://islamweb.net/ar/fatwa/408259/%D9%87%D9%84-%D9%8A%D8%AD%D8%A8%D8%B7-%D8%B9%D9%85%D9%84-%D9%85%D9%86-%D9%82%D8%B1%D8%A3-%D8%A7%D9%84%D8%A3%D8%A8%D8%B1%D8%A7%D8%AC-%D9%84%D9%85%D8%B9%D8%B1%D9%81%D8%A9-%D8%A7%D9%84%D8%B5%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9",
+        "https://sunnah.com/muslim:2230",
+        "https://islamqa.info/ar/answers/349310",
+        "https://sunnah.com/bukhari:1303",
+        "https://sunnah.com/bukhari:1043",
+        "https://science.nasa.gov/eclipses/faq/",
+        "https://binbaz.org.sa/fatwas/13507/%D9%87%D9%84-%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF-%D9%88%D9%82%D8%AA-%D8%A7%D9%84%D8%AE%D8%B3%D9%88%D9%81-%D8%A7%D9%88-%D8%A7%D9%84%D9%83%D8%B3%D9%88%D9%81-%D9%85%D9%86-%D8%B9%D9%84%D9%85-%D8%A7%D9%84%D8%BA%D9%8A%D8%A8",
+        "https://science.nasa.gov/image-article/apod-2014-october-28-retrograde-mars/",
+        "https://www.iranicaonline.org/articles/tusi-nasir-al-din-mathematician-astronomer/",
+        "https://www.astronomy.com/wp-content/uploads/2024/01/Forer-fallacy-of-personal-validation-1949.pdf#page=2",
+        "https://pubmed.ncbi.nlm.nih.gov/18649494/",
+        "https://genus.springeropen.com/counter/pdf/10.1186/s41118-020-00103-5.pdf#page=12",
+        "https://www.dar-alifta.org/ar/Fatwa/Details/21084/%D9%85%D8%AF%D9%89-%D8%B5%D8%AD%D8%A9-%D9%85%D9%82%D9%88%D9%84%D8%A9-%D9%83%D8%B0%D8%A8-%D8%A7%D9%84%D9%85%D9%86%D8%AC%D9%85%D9%88%D9%86-%D9%88%D9%84%D9%88-%D8%B5%D8%AF%D9%82%D9%88%D8%A7",
+        "https://sunnah.com/muslim:2228a",
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura17-aya36.html"
+      ]
+    },
+    "stamp": "2026-12-28T23:24:55+01:00",
+    "html_sha256": "72beeab064dad892f10b10b1373f48b3412913c7e96a21da199378f867b6fac8",
+    "linked_from": [
+      "/articles/waqf-and-sadaqah-jariyah/",
+      "/articles/nasir-al-din-al-tusi-maragha-hulagu/",
+      "/articles/ibn-khaldun-muqaddimah-fall-of-states/"
+    ],
+    "art": {
+      "a/151.webp": "173b91554913b7f64b46d59c245c889ee6d0ae74aa9024d0f8886b95fd598fe7",
+      "a/thumbs/151-t.webp": "b97a35cb165a52ba3ac6b2c9449d288e34e1ab3721c5fbdaf73540d4f79e8a09"
+    }
   }
 ]
