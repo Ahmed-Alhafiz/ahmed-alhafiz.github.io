@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "site": "https://ahmedalhafiz.com/",
   "policy": {
     "primary_rule": "Do not publish a new URL merely to increase page count. Every indexed page must answer a distinct question, provide unique value, and disclose its evidence and review status.",
@@ -2294,12 +2294,29 @@
       ],
       "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
       "reason": "A distinct Arabic reader question with sources linked next to the evidence and a separate literary discussion."
+    },
+    {
+      "slug": "ihtikar-hoarding-food-in-islam",
+      "url": "https://ahmedalhafiz.com/articles/ihtikar-hoarding-food-in-islam/",
+      "class": "supporting_brief",
+      "book_cluster": "kitab-al-kutub",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "هل تخزين السلع حتى يرتفع سعرها احتكار؟ الفرق بين ادخار قوت البيت وحبس الطعام عن الناس، وشرح حديث «لا يحتكر إلا خاطئ» وما تكشفه أسواق الحبوب.",
+      "does_not_target": [
+        "وقائع حصار بغداد",
+        "تاريخ الأوقاف",
+        "القواعد القانونية في بلد بعينه"
+      ],
+      "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
+      "reason": "A distinct Arabic reader question with sources linked next to the evidence and a separate literary discussion."
     }
   ],
   "current_counts": {
     "pillar": 4,
     "pillar_candidate": 0,
-    "supporting_brief": 99,
+    "supporting_brief": 100,
     "literary_guide": 2,
     "hold_for_review": 0
   }

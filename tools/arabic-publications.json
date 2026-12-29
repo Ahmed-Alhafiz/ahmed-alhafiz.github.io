@@ -482,5 +482,48 @@
       "a/151.webp": "173b91554913b7f64b46d59c245c889ee6d0ae74aa9024d0f8886b95fd598fe7",
       "a/thumbs/151-t.webp": "b97a35cb165a52ba3ac6b2c9449d288e34e1ab3721c5fbdaf73540d4f79e8a09"
     }
+  },
+  {
+    "index": {
+      "slug": "ihtikar-hoarding-food-in-islam",
+      "title": "معنى الاحتكار وحكمه في الإسلام، متى يصبح تخزين الطعام حرامًا؟",
+      "summary": "هل تخزين السلع حتى يرتفع سعرها احتكار؟ الفرق بين ادخار قوت البيت وحبس الطعام عن الناس، وشرح حديث «لا يحتكر إلا خاطئ» وما تكشفه أسواق الحبوب.",
+      "type": "الاحتكار وادخار الطعام",
+      "version": "1.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "editorial_check_complete_external_review_pending",
+      "book": "kitab-al-kutub",
+      "url": "https://ahmedalhafiz.com/articles/ihtikar-hoarding-food-in-islam/",
+      "primary_sources": [
+        "https://sunnah.com/muslim:1605b",
+        "https://www.islamdoc.com/Charh-Muslim-de-Al-Nawawi/11_13427_text.pdf#page=60",
+        "https://www.dar-alifta.org/ar/Fatwa/Details/13914/%D8%AA%D8%AE%D8%B2%D9%8A%D9%86-%D8%A7%D9%84%D8%B3%D9%84%D8%B9-%D9%84%D8%A8%D9%8A%D8%B9%D9%87%D8%A7-%D8%A8%D8%A3%D9%82%D9%84-%D9%85%D9%86-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B3%D9%88%D9%82",
+        "https://sunnah.com/bukhari:5357",
+        "https://ancien-eco.univ-setif.dz/uploads/article/fichier/196/polycopieFN1.pdf#page=77",
+        "https://sunnah.com/muslim/22/161-163",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura12-aya47.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura12-aya48.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura12-aya88.html",
+        "https://www.hasbunallaah.com/wp-content/uploads/books/Arabic/fatawa-ibn-taymiah/ar_28_Fatawa_Ibn_Taymiyyah.pdf#page=76",
+        "https://sunnah.com/abudawud:3451",
+        "https://emiguel.econ.berkeley.edu/research/sell-low-and-buy-high-arbitrage-and-local-price-effects-in-kenyan-markets/",
+        "https://www.atai-research.org/wp-content/uploads/2018/12/BurkeBergquistMiguel2019.pdf#page=41",
+        "https://onlinelibrary.wiley.com/doi/10.1111/1475-5890.12271",
+        "https://sunnah.com/muslim:1728"
+      ]
+    },
+    "stamp": "2026-12-29T03:13:07+01:00",
+    "html_sha256": "72a41447d3c2b0981d16cdb5e2f911d395c47fa7d26659c0a8576b1d4c08aa0f",
+    "linked_from": [
+      "/articles/horoscopes-astronomy-and-astrology/",
+      "/articles/fall-of-baghdad-1258-ibn-al-alqami/",
+      "/articles/ibn-taymiyya-biography-prison/"
+    ],
+    "art": {
+      "a/135.webp": "705a5f75dfa5e80321948996103598260d4db40fd63db5af4ff8aeacdee55053",
+      "a/thumbs/135-t.webp": "eec9e437f89d18d50409880fe311a4212c54064acce370de3841eb5883eb63b9"
+    }
   }
 ]
