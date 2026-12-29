@@ -11,6 +11,37 @@
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
     {
+      "slug": "when-is-lying-permitted-in-islam",
+      "title": "متى يجوز الكذب في الإسلام؟ وما الفرق بين الكذب والتورية؟",
+      "summary": "هل يجوز الكذب لدفع الظلم أو للإصلاح بين الناس؟ ما حدود حديث الزوجين؟ قراءة في روايات الحديث ومعنى التورية، وما تفعله الكذبة البيضاء بثقتنا فيمن نحب.",
+      "type": "حكم الكذب والتورية",
+      "version": "1.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "editorial_check_complete_external_review_pending",
+      "book": "kitab-al-kutub",
+      "url": "https://ahmedalhafiz.com/articles/when-is-lying-permitted-in-islam/",
+      "primary_sources": [
+        "https://sunnah.com/bukhari:6094",
+        "https://riyadh.islamenc.com/ar/page/265?transes=en",
+        "https://sunnah.com/bukhari:2692",
+        "https://sunnah.com/muslim:2605a",
+        "https://sunnah.com/muslim:2605b",
+        "https://sunnah.com/tirmidhi:1939",
+        "https://justicecouncil.org/commentary/sharh-muslim/2605",
+        "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya114.html",
+        "https://sunnah.com/bukhari/56/235-238",
+        "https://sunnah.com/muslim:1731a",
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura8-aya58.html",
+        "https://sunnah.com/abudawud:3256",
+        "https://sunnah.com/muslim:1653b",
+        "https://dhadproject.org/books/nawawi-minhaj-fi-sharh-muslim/121",
+        "https://faculty.wharton.upenn.edu/wp-content/uploads/2014/12/Prosocial-Lies-OBHDP.pdf#page=14",
+        "https://bpb-us-w2.wpmucdn.com/voices.uchicago.edu/dist/c/3234/files/2023/07/10.-Paternalistic-Lies-2018.pdf#page=15"
+      ]
+    },
+    {
       "slug": "economic-inflation-why-prices-keep-rising",
       "title": "ما هو التضخم الاقتصادي؟ ولماذا ترتفع الأسعار رغم انخفاضه؟",
       "summary": "لماذا لا تنخفض الأسعار حين يتراجع معدل التضخم؟ مثال من السعودية يشرح القوة الشرائية للراتب، وتجربة نقود المغول الورقية، وحكم سداد الدَّين عند تغيّر قيمة العملة.",

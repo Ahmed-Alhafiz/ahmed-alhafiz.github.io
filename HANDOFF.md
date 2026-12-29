@@ -1,3 +1,9 @@
+# 2026-12-30 — V31 | متى يجوز الكذب في الإسلام؟ وما الفرق بين الكذب والتورية؟
+
+Base b7239e0be458d9220ff2b871f85cdc72a81cf65c. Added /articles/when-is-lying-permitted-in-islam/ as Arabic reading 27 for kitab-al-kutub. The Arabic index has 108 articles plus a separate guide. Existing article text preserved. Connected the chapter, two in-context reading lists, search, structured data, feeds and sitemap. Reused the site's existing illustration a/137.webp.
+
+Checked the distinction between the reports of Yunus and Salih in Muslim 2605, the independent narration of Asma, al-Nawawi on withheld rights and judicial oaths, and the actual samples, outcomes and comparison groups in studies 4 and 6. The fictional physician is not presented as a clinical source. Checked 16 sources. No manuscript pages or translations included. Independent specialist review pending. Confirm live article and book index after deployment. No ranking or click impact can be inferred from these technical checks. Revert the whole change to roll back.
+
 # 2026-12-30 — V30 | ما هو التضخم الاقتصادي؟ ولماذا ترتفع الأسعار رغم انخفاضه؟
 
 Base bb62de4b34fa6d7a9bd13cacfe732c637dac7f89. Added /articles/economic-inflation-why-prices-keep-rising/ as Arabic reading 26 for kitab-al-kutub. The Arabic index has 107 articles plus a separate guide. Existing article text preserved. Connected the chapter, two in-context reading lists, search, structured data, feeds and sitemap. Reused the site's existing illustration a/153.webp.
