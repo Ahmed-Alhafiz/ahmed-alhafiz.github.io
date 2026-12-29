@@ -1,3 +1,9 @@
+# 2026-12-29 — V29 | ما هي شهادة الزور؟ حكمها والفرق بينها وبين الخطأ في الشهادة
+
+Base c67eb22666c1da48b9bcb102d25b09fbeba631e4. Added /articles/false-testimony-and-eyewitness-memory/ as Arabic reading 25 for kitab-al-kutub. The Arabic index has 106 articles plus a separate guide. Existing article text preserved. Connected the chapter, two in-context reading lists, search, structured data, feeds and sitemap. Reused the site's existing illustration a/157.webp.
+
+Distinguished deliberate falsehood, inadvertent error and withholding. Checked al-Tabari’s two readings of Yusuf 81 and Ibn Qudama on handwriting. Verified the original second experiment and recalculated all rates. Distinguished initial from retrospective confidence and avoided legal procedure claims. Checked 21 sources. No manuscript pages or translations included. Independent specialist review pending. Confirm live article and book index after deployment. No ranking or click impact can be inferred from these technical checks. Revert the whole change to roll back.
+
 # 2026-12-29 — V28 | معنى الاحتكار وحكمه في الإسلام، متى يصبح تخزين الطعام حرامًا؟
 
 Base 61285febdb167a930e86d436ee5a817ee3d9ba55. Added /articles/ihtikar-hoarding-food-in-islam/ as Arabic reading 24 for kitab-al-kutub. The Arabic index has 105 articles plus a separate guide. Existing article text preserved. Connected the chapter, two in-context reading lists, search, structured data, feeds and sitemap. Reused the site's existing illustration a/135.webp.
