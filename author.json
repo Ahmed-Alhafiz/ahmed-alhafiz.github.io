@@ -1896,6 +1896,18 @@
       },
       "datePublished": "2026-12-30T00:44:29+01:00",
       "dateModified": "2026-12-30T00:44:29+01:00"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://ahmedalhafiz.com/articles/abu-bakr-al-razi-medicine-smallpox-measles/#article",
+      "headline": "من هو أبو بكر الرازي؟ وكيف فرّق بين الجدري والحصبة؟",
+      "url": "https://ahmedalhafiz.com/articles/abu-bakr-al-razi-medicine-smallpox-measles/",
+      "inLanguage": "ar",
+      "author": {
+        "@id": "https://ahmedalhafiz.com/#person"
+      },
+      "datePublished": "2026-12-30T00:53:41+01:00",
+      "dateModified": "2026-12-30T00:53:41+01:00"
     }
   ],
   "dateModified": "2026-12-28"

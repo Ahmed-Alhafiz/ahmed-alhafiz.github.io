@@ -2362,12 +2362,29 @@
       ],
       "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
       "reason": "A distinct Arabic reader question with sources linked next to the evidence and a separate literary discussion."
+    },
+    {
+      "slug": "abu-bakr-al-razi-medicine-smallpox-measles",
+      "url": "https://ahmedalhafiz.com/articles/abu-bakr-al-razi-medicine-smallpox-measles/",
+      "class": "supporting_brief",
+      "book_cluster": "kitab-al-kutub",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "من إنجازات أبي بكر الرازي إلى حكاية اللحم واختيار موقع المستشفى. ماذا كتب في الجدري والحصبة، وكيف جُمعت أوراق الحاوي، وماذا فعل حين خالف المرضى ما قرأه؟",
+      "does_not_target": [
+        "تشخيص الأمراض أو علاجها",
+        "الفتوى في اعتقاد الرازي",
+        "فخر الدين الرازي وكتبه"
+      ],
+      "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
+      "reason": "A distinct Arabic reader question with sources linked next to the evidence and a separate literary discussion."
     }
   ],
   "current_counts": {
     "pillar": 4,
     "pillar_candidate": 0,
-    "supporting_brief": 103,
+    "supporting_brief": 104,
     "literary_guide": 2,
     "hold_for_review": 0
   }

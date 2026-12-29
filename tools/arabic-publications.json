@@ -665,5 +665,52 @@
       "a/137.webp": "b5ed7d46f3fbb78ea0fae462f1e19bcf8f2a005d1b3dfd7ac0e1037181ce83e2",
       "a/thumbs/137-t.webp": "95ef93c99c38b58cf89d7850a512f2de8b265b9a47e497295af0cb3bf14d3504"
     }
+  },
+  {
+    "index": {
+      "slug": "abu-bakr-al-razi-medicine-smallpox-measles",
+      "title": "من هو أبو بكر الرازي؟ وكيف فرّق بين الجدري والحصبة؟",
+      "summary": "من إنجازات أبي بكر الرازي إلى حكاية اللحم واختيار موقع المستشفى. ماذا كتب في الجدري والحصبة، وكيف جُمعت أوراق الحاوي، وماذا فعل حين خالف المرضى ما قرأه؟",
+      "type": "أبو بكر الرازي وتاريخ الطب",
+      "version": "1.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "editorial_check_complete_external_review_pending",
+      "book": "kitab-al-kutub",
+      "url": "https://ahmedalhafiz.com/articles/abu-bakr-al-razi-medicine-smallpox-measles/",
+      "primary_sources": [
+        "https://www.nlm.nih.gov/hmd/arabic/bioR.html",
+        "https://www.iranicaonline.org/articles/hawi-medical-book/",
+        "https://plato.stanford.edu/entries/abu-bakr-al-razi/",
+        "https://plato.stanford.edu/archives/spr2025/entries/al-din-al-razi/",
+        "https://www.nlm.nih.gov/hmd/arabic/E2_E4.html",
+        "https://wellcomecollection.org/works/v52e2jfg",
+        "https://classicslaunch.org/works/al-razi-treatise-on-smallpox-and-measles/read/",
+        "https://www.who.int/emergencies/situations/smallpox/",
+        "https://www.who.int/ar/news-room/fact-sheets/detail/measles",
+        "https://www.ncbi.nlm.nih.gov/books/NBK621352/",
+        "https://www.jameslindlibrary.org/al-razi-10th-century-ce-4th-century-ah/",
+        "https://www.jameslindlibrary.org/wp-data/uploads/2018/07/J-R-Soc-Med-2019-04-Pormann-160-163.pdf#page=1",
+        "https://www.bmj.com/content/389/bmj-2024-081124",
+        "https://www.jameslindlibrary.org/al-razi-10th-century-ce/",
+        "https://www.jameslindlibrary.org/articles/qualifying-and-quantifying-medical-uncertainty-in-10th-century-baghdad-abu-bakr-al-razi/",
+        "https://sunnah.com/muslim:2204",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura17-aya36.html",
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya135.html",
+        "https://www.who.int/ar/news-room/fact-sheets/detail/meningitis"
+      ]
+    },
+    "stamp": "2026-12-30T00:53:41+01:00",
+    "html_sha256": "4febcaee609056179dad08e8e635dcbc1a99d483bc8ed83aadf96ae2085beb52",
+    "linked_from": [
+      "/articles/when-is-lying-permitted-in-islam/",
+      "/articles/house-of-wisdom-baghdad-tigris-ink/",
+      "/articles/nasir-al-din-al-tusi-maragha-hulagu/"
+    ],
+    "art": {
+      "a/132.webp": "9a891fd989b3ca8b7cdc3b7dd918fbda40ad5fc19f70bdcf419989a52a1286d8",
+      "a/thumbs/132-t.webp": "d8286284e48618a75888b5af95d51e3a004e918ad49e7b440fa871e77c8e6421"
+    }
   }
 ]

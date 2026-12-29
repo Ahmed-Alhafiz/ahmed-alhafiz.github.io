@@ -1,3 +1,9 @@
+# 2026-12-30 — V32 | من هو أبو بكر الرازي؟ وكيف فرّق بين الجدري والحصبة؟
+
+Base 06088d8b684f19ff9df1ad5f25a4b60f0e4e1eec. Added /articles/abu-bakr-al-razi-medicine-smallpox-measles/ as Arabic reading 28 for kitab-al-kutub. The Arabic index has 109 articles plus a separate guide. Existing article text preserved. Connected the chapter, two in-context reading lists, search, structured data, feeds and sitemap. Reused the site's existing illustration a/132.webp.
+
+Checked the separate evidence for the Hāwī and Doubts about Galen, folio numbering in MS A 17, Greenhill chapter III, the chronological objection in Ibn Abī Uṣaybiʿa, and the difference between a historical comparison and evidence of efficacy. Rechecked the attribution of the fourth case and the 300 of roughly 2,000 observations. Checked 19 sources. No manuscript pages or translations included. Independent specialist review pending. Confirm live article and book index after deployment. No ranking or click impact can be inferred from these technical checks. Revert the whole change to roll back.
+
 # 2026-12-30 — V31 | متى يجوز الكذب في الإسلام؟ وما الفرق بين الكذب والتورية؟
 
 Base b7239e0be458d9220ff2b871f85cdc72a81cf65c. Added /articles/when-is-lying-permitted-in-islam/ as Arabic reading 27 for kitab-al-kutub. The Arabic index has 108 articles plus a separate guide. Existing article text preserved. Connected the chapter, two in-context reading lists, search, structured data, feeds and sitemap. Reused the site's existing illustration a/137.webp.
