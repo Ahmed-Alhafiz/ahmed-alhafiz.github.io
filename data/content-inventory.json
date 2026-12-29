@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "site": "https://ahmedalhafiz.com/",
   "policy": {
     "primary_rule": "Do not publish a new URL merely to increase page count. Every indexed page must answer a distinct question, provide unique value, and disclose its evidence and review status.",
@@ -2328,12 +2328,29 @@
       ],
       "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
       "reason": "A distinct Arabic reader question with sources linked next to the evidence and a separate literary discussion."
+    },
+    {
+      "slug": "economic-inflation-why-prices-keep-rising",
+      "url": "https://ahmedalhafiz.com/articles/economic-inflation-why-prices-keep-rising/",
+      "class": "supporting_brief",
+      "book_cluster": "kitab-al-kutub",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "لماذا لا تنخفض الأسعار حين يتراجع معدل التضخم؟ مثال من السعودية يشرح القوة الشرائية للراتب، وتجربة نقود المغول الورقية، وحكم سداد الدَّين عند تغيّر قيمة العملة.",
+      "does_not_target": [
+        "حكم الاحتكار والتسعير",
+        "الاستثمار والتنبؤ باتجاه الأسعار",
+        "الحكم في منازعة مالية بعينها"
+      ],
+      "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
+      "reason": "A distinct Arabic reader question with sources linked next to the evidence and a separate literary discussion."
     }
   ],
   "current_counts": {
     "pillar": 4,
     "pillar_candidate": 0,
-    "supporting_brief": 101,
+    "supporting_brief": 102,
     "literary_guide": 2,
     "hold_for_review": 0
   }

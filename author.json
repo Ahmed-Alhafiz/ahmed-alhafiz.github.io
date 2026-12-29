@@ -1872,6 +1872,18 @@
       },
       "datePublished": "2026-12-29T03:34:27+01:00",
       "dateModified": "2026-12-29T03:34:27+01:00"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://ahmedalhafiz.com/articles/economic-inflation-why-prices-keep-rising/#article",
+      "headline": "ما هو التضخم الاقتصادي؟ ولماذا ترتفع الأسعار رغم انخفاضه؟",
+      "url": "https://ahmedalhafiz.com/articles/economic-inflation-why-prices-keep-rising/",
+      "inLanguage": "ar",
+      "author": {
+        "@id": "https://ahmedalhafiz.com/#person"
+      },
+      "datePublished": "2026-12-30T00:35:28+01:00",
+      "dateModified": "2026-12-30T00:35:28+01:00"
     }
   ],
   "dateModified": "2026-12-28"

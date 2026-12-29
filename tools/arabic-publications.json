@@ -574,5 +574,52 @@
       "a/157.webp": "c7b4538e87e407b69d100612991139088237c3ff0e3c7c528130ec3109dcaba7",
       "a/thumbs/157-t.webp": "660b27c1ef2269c1efa9c2e17cbf0725e45110d750e7ba93a9c6e7144fbcab1a"
     }
+  },
+  {
+    "index": {
+      "slug": "economic-inflation-why-prices-keep-rising",
+      "title": "ما هو التضخم الاقتصادي؟ ولماذا ترتفع الأسعار رغم انخفاضه؟",
+      "summary": "لماذا لا تنخفض الأسعار حين يتراجع معدل التضخم؟ مثال من السعودية يشرح القوة الشرائية للراتب، وتجربة نقود المغول الورقية، وحكم سداد الدَّين عند تغيّر قيمة العملة.",
+      "type": "التضخم والقوة الشرائية",
+      "version": "1.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "editorial_check_complete_external_review_pending",
+      "book": "kitab-al-kutub",
+      "url": "https://ahmedalhafiz.com/articles/economic-inflation-why-prices-keep-rising/",
+      "primary_sources": [
+        "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/inflation",
+        "https://www.stlouisfed.org/open-vault/2023/august/explaining-inflation-disinflation-deflation",
+        "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_inflation.en.html",
+        "https://www.stats.gov.sa/documents/20117/2435267/CPI%2BOct%2B2025-EN%2B%281%29.pdf/cff3cb5d-39d2-7484-246a-36a4f48f8604?t=1762948475866#page=1",
+        "https://www.stats.gov.sa/documents/20117/2435267/CPI%2BNov%2B2025-EN.pdf/88386cb6-37cd-5b83-2b0f-eadc6a091b2c?t=1765773711103#page=1",
+        "https://www.ecb.europa.eu/pub/pdf/other/mb200812_focus06.en.pdf#page=1",
+        "https://www.bls.gov/opub/btn/volume-12/measuring-shrinkflation-and-its-impact-on-inflation.htm",
+        "https://www.bankofengland.co.uk/explainers/how-do-we-know-how-much-money-to-print",
+        "https://www.bankofengland.co.uk/explainers/how-is-money-created",
+        "https://www.iranicaonline.org/articles/cav-cao-from-chinese-chao-paper-money-assignat-mathews-chinese-english-dictionary-no/",
+        "https://www.columbia.edu/cu/lweb/digital/collections/cul/texts/ldpd_5779055_000/pages/ldpd_5779055_000_00000064.html",
+        "https://www.iranicaonline.org/articles/cap-print-printing-a-persian-word-probably-derived-from-hindi-chapna-to-print-see-turner-no/",
+        "https://onlinelibrary.wiley.com/doi/10.1111/ehr.13305",
+        "https://iifa-aifi.org/ar/1679.html",
+        "https://iifa-aifi.org/ar/1754.html",
+        "https://iifa-aifi.org/ar/5209.html",
+        "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya282.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya280.html",
+        "https://sunnah.com/bukhari:2400"
+      ]
+    },
+    "stamp": "2026-12-30T00:35:28+01:00",
+    "html_sha256": "33edcf9f0cdedfd4ba6e924c873b6d452d35bf79d30455cc3d63b7beda3eec0c",
+    "linked_from": [
+      "/articles/false-testimony-and-eyewitness-memory/",
+      "/articles/how-mongols-converted-to-islam/",
+      "/articles/ibn-khaldun-muqaddimah-fall-of-states/"
+    ],
+    "art": {
+      "a/153.webp": "b72b2cb8764d987ebb560e2bc08d620eeb7743c7c90a2a27a0bbf8660ccb5c3a",
+      "a/thumbs/153-t.webp": "f8f5cf8a890cfd8231c5cd5c099faa2f40fd7c66fdfcf27495531589653a932a"
+    }
   }
 ]
