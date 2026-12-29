@@ -11,6 +11,40 @@
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
     {
+      "slug": "abu-bakr-al-razi-medicine-smallpox-measles",
+      "title": "من هو أبو بكر الرازي؟ وكيف فرّق بين الجدري والحصبة؟",
+      "summary": "من إنجازات أبي بكر الرازي إلى حكاية اللحم واختيار موقع المستشفى. ماذا كتب في الجدري والحصبة، وكيف جُمعت أوراق الحاوي، وماذا فعل حين خالف المرضى ما قرأه؟",
+      "type": "أبو بكر الرازي وتاريخ الطب",
+      "version": "1.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "editorial_check_complete_external_review_pending",
+      "book": "kitab-al-kutub",
+      "url": "https://ahmedalhafiz.com/articles/abu-bakr-al-razi-medicine-smallpox-measles/",
+      "primary_sources": [
+        "https://www.nlm.nih.gov/hmd/arabic/bioR.html",
+        "https://www.iranicaonline.org/articles/hawi-medical-book/",
+        "https://plato.stanford.edu/entries/abu-bakr-al-razi/",
+        "https://plato.stanford.edu/archives/spr2025/entries/al-din-al-razi/",
+        "https://www.nlm.nih.gov/hmd/arabic/E2_E4.html",
+        "https://wellcomecollection.org/works/v52e2jfg",
+        "https://classicslaunch.org/works/al-razi-treatise-on-smallpox-and-measles/read/",
+        "https://www.who.int/emergencies/situations/smallpox/",
+        "https://www.who.int/ar/news-room/fact-sheets/detail/measles",
+        "https://www.ncbi.nlm.nih.gov/books/NBK621352/",
+        "https://www.jameslindlibrary.org/al-razi-10th-century-ce-4th-century-ah/",
+        "https://www.jameslindlibrary.org/wp-data/uploads/2018/07/J-R-Soc-Med-2019-04-Pormann-160-163.pdf#page=1",
+        "https://www.bmj.com/content/389/bmj-2024-081124",
+        "https://www.jameslindlibrary.org/al-razi-10th-century-ce/",
+        "https://www.jameslindlibrary.org/articles/qualifying-and-quantifying-medical-uncertainty-in-10th-century-baghdad-abu-bakr-al-razi/",
+        "https://sunnah.com/muslim:2204",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura17-aya36.html",
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya135.html",
+        "https://www.who.int/ar/news-room/fact-sheets/detail/meningitis"
+      ]
+    },
+    {
       "slug": "when-is-lying-permitted-in-islam",
       "title": "متى يجوز الكذب في الإسلام؟ وما الفرق بين الكذب والتورية؟",
       "summary": "هل يجوز الكذب لدفع الظلم أو للإصلاح بين الناس؟ ما حدود حديث الزوجين؟ قراءة في روايات الحديث ومعنى التورية، وما تفعله الكذبة البيضاء بثقتنا فيمن نحب.",
