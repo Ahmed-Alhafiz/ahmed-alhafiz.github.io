@@ -7,9 +7,43 @@
     "profile": "https://ahmedalhafiz.com/about/"
   },
   "review_register": "https://ahmedalhafiz.com/research-status/",
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
+    {
+      "slug": "economic-inflation-why-prices-keep-rising",
+      "title": "ما هو التضخم الاقتصادي؟ ولماذا ترتفع الأسعار رغم انخفاضه؟",
+      "summary": "لماذا لا تنخفض الأسعار حين يتراجع معدل التضخم؟ مثال من السعودية يشرح القوة الشرائية للراتب، وتجربة نقود المغول الورقية، وحكم سداد الدَّين عند تغيّر قيمة العملة.",
+      "type": "التضخم والقوة الشرائية",
+      "version": "1.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "editorial_check_complete_external_review_pending",
+      "book": "kitab-al-kutub",
+      "url": "https://ahmedalhafiz.com/articles/economic-inflation-why-prices-keep-rising/",
+      "primary_sources": [
+        "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/inflation",
+        "https://www.stlouisfed.org/open-vault/2023/august/explaining-inflation-disinflation-deflation",
+        "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_inflation.en.html",
+        "https://www.stats.gov.sa/documents/20117/2435267/CPI%2BOct%2B2025-EN%2B%281%29.pdf/cff3cb5d-39d2-7484-246a-36a4f48f8604?t=1762948475866#page=1",
+        "https://www.stats.gov.sa/documents/20117/2435267/CPI%2BNov%2B2025-EN.pdf/88386cb6-37cd-5b83-2b0f-eadc6a091b2c?t=1765773711103#page=1",
+        "https://www.ecb.europa.eu/pub/pdf/other/mb200812_focus06.en.pdf#page=1",
+        "https://www.bls.gov/opub/btn/volume-12/measuring-shrinkflation-and-its-impact-on-inflation.htm",
+        "https://www.bankofengland.co.uk/explainers/how-do-we-know-how-much-money-to-print",
+        "https://www.bankofengland.co.uk/explainers/how-is-money-created",
+        "https://www.iranicaonline.org/articles/cav-cao-from-chinese-chao-paper-money-assignat-mathews-chinese-english-dictionary-no/",
+        "https://www.columbia.edu/cu/lweb/digital/collections/cul/texts/ldpd_5779055_000/pages/ldpd_5779055_000_00000064.html",
+        "https://www.iranicaonline.org/articles/cap-print-printing-a-persian-word-probably-derived-from-hindi-chapna-to-print-see-turner-no/",
+        "https://onlinelibrary.wiley.com/doi/10.1111/ehr.13305",
+        "https://iifa-aifi.org/ar/1679.html",
+        "https://iifa-aifi.org/ar/1754.html",
+        "https://iifa-aifi.org/ar/5209.html",
+        "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya282.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya280.html",
+        "https://sunnah.com/bukhari:2400"
+      ]
+    },
     {
       "slug": "false-testimony-and-eyewitness-memory",
       "title": "ما هي شهادة الزور؟ حكمها والفرق بينها وبين الخطأ في الشهادة",

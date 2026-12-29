@@ -1,3 +1,9 @@
+# 2026-12-30 — V30 | ما هو التضخم الاقتصادي؟ ولماذا ترتفع الأسعار رغم انخفاضه؟
+
+Base bb62de4b34fa6d7a9bd13cacfe732c637dac7f89. Added /articles/economic-inflation-why-prices-keep-rising/ as Arabic reading 26 for kitab-al-kutub. The Arabic index has 107 articles plus a separate guide. Existing article text preserved. Connected the chapter, two in-context reading lists, search, structured data, feeds and sitemap. Reused the site's existing illustration a/153.webp.
+
+Reconciled the October and November 2025 Saudi CPI bulletins and independently recalculated the household examples. Distinguished the price level from annual and monthly changes, the Tabriz narrative from modern data, and contractual indexation from a later settlement under IIFA resolution 231. Checked 19 sources. No manuscript pages or translations included. Independent specialist review pending. Confirm live article and book index after deployment. No ranking or click impact can be inferred from these technical checks. Revert the whole change to roll back.
+
 # 2026-12-29 — V29 | ما هي شهادة الزور؟ حكمها والفرق بينها وبين الخطأ في الشهادة
 
 Base c67eb22666c1da48b9bcb102d25b09fbeba631e4. Added /articles/false-testimony-and-eyewitness-memory/ as Arabic reading 25 for kitab-al-kutub. The Arabic index has 106 articles plus a separate guide. Existing article text preserved. Connected the chapter, two in-context reading lists, search, structured data, feeds and sitemap. Reused the site's existing illustration a/157.webp.
