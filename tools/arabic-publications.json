@@ -525,5 +525,54 @@
       "a/135.webp": "705a5f75dfa5e80321948996103598260d4db40fd63db5af4ff8aeacdee55053",
       "a/thumbs/135-t.webp": "eec9e437f89d18d50409880fe311a4212c54064acce370de3841eb5883eb63b9"
     }
+  },
+  {
+    "index": {
+      "slug": "false-testimony-and-eyewitness-memory",
+      "title": "ما هي شهادة الزور؟ حكمها والفرق بينها وبين الخطأ في الشهادة",
+      "summary": "هل يأثم الشاهد إذا أخطأ وهو يظن أنه صادق؟ حكم شهادة الزور وكتمان الشهادة وكيف يتوب من شهد بالباطل، وما الذي قد يضيفه سؤال واحد إلى ذاكرة الشاهد.",
+      "type": "شهادة الزور وذاكرة الشاهد",
+      "version": "1.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "editorial_check_complete_external_review_pending",
+      "book": "kitab-al-kutub",
+      "url": "https://ahmedalhafiz.com/articles/false-testimony-and-eyewitness-memory/",
+      "primary_sources": [
+        "https://sunnah.com/bukhari:5976",
+        "https://dorar.net/feqhia/13463/%D8%A7%D9%84%D9%85%D8%B7%D9%84%D8%A8-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D8%AA%D8%B9%D8%B1%D9%8A%D9%81-%D8%B4%D9%87%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%B2%D9%88%D8%B1",
+        "https://babelmadina.com/livre/s_fmughni/7177",
+        "https://sunnah.com/muslim:126",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura17-aya36.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura12-aya70.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura12-aya76.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura12-aya81.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya135.html",
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura5-aya8.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya283.html",
+        "https://babelmadina.com/livre/s_fmughni/7178",
+        "https://theunconsciouscurriculum.com/wp-content/uploads/2016/01/loftus-original.pdf#page=4",
+        "https://www.researchgate.net/publication/232449763_Good_you_identified_the_suspect_Feedback_to_eyewitnesses_distorts_their_reports_of_the_witnessing_experience",
+        "https://www.nationalacademies.org/read/18891/chapter/8",
+        "https://pubmed.ncbi.nlm.nih.gov/28395650/",
+        "https://sunnah.com/bukhari:2680",
+        "https://www.dar-alifta.org/ar/fatwa/details/16645/%D8%A7%D9%84%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1-%D9%85%D9%86-%D8%B4%D9%87%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%B2%D9%88%D8%B1-%D9%88%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B6-%D8%B9%D9%84%D9%8A%D9%87%D8%A7",
+        "https://binbaz.org.sa/fatwas/10102/%D9%83%D9%81%D8%A7%D8%B1%D8%A9-%D9%85%D9%86-%D8%B4%D9%87%D8%AF-%D8%A8%D8%A7%D9%84%D8%B2%D9%88%D8%B1",
+        "https://sunnah.com/bukhari:2449",
+        "https://babelmadina.com/livre/s_fmajfatawa/946"
+      ]
+    },
+    "stamp": "2026-12-29T03:34:27+01:00",
+    "html_sha256": "57cdcf11627b549d1a39990a738a1e5d34c088d7f5717c9ce9db706e10c253a7",
+    "linked_from": [
+      "/articles/ihtikar-hoarding-food-in-islam/",
+      "/articles/battle-of-ayn-jalut/",
+      "/articles/ibn-kathir-al-bidaya-wal-nihaya/"
+    ],
+    "art": {
+      "a/157.webp": "c7b4538e87e407b69d100612991139088237c3ff0e3c7c528130ec3109dcaba7",
+      "a/thumbs/157-t.webp": "660b27c1ef2269c1efa9c2e17cbf0725e45110d750e7ba93a9c6e7144fbcab1a"
+    }
   }
 ]
