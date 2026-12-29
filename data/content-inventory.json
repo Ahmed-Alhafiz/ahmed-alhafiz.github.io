@@ -2345,12 +2345,29 @@
       ],
       "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
       "reason": "A distinct Arabic reader question with sources linked next to the evidence and a separate literary discussion."
+    },
+    {
+      "slug": "when-is-lying-permitted-in-islam",
+      "url": "https://ahmedalhafiz.com/articles/when-is-lying-permitted-in-islam/",
+      "class": "supporting_brief",
+      "book_cluster": "kitab-al-kutub",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "هل يجوز الكذب لدفع الظلم أو للإصلاح بين الناس؟ ما حدود حديث الزوجين؟ قراءة في روايات الحديث ومعنى التورية، وما تفعله الكذبة البيضاء بثقتنا فيمن نحب.",
+      "does_not_target": [
+        "حكم شهادة الزور وحال الشاهد المخطئ",
+        "التشخيص الطبّي والإفتاء في واقعة فردية",
+        "طرق الخداع أو إسقاط حقوق الناس"
+      ],
+      "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
+      "reason": "A distinct Arabic reader question with sources linked next to the evidence and a separate literary discussion."
     }
   ],
   "current_counts": {
     "pillar": 4,
     "pillar_candidate": 0,
-    "supporting_brief": 102,
+    "supporting_brief": 103,
     "literary_guide": 2,
     "hold_for_review": 0
   }

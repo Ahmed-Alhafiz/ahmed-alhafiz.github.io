@@ -621,5 +621,49 @@
       "a/153.webp": "b72b2cb8764d987ebb560e2bc08d620eeb7743c7c90a2a27a0bbf8660ccb5c3a",
       "a/thumbs/153-t.webp": "f8f5cf8a890cfd8231c5cd5c099faa2f40fd7c66fdfcf27495531589653a932a"
     }
+  },
+  {
+    "index": {
+      "slug": "when-is-lying-permitted-in-islam",
+      "title": "متى يجوز الكذب في الإسلام؟ وما الفرق بين الكذب والتورية؟",
+      "summary": "هل يجوز الكذب لدفع الظلم أو للإصلاح بين الناس؟ ما حدود حديث الزوجين؟ قراءة في روايات الحديث ومعنى التورية، وما تفعله الكذبة البيضاء بثقتنا فيمن نحب.",
+      "type": "حكم الكذب والتورية",
+      "version": "1.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "editorial_check_complete_external_review_pending",
+      "book": "kitab-al-kutub",
+      "url": "https://ahmedalhafiz.com/articles/when-is-lying-permitted-in-islam/",
+      "primary_sources": [
+        "https://sunnah.com/bukhari:6094",
+        "https://riyadh.islamenc.com/ar/page/265?transes=en",
+        "https://sunnah.com/bukhari:2692",
+        "https://sunnah.com/muslim:2605a",
+        "https://sunnah.com/muslim:2605b",
+        "https://sunnah.com/tirmidhi:1939",
+        "https://justicecouncil.org/commentary/sharh-muslim/2605",
+        "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya114.html",
+        "https://sunnah.com/bukhari/56/235-238",
+        "https://sunnah.com/muslim:1731a",
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura8-aya58.html",
+        "https://sunnah.com/abudawud:3256",
+        "https://sunnah.com/muslim:1653b",
+        "https://dhadproject.org/books/nawawi-minhaj-fi-sharh-muslim/121",
+        "https://faculty.wharton.upenn.edu/wp-content/uploads/2014/12/Prosocial-Lies-OBHDP.pdf#page=14",
+        "https://bpb-us-w2.wpmucdn.com/voices.uchicago.edu/dist/c/3234/files/2023/07/10.-Paternalistic-Lies-2018.pdf#page=15"
+      ]
+    },
+    "stamp": "2026-12-30T00:44:29+01:00",
+    "html_sha256": "fde6afcee45fbd7eef598aa534b5e71f5633b58523f4d0f0d2a586fbdcfff434",
+    "linked_from": [
+      "/articles/economic-inflation-why-prices-keep-rising/",
+      "/articles/false-testimony-and-eyewitness-memory/",
+      "/articles/battle-of-shaqhab-ibn-taymiyya-ramadan/"
+    ],
+    "art": {
+      "a/137.webp": "b5ed7d46f3fbb78ea0fae462f1e19bcf8f2a005d1b3dfd7ac0e1037181ce83e2",
+      "a/thumbs/137-t.webp": "95ef93c99c38b58cf89d7850a512f2de8b265b9a47e497295af0cb3bf14d3504"
+    }
   }
 ]
