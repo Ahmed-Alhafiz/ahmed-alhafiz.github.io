@@ -7,9 +7,39 @@
     "profile": "https://ahmedalhafiz.com/about/"
   },
   "review_register": "https://ahmedalhafiz.com/research-status/",
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
+    {
+      "slug": "ihtikar-hoarding-food-in-islam",
+      "title": "معنى الاحتكار وحكمه في الإسلام، متى يصبح تخزين الطعام حرامًا؟",
+      "summary": "هل تخزين السلع حتى يرتفع سعرها احتكار؟ الفرق بين ادخار قوت البيت وحبس الطعام عن الناس، وشرح حديث «لا يحتكر إلا خاطئ» وما تكشفه أسواق الحبوب.",
+      "type": "الاحتكار وادخار الطعام",
+      "version": "1.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "editorial_check_complete_external_review_pending",
+      "book": "kitab-al-kutub",
+      "url": "https://ahmedalhafiz.com/articles/ihtikar-hoarding-food-in-islam/",
+      "primary_sources": [
+        "https://sunnah.com/muslim:1605b",
+        "https://www.islamdoc.com/Charh-Muslim-de-Al-Nawawi/11_13427_text.pdf#page=60",
+        "https://www.dar-alifta.org/ar/Fatwa/Details/13914/%D8%AA%D8%AE%D8%B2%D9%8A%D9%86-%D8%A7%D9%84%D8%B3%D9%84%D8%B9-%D9%84%D8%A8%D9%8A%D8%B9%D9%87%D8%A7-%D8%A8%D8%A3%D9%82%D9%84-%D9%85%D9%86-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B3%D9%88%D9%82",
+        "https://sunnah.com/bukhari:5357",
+        "https://ancien-eco.univ-setif.dz/uploads/article/fichier/196/polycopieFN1.pdf#page=77",
+        "https://sunnah.com/muslim/22/161-163",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura12-aya47.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura12-aya48.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura12-aya88.html",
+        "https://www.hasbunallaah.com/wp-content/uploads/books/Arabic/fatawa-ibn-taymiah/ar_28_Fatawa_Ibn_Taymiyyah.pdf#page=76",
+        "https://sunnah.com/abudawud:3451",
+        "https://emiguel.econ.berkeley.edu/research/sell-low-and-buy-high-arbitrage-and-local-price-effects-in-kenyan-markets/",
+        "https://www.atai-research.org/wp-content/uploads/2018/12/BurkeBergquistMiguel2019.pdf#page=41",
+        "https://onlinelibrary.wiley.com/doi/10.1111/1475-5890.12271",
+        "https://sunnah.com/muslim:1728"
+      ]
+    },
     {
       "slug": "horoscopes-astronomy-and-astrology",
       "title": "هل الأبراج حرام؟ حكم قراءتها للتسلية والفرق بين الفلك والتنجيم",

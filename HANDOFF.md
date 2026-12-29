@@ -1,3 +1,9 @@
+# 2026-12-29 — V28 | معنى الاحتكار وحكمه في الإسلام، متى يصبح تخزين الطعام حرامًا؟
+
+Base 61285febdb167a930e86d436ee5a817ee3d9ba55. Added /articles/ihtikar-hoarding-food-in-islam/ as Arabic reading 24 for kitab-al-kutub. The Arabic index has 105 articles plus a separate guide. Existing article text preserved. Connected the chapter, two in-context reading lists, search, structured data, feeds and sitemap. Reused the site's existing illustration a/135.webp.
+
+Distinguished price rises and supply restrictions, legal scholarship and economic market structure. Reviewed the Kenya price table including the alternative inference method and the UK household purchase findings. Fictional scenes and calculations are explicitly distinguished from recorded history and data. Checked 15 sources. No manuscript pages or translations included. Independent specialist review pending. Confirm live article and book index after deployment. No ranking or click impact can be inferred from these technical checks. Revert the whole change to roll back.
+
 # 2026-12-28 — V27 | Horoscopes, astronomy and astrology
 
 Base 7ddda7697335c74be766c16321fffbfcbd5c6d82. Added /articles/horoscopes-astronomy-and-astrology/ as the 23rd Arabic Kitab al-Kutub article. The Arabic index has 104 articles and one guide. Related links from the waqf, Tusi and Ibn Khaldun pages leave their existing prose intact. Reused the site's domes and planetary paths illustration.
