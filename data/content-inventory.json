@@ -2413,12 +2413,29 @@
       ],
       "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
       "reason": "A distinct Arabic reader question with sources linked next to the evidence and a separate literary discussion."
+    },
+    {
+      "slug": "qarmatians-black-stone-mecca",
+      "url": "https://ahmedalhafiz.com/articles/qarmatians-black-stone-mecca/",
+      "class": "supporting_brief",
+      "book_cluster": "juhayman",
+      "languages": [
+        "ar"
+      ],
+      "primary_intent": "كيف حجّ الناس والحجر الأسود غائب؟ قصة أبي طاهر الجنّابي وقرامطة البحرين، وما تكشفه أخبار الكوفة ومكة عن مدة غياب الحجر والخلاف في فديته.",
+      "does_not_target": [
+        "سرد حادثة الحرم في ١٩٧٩",
+        "أحكام الحجّ المفصّلة",
+        "حصر الفرق الإسماعيلية"
+      ],
+      "next_action": "observe_search_queries_after_publication_and_seek_specialist_review",
+      "reason": "A distinct Arabic reader question with sources linked next to the evidence and a separate literary discussion."
     }
   ],
   "current_counts": {
     "pillar": 4,
     "pillar_candidate": 0,
-    "supporting_brief": 106,
+    "supporting_brief": 107,
     "literary_guide": 2,
     "hold_for_review": 0
   }
