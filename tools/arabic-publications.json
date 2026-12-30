@@ -856,5 +856,55 @@
       "a/138.webp": "12a664ba2aa0e5280145a20eddfd320524c458ffb9696174f6e1f7258103373c",
       "a/thumbs/138-t.webp": "a1d06215250f00debbce80fc094a79d612d007332446fa4bf92bc2dedb13a877"
     }
+  },
+  {
+    "index": {
+      "slug": "battle-of-siffin-ali-muawiya-arbitration",
+      "title": "معركة صفّين، لماذا اقتتل عليّ ومعاوية؟ وهل خُدع أبو موسى الأشعري؟",
+      "summary": "ما سبب معركة صفين ومن انتصر فيها؟ من مقتل عمار بن ياسر ورفع المصاحف إلى صحيفة التحكيم، وما يثبت من قصة أبي موسى الأشعري وعمرو بن العاص.",
+      "type": "معركة صفّين والتحكيم",
+      "version": "1.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "editorial_check_complete_external_review_pending",
+      "book": "juhayman",
+      "url": "https://ahmedalhafiz.com/articles/battle-of-siffin-ali-muawiya-arbitration/",
+      "primary_sources": [
+        "https://ar.wikisource.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3",
+        "https://doi.org/10.1093/jis/etac001",
+        "https://dorar.net/history/event/246",
+        "https://islamansiklopedisi.org.tr/siffin-savasi",
+        "https://awkafonline.gov.eg/content-sections/98/7169/%D9%85%D9%88%D9%82%D8%B9%D8%A9-%D8%B5%D9%90%D9%81%D9%91%D9%90%D9%8A%D9%86",
+        "https://sunnah.com/bukhari:2812",
+        "https://sunnah.com/muslim:2916a",
+        "https://khzanah.com/books/1711/text/ar/349",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura49-aya9.html",
+        "https://sunnah.com/muslim:1065b",
+        "https://sunnah.com/muslim:1066g",
+        "https://sunnah.com/muslim:1783a",
+        "https://sunnah.com/bukhari:3181",
+        "https://sunnah.com/bukhari:2731",
+        "https://islamqa.info/ar/answers/278162",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura12-aya40.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura5-aya95.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya35.html",
+        "https://sunnah.com/bukhari:2704",
+        "https://dorar.net/aqeeda/3337/%D8%A7%D9%84%D9%81%D8%B1%D8%B9-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3-%D8%AE%D9%84%D8%A7%D9%81%D8%A9-%D8%A7%D9%84%D8%AD%D8%B3%D9%86-%D8%A8%D9%86-%D8%B9%D9%84%D9%8A-%D8%B1%D8%B6%D9%8A-%D8%A7%D9%84%D9%84%D9%87-%D8%B9%D9%86%D9%87",
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0309848",
+        "https://sunnah.com/bukhari:2810"
+      ]
+    },
+    "stamp": "2026-12-30T10:45:43+01:00",
+    "html_sha256": "85df1f17a4592036254c4e3c2bc8a229b4c365f01ce24ef3e5baf56c5d3437d9",
+    "linked_from": [
+      "/articles/saved-sect-hadith/",
+      "/articles/who-are-the-kharijites/",
+      "/articles/abdullah-ibn-saba/"
+    ],
+    "art": {
+      "a/149.webp": "80049cf4a1353dddf5f833978b02394a882bc5c52e5aad94a93dffed432d7089",
+      "a/thumbs/149-t.webp": "c627764b85710273dc3eb220cd8ce80087bc5955228b5b371db9f1829d41a341"
+    }
   }
 ]
