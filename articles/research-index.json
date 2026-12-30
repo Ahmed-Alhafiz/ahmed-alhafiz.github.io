@@ -11,6 +11,38 @@
   "disclaimer": "Author-led independent publication. Review status is explicit per item; inclusion does not imply peer review.",
   "items": [
     {
+      "slug": "marwan-ii-last-umayyad-caliph-battle-of-zab",
+      "title": "مروان بن محمد، كيف هُزم آخر خلفاء الدولة الأموية في معركة الزاب؟",
+      "summary": "لماذا سقطت الدولة الأموية سنة ١٣٢هـ؟ من حرّان إلى الزاب وبوصير، ما تقوله روايات الجسر ونقود الكوفة عن مروان بن محمد، ومن كان آخر الخلفاء الأمويين في الأندلس؟",
+      "type": "سقوط الدولة الأموية",
+      "version": "1.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "editorial_check_complete_external_review_pending",
+      "book": "kitab-al-kutub",
+      "url": "https://ahmedalhafiz.com/articles/marwan-ii-last-umayyad-caliph-battle-of-zab/",
+      "primary_sources": [
+        "https://islamansiklopedisi.org.tr/mervan-ii",
+        "https://islamansiklopedisi.org.tr/ebul-abbas-es-seffah",
+        "https://scribetools.com/ar/library/sira-history/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A/trm07-f8f12063/text/0022",
+        "https://scribetools.com/ar/library/sira-history/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A/trm07-f8f12063/text/0023",
+        "https://www.iranicaonline.org/articles/abu-moslem-abd-al-rahman-b/",
+        "https://islamansiklopedisi.org.tr/abdullah-b-ali-b-abdullah",
+        "https://www.iranicaonline.org/articles/abu-awn-abd-al-malek-b/",
+        "https://hcr.ashmus.ox.ac.uk/coin/hcr10033",
+        "https://hcr.ashmus.ox.ac.uk/coin/hcr10810",
+        "https://hcr.ashmus.ox.ac.uk/coin/hcr10811",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura8-aya46.html",
+        "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya50.html",
+        "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya249.html",
+        "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya251.html",
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura5-aya8.html",
+        "https://www.metmuseum.org/essays/the-art-of-the-umayyad-period-in-spain-711-1031",
+        "https://islamansiklopedisi.org.tr/hisam-iii"
+      ]
+    },
+    {
       "slug": "abu-bakr-al-razi-medicine-smallpox-measles",
       "title": "من هو أبو بكر الرازي؟ وكيف فرّق بين الجدري والحصبة؟",
       "summary": "من إنجازات أبي بكر الرازي إلى حكاية اللحم واختيار موقع المستشفى. ماذا كتب في الجدري والحصبة، وكيف جُمعت أوراق الحاوي، وماذا فعل حين خالف المرضى ما قرأه؟",

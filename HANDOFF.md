@@ -1,3 +1,9 @@
+# 2026-12-30 — V33 | مروان بن محمد، كيف هُزم آخر خلفاء الدولة الأموية في معركة الزاب؟
+
+Base 7babb5b46150a80f617d34530a8fb58b34042896. Added /articles/marwan-ii-last-umayyad-caliph-battle-of-zab/ as Arabic reading 29 for kitab-al-kutub. The Arabic index has 110 articles plus a separate guide. Existing article text preserved. Connected the chapter, two in-context reading lists, search, structured data, feeds and sitemap. Reused the site's existing illustration a/148.webp.
+
+Distinguished the two bridges and the reports of 12,000 and 20,000. Checked the Umayyad and Abbasid coin records dated AH 132 and the inconsistent mint translation in HCR10810. Kept the events in Iraq, Syria, Egypt and al-Andalus separate and attributed contested reports. Checked 17 sources. No manuscript pages or translations included. Independent specialist review pending. Confirm live article and book index after deployment. No ranking or click impact can be inferred from these technical checks. Revert the whole change to roll back.
+
 # 2026-12-30 — V32 | من هو أبو بكر الرازي؟ وكيف فرّق بين الجدري والحصبة؟
 
 Base 06088d8b684f19ff9df1ad5f25a4b60f0e4e1eec. Added /articles/abu-bakr-al-razi-medicine-smallpox-measles/ as Arabic reading 28 for kitab-al-kutub. The Arabic index has 109 articles plus a separate guide. Existing article text preserved. Connected the chapter, two in-context reading lists, search, structured data, feeds and sitemap. Reused the site's existing illustration a/132.webp.
