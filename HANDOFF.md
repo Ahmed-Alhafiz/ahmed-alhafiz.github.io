@@ -1,3 +1,9 @@
+# 2026-12-30 — V35 | من هم القرامطة؟ ولماذا سرقوا الحجر الأسود وكيف عاد إلى الكعبة؟
+
+Base a1fe0f6bc5463033624d3511ff186d11eb6dba45. Added /articles/qarmatians-black-stone-mecca/ as Arabic reading 22 for juhayman. The Arabic index has 112 articles plus a separate guide. Existing article text preserved. Connected the chapter, two in-context reading lists, search, structured data, feeds and sitemap. Reused the site's existing illustration a/138.webp.
+
+Checked the chronology of the seizure and return, discrepancies about dates and ransom, Ibn Fahd’s two Iraqi caravans in AH 327, and the difference between Nasir Khusraw’s observations and reports. The earlier reading was recast around the return and the pilgrims. The novel’s interrogation is presented as fiction. Checked 20 sources. No manuscript pages or translations included. Independent specialist review pending. Confirm live article and book index after deployment. No ranking or click impact can be inferred from these technical checks. Revert the whole change to roll back.
+
 # 2026-12-30 — V34 | ما شروط التوبة النصوح؟ وكيف تردّ حقوق العباد إذا تعذّر الوصول إليهم؟
 
 Base 60071e2a0f5083a4012fdcb89f1fbb89b8080122. Added /articles/tawbah-conditions-restoring-peoples-rights/ as Arabic reading 30 for kitab-al-kutub. The Arabic index has 111 articles plus a separate guide. Existing article text preserved. Connected the chapter, two in-context reading lists, search, structured data, feeds and sitemap. Reused the site's existing illustration a/140.webp.
