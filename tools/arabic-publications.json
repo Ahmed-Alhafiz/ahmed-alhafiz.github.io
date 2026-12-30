@@ -712,5 +712,50 @@
       "a/132.webp": "9a891fd989b3ca8b7cdc3b7dd918fbda40ad5fc19f70bdcf419989a52a1286d8",
       "a/thumbs/132-t.webp": "d8286284e48618a75888b5af95d51e3a004e918ad49e7b440fa871e77c8e6421"
     }
+  },
+  {
+    "index": {
+      "slug": "marwan-ii-last-umayyad-caliph-battle-of-zab",
+      "title": "مروان بن محمد، كيف هُزم آخر خلفاء الدولة الأموية في معركة الزاب؟",
+      "summary": "لماذا سقطت الدولة الأموية سنة ١٣٢هـ؟ من حرّان إلى الزاب وبوصير، ما تقوله روايات الجسر ونقود الكوفة عن مروان بن محمد، ومن كان آخر الخلفاء الأمويين في الأندلس؟",
+      "type": "سقوط الدولة الأموية",
+      "version": "1.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "editorial_check_complete_external_review_pending",
+      "book": "kitab-al-kutub",
+      "url": "https://ahmedalhafiz.com/articles/marwan-ii-last-umayyad-caliph-battle-of-zab/",
+      "primary_sources": [
+        "https://islamansiklopedisi.org.tr/mervan-ii",
+        "https://islamansiklopedisi.org.tr/ebul-abbas-es-seffah",
+        "https://scribetools.com/ar/library/sira-history/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A/trm07-f8f12063/text/0022",
+        "https://scribetools.com/ar/library/sira-history/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A/trm07-f8f12063/text/0023",
+        "https://www.iranicaonline.org/articles/abu-moslem-abd-al-rahman-b/",
+        "https://islamansiklopedisi.org.tr/abdullah-b-ali-b-abdullah",
+        "https://www.iranicaonline.org/articles/abu-awn-abd-al-malek-b/",
+        "https://hcr.ashmus.ox.ac.uk/coin/hcr10033",
+        "https://hcr.ashmus.ox.ac.uk/coin/hcr10810",
+        "https://hcr.ashmus.ox.ac.uk/coin/hcr10811",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura8-aya46.html",
+        "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya50.html",
+        "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya249.html",
+        "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya251.html",
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura5-aya8.html",
+        "https://www.metmuseum.org/essays/the-art-of-the-umayyad-period-in-spain-711-1031",
+        "https://islamansiklopedisi.org.tr/hisam-iii"
+      ]
+    },
+    "stamp": "2026-12-30T10:12:21+01:00",
+    "html_sha256": "f3d1455e5ee3b784fd89f46f13040db664e9b4884ddf621a9ab7a886316a7439",
+    "linked_from": [
+      "/articles/abu-bakr-al-razi-medicine-smallpox-measles/",
+      "/articles/last-abbasid-caliph/",
+      "/articles/fall-of-baghdad-1258-ibn-al-alqami/"
+    ],
+    "art": {
+      "a/148.webp": "898d2ee235624a32dab3283b1acdf40b3db700a346e2fd2a18a1e497358e9cc2",
+      "a/thumbs/148-t.webp": "032d8f9f91433b52f9fc02c4411dcb246030ba86856353e1a6e7cfe6adfbdb65"
+    }
   }
 ]
