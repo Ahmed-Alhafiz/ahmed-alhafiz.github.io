@@ -1,3 +1,9 @@
+# 2026-12-30 — V36 | معركة صفّين، لماذا اقتتل عليّ ومعاوية؟ وهل خُدع أبو موسى الأشعري؟
+
+Base bcaa28cf48e3c2ee0340202e37923ad273265dc4. Added /articles/battle-of-siffin-ali-muawiya-arbitration/ as Arabic reading 23 for juhayman. The Arabic index has 113 articles plus a separate guide. Existing article text preserved. Connected the chapter, two in-context reading lists, search, structured data, feeds and sitemap. Reused the site's existing illustration a/149.webp.
+
+Compared Tabari’s short version with the longer recensions in Zein and El-Wakil’s study. Separated the reports on the two arbitrators from the hadith on Ammar and the testimony of Sahl. Study limitations and the fictional scene are clear. Checked 22 sources. No manuscript pages or translations included. Independent specialist review pending. Confirm live article and book index after deployment. No ranking or click impact can be inferred from these technical checks. Revert the whole change to roll back.
+
 # 2026-12-30 — V35 | من هم القرامطة؟ ولماذا سرقوا الحجر الأسود وكيف عاد إلى الكعبة؟
 
 Base a1fe0f6bc5463033624d3511ff186d11eb6dba45. Added /articles/qarmatians-black-stone-mecca/ as Arabic reading 22 for juhayman. The Arabic index has 112 articles plus a separate guide. Existing article text preserved. Connected the chapter, two in-context reading lists, search, structured data, feeds and sitemap. Reused the site's existing illustration a/138.webp.
