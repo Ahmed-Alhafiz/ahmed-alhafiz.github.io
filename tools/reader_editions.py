@@ -1,4 +1,5 @@
-"""Reproduce the finite reader edits through V18 from the pinned original edition."""
+"""Reproduce the finite reader edits through V37 from the pinned original edition."""
+from hashlib import sha256
 from pathlib import Path
 import json
 
@@ -6,6 +7,17 @@ SNIPPETS = json.loads(Path(__file__).with_name('reader-snippets.json').read_text
 assert len(SNIPPETS) == 24
 assert sum('title' in spec for spec in SNIPPETS.values()) == 20
 assert sum('description' in spec for spec in SNIPPETS.values()) == 7
+# Arabic search titles, descriptions, shortcuts and contextual reading suggestions.
+# Match the previous reviewed edition first. Preserve every body and Article record.
+QUESTIONS_FILE = Path(__file__).with_name('reading-questions-ar.json')
+assert sha256(QUESTIONS_FILE.read_bytes()).hexdigest() == '6382c29afb654aedc84af12a95779773be7749b36fbef2b5af134ab713e9dbe4'
+QUESTIONS = json.loads(QUESTIONS_FILE.read_text(encoding='utf-8'))
+assert len(QUESTIONS) == 31
+assert len({spec['title'][1] for spec in QUESTIONS.values()}) == len(QUESTIONS)
+assert len({spec['description'][1] for spec in QUESTIONS.values()}) == len(QUESTIONS)
+assert {row['followup']['url'].lstrip('/') + 'index.html' for row in QUESTIONS.values()} == set(QUESTIONS)
+
+
 COMPANION_PAGE = 'articles/wala-bara-in-islam/index.html'
 PREVIOUS_READING = '/articles/difference-between-ruya-and-dreams/'
 CURRENT_READING = '/articles/how-certainty-becomes-violence/'
@@ -90,6 +102,17 @@ def expected_page(rel, original):
             assert link.string == old_label and len(link.contents) == 1
             link['href'] = origin + CURRENT_READING
             link.string = READING_LABEL
+    if rel in QUESTIONS:
+        edition = QUESTIONS[rel]
+        meta, = original.select('meta[name=description]')
+        title, revised = edition['title']
+        desc, summary = edition['description']
+        assert original.title.string == title and meta['content'] == desc, rel
+        assert title != revised and 20 <= len(revised) <= 70 and revised == revised.strip()
+        assert desc != summary and 65 <= len(summary) <= 160 and summary == summary.strip()
+        assert '<' not in revised + summary
+        original.title.string = revised
+        meta['content'] = summary
     return original
 
 
@@ -120,8 +143,40 @@ JUMPS = {
 }
 
 
+for path, edition in QUESTIONS.items():
+    if 'jumps' in edition:
+        assert path not in JUMPS and len(edition['jumps']) == 3
+        assert len({href for href, _ in edition['jumps']}) == 3
+        JUMPS[path] = tuple(map(tuple, edition['jumps']))
+
+
+def verify_suggestion(rel, candidate):
+    notes = candidate.select('aside.read-next.related-question')
+    if rel not in QUESTIONS:
+        assert not notes, rel
+        return
+    spec = QUESTIONS[rel]
+    for key in ('title', 'description'):
+        card, = candidate.select(f'meta[property="og:{key}"]')
+        assert card['content'] == spec[key][1], rel
+        for other in candidate.select(f'meta[name="twitter:{key}"]'):
+            assert other['content'] == spec[key][1], rel
+    note, = notes
+    assert note.find_parent('article') and not note.has_attr('hidden')
+    assert not note.select('[hidden],[data-locus],[data-unit],[data-support-unit],[data-supplement]')
+    follow = spec['followup']
+    context, link = note.find_all(True)
+    assert context.name == 'small' and context.string == follow['context'], rel
+    assert link.name == 'a' and link.string == follow['label'], rel
+    assert link['href'] == follow['url'] and rel != link['href'].lstrip('/') + 'index.html'
+    assert note.get_text(strip=True) == follow['context'] + follow['label']
+    heading = note.find_next_sibling()
+    assert heading.name == 'h2' and heading.get('id') == follow['before'], rel
+
+
 def verify_shortcuts(rel, candidate):
     """Ensure every added shortcut goes to a real, visible section of the same article."""
+    verify_suggestion(rel, candidate)
     if rel == COMPANION_PAGE:
         assert not candidate.select(f'a[href$="{PREVIOUS_READING}"]')
         for area in ('.links-list #line-v13-120', '.related-panel li'):

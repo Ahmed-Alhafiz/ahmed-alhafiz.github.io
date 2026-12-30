@@ -1,3 +1,9 @@
+# 2026-12-30 — V37 | Arabic search titles and reader navigation for Umm Abbas and Sirou
+
+Base 4b66532894e9d8823bc17ccfb97b832d085004e0. Refined search and sharing text on 31 in-scope Arabic readings across two books. Each has one contextual suggestion linking to another reading. Added 90 heading shortcuts across 30 pages and retained the three links on the Quran and science methodology page. The two Arabic book pages offer three visible questions each above their existing chapters. The original reading text, H1, source links, dates of the underlying editions, feeds, schema and routes remain intact. No catalogue reshuffle or global CSS/JS change. The edition manifest pins previous and new snippets, exact link labels, destinations and placement. Keep performance data outside the repository.
+
+Local checks compared the 113 Arabic readings to the preceding tree, including 82 byte-identical files. Tested six deliberate mismatch cases, publication and count validators, navigation and RTL at 320, 390, 412 and 1366 px, 130 mobile link activations including the original three, node syntax and whitespace. The local browser test used original assets and checked actual focus and scroll position. This pass concerns search and reader entry points only. It does not certify full-text expert review or a change in rankings. Run the full repository gates and check live delivery after merge. Roll back this merge as one unit if required.
+
 # 2026-12-30 — V36 | معركة صفّين، لماذا اقتتل عليّ ومعاوية؟ وهل خُدع أبو موسى الأشعري؟
 
 Base bcaa28cf48e3c2ee0340202e37923ad273265dc4. Added /articles/battle-of-siffin-ali-muawiya-arbitration/ as Arabic reading 23 for juhayman. The Arabic index has 113 articles plus a separate guide. Existing article text preserved. Connected the chapter, two in-context reading lists, search, structured data, feeds and sitemap. Reused the site's existing illustration a/149.webp.
