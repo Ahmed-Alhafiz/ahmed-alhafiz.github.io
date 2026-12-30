@@ -757,5 +757,56 @@
       "a/148.webp": "898d2ee235624a32dab3283b1acdf40b3db700a346e2fd2a18a1e497358e9cc2",
       "a/thumbs/148-t.webp": "032d8f9f91433b52f9fc02c4411dcb246030ba86856353e1a6e7cfe6adfbdb65"
     }
+  },
+  {
+    "index": {
+      "slug": "tawbah-conditions-restoring-peoples-rights",
+      "title": "ما شروط التوبة النصوح؟ وكيف تردّ حقوق العباد إذا تعذّر الوصول إليهم؟",
+      "summary": "كيف تتوب من ظلم إنسان غاب أو مات؟ متى تردّ المال دون إخبار صاحبه، ومتى تجوز الصدقة عنه؟ وما كفارة الغيبة إذا كان إخبار من اغتبته سيؤذيه؟",
+      "type": "شروط التوبة وردّ المظالم",
+      "version": "1.0",
+      "languages": [
+        "ar"
+      ],
+      "review": "editorial_check_complete_external_review_pending",
+      "book": "kitab-al-kutub",
+      "url": "https://ahmedalhafiz.com/articles/tawbah-conditions-restoring-peoples-rights/",
+      "primary_sources": [
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura66-aya8.html",
+        "https://babelmadina.com/livre/s_riyad/3",
+        "https://quran.ksu.edu.sa/tafseer/saadi/sura39-aya53.html",
+        "https://sunnah.com/muslim:2758a",
+        "https://sunnah.com/bukhari:2449",
+        "https://sunnah.com/muslim:2581",
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya58.html",
+        "https://sunnah.com/bukhari:2270",
+        "https://sunnah.com/bukhari:2272",
+        "https://www.dar-alifta.org/ar/Fatwa/Details/13517/%D9%83%D9%8A%D9%81%D9%8A%D8%A9-%D8%A5%D8%A8%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%B0%D9%85%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%B3%D8%B1%D9%88%D9%82%D8%A7%D8%AA",
+        "https://www.islamweb.net/ar/fatwa/188881/%D8%AA%D8%A8%D8%B1%D8%A3-%D8%B0%D9%85%D8%A9-%D9%85%D9%86-%D8%A3%D8%AE%D8%B0-%D9%85%D8%A7%D9%84-%D8%BA%D9%8A%D8%B1%D9%87-%D8%A8%D8%B1%D8%AF%D9%87-%D8%A5%D9%84%D9%8A%D9%87",
+        "https://www.islamweb.net/ar/fatwa/118693/%D8%A7%D9%84%D8%AA%D8%B5%D8%AF%D9%82-%D8%A8%D8%A7%D9%84%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%B3%D8%B1%D9%88%D9%82-%D8%A5%D8%B0%D8%A7-%D8%B9%D9%8F%D8%B1%D9%81-%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8%D9%87-%D9%84%D8%A7-%D9%8A%D8%AC%D8%B2%D8%A6",
+        "https://binbaz.org.sa/fatwas/19212/%D8%B1%D8%AF-%D8%A7%D9%84%D9%85%D8%A7%D9%84-%D9%84%D9%88%D8%B1%D8%AB%D8%A9-%D8%A7%D9%84%D9%85%D9%8A%D8%AA",
+        "https://islamqa.info/ar/answers/83099",
+        "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya280.html",
+        "https://sunnah.com/bukhari:2400",
+        "https://sunnah.com/muslim:2589",
+        "https://www.dar-alifta.org/ar/fatwa/details/18485/%D9%83%D9%8A%D9%81%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D9%88%D8%A8%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%BA%D9%8A%D8%A8%D8%A9",
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura42-aya40.html",
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura42-aya41.html",
+        "https://repository.belmont.edu/psy_neuro_faculty/6/",
+        "https://journals.sagepub.com/doi/10.1177/0091647120915181",
+        "https://doi.org/10.1080/17439760.2012.690444"
+      ]
+    },
+    "stamp": "2026-12-30T10:22:41+01:00",
+    "html_sha256": "04967eeddf6c0b039b59cea9a2fe5a06ae51a634f644f17ce1a3035f764833d0",
+    "linked_from": [
+      "/articles/marwan-ii-last-umayyad-caliph-battle-of-zab/",
+      "/articles/when-is-lying-permitted-in-islam/",
+      "/articles/false-testimony-and-eyewitness-memory/"
+    ],
+    "art": {
+      "a/140.webp": "31f00cddaf226222d3d1a040303e05bcea348af254328e801468cba3ddd20947",
+      "a/thumbs/140-t.webp": "e4f350e9e548e185414d71ee18dec130c9d2223167ca0b06c6a07a6a8c563de5"
+    }
   }
 ]

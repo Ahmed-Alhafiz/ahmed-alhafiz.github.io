@@ -1,3 +1,9 @@
+# 2026-12-30 — V34 | ما شروط التوبة النصوح؟ وكيف تردّ حقوق العباد إذا تعذّر الوصول إليهم؟
+
+Base 60071e2a0f5083a4012fdcb89f1fbb89b8080122. Added /articles/tawbah-conditions-restoring-peoples-rights/ as Arabic reading 30 for kitab-al-kutub. The Arabic index has 111 articles plus a separate guide. Existing article text preserved. Connected the chapter, two in-context reading lists, search, structured data, feeds and sitemap. Reused the site's existing illustration a/140.webp.
+
+Checked the distinction between restitution, inability to pay and an untraceable owner, competing positions on notifying a person of backbiting, two reports in Bukhari on a worker’s due, and two experimental designs. Used the published group means in Carlisle et al. table 2 and separated the study's self-reports from allocation behaviour. The opening is original fiction. No verdict on a private dispute. Checked 23 sources. No manuscript pages or translations included. Independent specialist review pending. Confirm live article and book index after deployment. No ranking or click impact can be inferred from these technical checks. Revert the whole change to roll back.
+
 # 2026-12-30 — V33 | مروان بن محمد، كيف هُزم آخر خلفاء الدولة الأموية في معركة الزاب؟
 
 Base 7babb5b46150a80f617d34530a8fb58b34042896. Added /articles/marwan-ii-last-umayyad-caliph-battle-of-zab/ as Arabic reading 29 for kitab-al-kutub. The Arabic index has 110 articles plus a separate guide. Existing article text preserved. Connected the chapter, two in-context reading lists, search, structured data, feeds and sitemap. Reused the site's existing illustration a/148.webp.
