@@ -1,3 +1,16 @@
+# 2026-12-31 — V43 | Four Arabic evidence corrections for Umm Abbas
+
+Base d2255d7633137e528b69a4b851a32e8d0b823298. Keep V42 intact. No changes to translations, other books, literary passages, page titles, publishing dates, paths or safety text.
+
+* Telepathy. DOI 10.31156/jaex.25934, pp. 56–60, tables 1–3. Separate 23 telepathy experiments from 3 precognition experiments. The pooled excess remains significant with the alternate Wahbeh estimate. Table 2 and the prose differ on the rounded pooled value (8.7 vs 8.6), so retain a qualitative pooled finding. Table 3 compares 6 independent tests with 17 by Sheldrake and colleagues. Within-group significance and between-group differences answer distinct questions. Lack of a significant group difference does not establish equivalence.
+* DOI 10.1016/j.explore.2023.08.008, procedure, tables 3 and 4 and discussion. The abstract percentages differ from the completer counts in table 3. Attribute 101/210 (48.1%) and 205/630 (32.5%) to that table. Distinguish these responses from the exploratory pre-selected analysis including dropouts. Excluding 28 no-one answers leaves 147/261, or 56.3%, against 50% conditional on choosing between names. These are trials.
+* Coffee reading. SAGE, DOI 10.1177/14614456241252894, Discourse Studies 27(1), 82–105 (2025), online 4 September 2024. Only reference 8 changed. Keep 22 sessions and 160 minutes.
+* Qarin. The bare /fatwas/3194/ displays a 404. The official permalink with the complete Arabic title works. Keep the secondary discussion of disagreement. Scrupulosity. Muslim 361 and Bukhari 137 apply to doubt during prayer after known purity. Preserve clinical and emergency advice.
+
+The two earlier texts and feed records replay from the archive. Two later releases have updated prose digests. Checked 241 search rows (seven changed), 324 local links (186 fragments), all 58 structured citations, six reciprocal translations and 27 unchanged HTML controls including V42. A pre-existing fifth visible OCD source remains outside the structured list. The OCD sitemap date already matches the revision day. Local Chromium passed 24 cases before and 24 after, including large type and no scripts. Tested 74 and 76 reference jumps. Rejected 54 deliberate mutations in temporary copies. No search performance claim.
+
+Verify the four live pages and both V42 controls after deployment. Revert only this merge by reviewed PR if needed and repeat tests. No further batch or language is part of this release.
+
 # 2026-12-31 — V42 | Four Arabic safety and citation corrections for Umm Abbas
 
 Base 8a7f23dc13ab473197f4789a583833f06c6e2152. Preserve V41, especially the safeguarding actions. The panic follow-up gives suspected heart attack priority over routine assessment. The photo article credits all four authors on p. 391 of DOI 10.1163/156853710X531258 and explains how to report a threat without copying intimate material involving a minor. The campus article distinguishes imminent danger from urgent distress and puts safety before evidence. No manuscript locators changed.
