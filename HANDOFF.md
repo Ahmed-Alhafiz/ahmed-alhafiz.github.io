@@ -1,3 +1,11 @@
+# 2026-12-31 — V40 | Three Arabic safety corrections for Umm Abbas
+
+Base 4063a61dde64c1de7c560ceb665cf668e4948ffa. Keep the six V39 corrections intact. The sleep paralysis article distinguishes typical episodes from stroke warnings, including signs that resolve. Both sleepwalking passages now reflect the FDA exception only for complex sleep behaviors after zolpidem, zaleplon or eszopiclone. The decision guide aligns the opening warning and step six on emergency calls, individual seizure plans and urgent medical assessment. The historical claim and reference title follow the publisher's abstract of Kemp and Williams (1987) on Western Europe. No change to the religious discussion, literary passages, translations or professional review status.
+
+Preserved previous URLs, headings, titles, references and original publication dates. Appended eight source entries. Scoped archive replay to the exact edits. Checked 136 search entries including nine refreshed rows and synchronized the three modification times in Arabic feeds, structured data and sitemap. No shared template or tracking changes.
+
+Local checks covered both archive reconstructions, 17 rejected mutations, 249 internal destinations including 132 fragment links, nine reciprocal translations and 30 unchanged comparison pages. Tested 18 Chromium states per version including enlarged text and disabled JavaScript, and 68 reference jumps on the revised pages. Verify live pages after deployment. Revert this merge as one unit if needed. No independent clinical review, recrawl or traffic change is implied.
+
 # 2026-12-31 — V39 | Six Arabic emergency-care clarifications for Umm Abbas
 
 Base 5839803c62c5764330fe4fc86ec8076d0a071d30. The V38 changes remain intact. Three focused checks cover seizure first aid, acute memory loss or disorientation, and the difference between intrusive thoughts, distress and acute danger. The article on hearing voices now covers every immediate-help indication in the NHS guidance. The seizure warning and first-aid steps share the same call criteria. The other four pages cover gaps in memory, depersonalization and derealization, unwanted thoughts and religious OCD. No translation, literary passage, religious argument or professional review status changed.
