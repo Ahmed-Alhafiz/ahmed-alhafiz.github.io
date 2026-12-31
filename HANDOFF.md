@@ -1,3 +1,13 @@
+# 2026-12-31 — V42 | Four Arabic safety and citation corrections for Umm Abbas
+
+Base 8a7f23dc13ab473197f4789a583833f06c6e2152. Preserve V41, especially the safeguarding actions. The panic follow-up gives suspected heart attack priority over routine assessment. The photo article credits all four authors on p. 391 of DOI 10.1163/156853710X531258 and explains how to report a threat without copying intimate material involving a minor. The campus article distinguishes imminent danger from urgent distress and puts safety before evidence. No manuscript locators changed.
+
+Only the Arabic safeguarding article replaces PMID 35836610 (MRI) with 40160384. Jilka et al. 2025, DOI 10.1017/gmh.2025.20, Discussion and Limitations. Two randomized trials compared combined care to traditional care alone. The publisher correction 10.1017/gmh.2025.32 concerns an affiliation. The historical inventory stays intact. Require the replacement and reject the old target on that Arabic page only. Translations were outside scope. Keep the two existing same-day sitemap dates for panic and safeguarding. Article and feed timestamps record the more precise revision.
+
+The archive comparison covers three earlier texts and the feeds. The later panic article has one changed paragraph and one new prose digest. All 224 search entries checked, six refreshed. Verified 315 internal links including 163 fragments, 54 citation entries, 31 unchanged HTML controls and nine reciprocal translations. Local Chromium passed 24 cases before and 24 after, including 320 px at maximum reading size and 390 px without scripts. Tested 67 and 69 reference jumps respectively. Rejected 53 invalid variations in temporary copies. Direct access to some older external destinations was inconclusive. The Brill article was checked in the publisher's typeset copy hosted by Yale. No independent clinical review or search performance change is claimed.
+
+Check the deployed text, reference destinations and V41 controls after merge. If needed, revert only this merge through a reviewed PR and recheck all four live pages.
+
 # 2026-12-31 — V41 | Four Arabic safety corrections for Umm Abbas
 
 Base 2328f10e4763ea1c532730afd0bfbf31e7df05b6. Keep V40 and prior corrections intact. Clarified when to call for suspected heart attack, severe breathing trouble or sudden confusion. Prioritized prompt care after sexual assault regardless of washing, changing clothes or reporting decisions. Distinguished urgent assessment from emergency calls in both mental health warnings, including commands to harm and the difference from intrusive thoughts. One paragraph in the water article now separates finding liquid from exposure, suspected poisoning and uncertainty about harmfulness.
