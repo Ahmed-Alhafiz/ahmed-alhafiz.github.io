@@ -78,6 +78,15 @@ def verify(root=ROOT, manifest=MANIFEST):
         p = root / rel
         assert p.is_file(), f'{rel}: protected page missing'
         actual = {fingerprint(x) for x in links(p)}
+        # V42, Arabic reference 8 only. Keep the 2026-12-24 inventory
+        # immutable. Require the Jilka review and reject the unrelated MRI
+        # link even if both URLs occur. No shared or translated substitutions.
+        if rel == 'articles/spiritual-healing-exploitation-safeguarding/index.html':
+            old = fingerprint('https://pubmed.ncbi.nlm.nih.gov/35836610/')
+            new = fingerprint('https://pubmed.ncbi.nlm.nih.gov/40160384/')
+            assert old in expected and new not in expected and old not in actual, rel
+            expected = (expected - {old}) | {new}
+            assert len(expected) == len(indices)
         missing = expected - actual
         assert not missing, f'{rel}: {len(missing)} approved source destinations missing: {sorted(missing)}'
     return len(pages), data['protected_link_occurrences']
