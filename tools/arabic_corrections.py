@@ -1,13 +1,14 @@
-"""V38 and V39. Reproduce the dated Arabic corrections on pinned editions.
+"""V38 to V40. Reproduce the dated Arabic corrections on pinned editions.
 
 The later first-aid article is already pinned in arabic-publications.json.
-Apply the archived corrections in order, preserving both batches separately.
+Apply the archived corrections in order, preserving each batch separately.
 """
 import json
 import re
 from datetime import datetime
 
 import arabic_safety
+import arabic_sleep_safety
 
 ORIGIN = "https://ahmedalhafiz.com/"
 STAMP = "2026-12-31T00:38:00Z"
@@ -46,6 +47,7 @@ def corrected_text(rel, original):
         assert node.count(old) == 1 and new not in node, rel
         node.replace_with(node.replace(old, new))
     arabic_safety.revise(rel, original)
+    arabic_sleep_safety.revise(rel, original)
 
 
 def corrected_schema(rel, records):
@@ -54,13 +56,15 @@ def corrected_schema(rel, records):
         item = records[url + "#article"]
         assert item["dateModified"] in (DATES[rel], DATES[rel][:10]), rel
         item["dateModified"] = STAMP
-    return arabic_safety.schema(rel, records)
+    records = arabic_safety.schema(rel, records)
+    return arabic_sleep_safety.schema(rel, records)
 
 
 def corrected_feed(path, raw):
-    """Apply V38 and V39 to the historical feed, never to the candidate."""
+    """Apply V38 through V40 to the historical feed, never to the candidate."""
     raw = update_batch(path, raw, DATES, STAMP)
-    return update_batch(path, raw, arabic_safety.DATES, arabic_safety.STAMP)
+    raw = update_batch(path, raw, arabic_safety.DATES, arabic_safety.STAMP)
+    return update_batch(path, raw, arabic_sleep_safety.DATES, arabic_sleep_safety.STAMP)
 
 
 def update_batch(path, raw, changes, stamp):
