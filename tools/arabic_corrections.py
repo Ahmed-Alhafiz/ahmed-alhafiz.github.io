@@ -1,11 +1,13 @@
-"""V38. Reproduce the four dated Arabic corrections on pinned editions.
+"""V38 and V39. Reproduce the dated Arabic corrections on pinned editions.
 
 The later first-aid article is already pinned in arabic-publications.json.
-Only the three older readings require text substitutions on the archive.
+Apply the archived corrections in order, preserving both batches separately.
 """
 import json
 import re
 from datetime import datetime
+
+import arabic_safety
 
 ORIGIN = "https://ahmedalhafiz.com/"
 STAMP = "2026-12-31T00:38:00Z"
@@ -43,6 +45,7 @@ def corrected_text(rel, original):
         node, = original.main.find_all(string=lambda s: s and old in s)
         assert node.count(old) == 1 and new not in node, rel
         node.replace_with(node.replace(old, new))
+    arabic_safety.revise(rel, original)
 
 
 def corrected_schema(rel, records):
@@ -51,22 +54,27 @@ def corrected_schema(rel, records):
         item = records[url + "#article"]
         assert item["dateModified"] in (DATES[rel], DATES[rel][:10]), rel
         item["dateModified"] = STAMP
-    return records
+    return arabic_safety.schema(rel, records)
 
 
 def corrected_feed(path, raw):
-    """Update only the four entry modification times and the newest Atom timestamp."""
+    """Apply V38 and V39 to the historical feed, never to the candidate."""
+    raw = update_batch(path, raw, DATES, STAMP)
+    return update_batch(path, raw, arabic_safety.DATES, arabic_safety.STAMP)
+
+
+def update_batch(path, raw, changes, stamp):
     name = str(path)
     if name not in ("articles/feed.xml", "articles/feed.json"):
         return raw
-    dates = {ORIGIN + p.removesuffix("index.html"): t for p, t in DATES.items()}
+    dates = {ORIGIN + p.removesuffix("index.html"): t for p, t in changes.items()}
     text = raw.decode("utf-8")
     if name.endswith(".json"):
         feed = json.loads(text)
         for url, old in dates.items():
             row, = [r for r in feed["items"] if r["url"] == url]
             assert row["date_modified"] == old, url
-            row["date_modified"] = STAMP
+            row["date_modified"] = stamp
         return (json.dumps(feed, indent=2, ensure_ascii=False) + "\n").encode()
     header, sep, body = text.partition("<entry>")
     for url, old in dates.items():
@@ -76,7 +84,7 @@ def corrected_feed(path, raw):
         entry, end, rest = tail.partition("</entry>")
         prev = f"<updated>{old}</updated>"
         assert end and entry.count(prev) == 1, url
-        body = left + marker + entry.replace(prev, f"<updated>{STAMP}</updated>") + end + rest
+        body = left + marker + entry.replace(prev, f"<updated>{stamp}</updated>") + end + rest
     latest = max(re.findall(r"<updated>([^<]+)</updated>", body), key=datetime.fromisoformat)
     assert header.count("<updated>") == 1
     header = re.sub(r"<updated>[^<]+</updated>", f"<updated>{latest}</updated>", header)
