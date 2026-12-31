@@ -1,4 +1,4 @@
-"""V38 to V41. Reproduce the dated Arabic corrections on pinned editions.
+"""V38 to V43. Reproduce the dated Arabic corrections on pinned editions.
 
 The later first-aid article is already pinned in arabic-publications.json.
 Apply the archived corrections in order, preserving each batch separately.
@@ -8,6 +8,7 @@ import re
 from datetime import datetime
 
 import arabic_care_safety
+import arabic_evidence
 import arabic_reference_safety
 import arabic_safety
 import arabic_sleep_safety
@@ -52,6 +53,7 @@ def corrected_text(rel, original):
     arabic_sleep_safety.revise(rel, original)
     arabic_care_safety.revise(rel, original)
     arabic_reference_safety.revise(rel, original)
+    arabic_evidence.revise(rel, original)
 
 
 def corrected_schema(rel, records):
@@ -63,16 +65,18 @@ def corrected_schema(rel, records):
     records = arabic_safety.schema(rel, records)
     records = arabic_sleep_safety.schema(rel, records)
     records = arabic_care_safety.schema(rel, records)
-    return arabic_reference_safety.schema(rel, records)
+    records = arabic_reference_safety.schema(rel, records)
+    return arabic_evidence.schema(rel, records)
 
 
 def corrected_feed(path, raw):
-    """Apply V38 through V42 to the historical feed, never to the candidate."""
+    """Apply V38 through V43 to the historical feed, never to the candidate."""
     raw = update_batch(path, raw, DATES, STAMP)
     raw = update_batch(path, raw, arabic_safety.DATES, arabic_safety.STAMP)
     raw = update_batch(path, raw, arabic_sleep_safety.DATES, arabic_sleep_safety.STAMP)
     raw = update_batch(path, raw, arabic_care_safety.DATES, arabic_care_safety.STAMP)
-    return update_batch(path, raw, arabic_reference_safety.DATES, arabic_reference_safety.STAMP)
+    raw = update_batch(path, raw, arabic_reference_safety.DATES, arabic_reference_safety.STAMP)
+    return update_batch(path, raw, arabic_evidence.DATES, arabic_evidence.STAMP)
 
 
 def update_batch(path, raw, changes, stamp):
