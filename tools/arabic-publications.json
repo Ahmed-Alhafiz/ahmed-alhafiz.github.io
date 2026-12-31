@@ -145,7 +145,7 @@
       "title": "نوبة الهلع أم أزمة قلبية؟ ماذا تفعل في الدقائق الأولى؟",
       "summary": "تتشابه أعراض نوبات الهلع وبعض الطوارئ القلبية. متى تتصل بالإسعاف فورًا، وكيف تساعد شخصًا في نوبة مألوفة له، وماذا تفعل إذا بدأت تتجنّب الخروج خوفًا من تكرارها؟",
       "type": "إسعاف أولي وقراءة نفسية وإيمانية",
-      "version": "1.0",
+      "version": "1.1",
       "languages": [
         "ar"
       ],
@@ -168,11 +168,12 @@
         "https://quran.ksu.edu.sa/tafseer/tabary/sura20-aya68.html",
         "https://sunnah.com/bukhari:6346",
         "https://www.nice.org.uk/guidance/cg113/chapter/Recommendations",
-        "https://pubmed.ncbi.nlm.nih.gov/29368665/"
+        "https://pubmed.ncbi.nlm.nih.gov/29368665/",
+        "https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack"
       ]
     },
     "stamp": "2026-12-27T18:42:11+01:00",
-    "html_sha256": "2bd1ff9e41bd1692c04839d6f1dfd8861ca58d14d0141084ac2ec1f438268580",
+    "html_sha256": "a71220d06d16669b18095e0e385155aa53dc1cbb72fe3dcc72cd9e363cbc8cee",
     "linked_from": [
       "/articles/functional-seizures-vs-epilepsy/",
       "/articles/fear-physical-symptoms-umm-abbas/"

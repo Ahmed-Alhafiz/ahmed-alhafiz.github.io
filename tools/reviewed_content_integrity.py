@@ -24,6 +24,7 @@ from author_surface_integrity import approved_contact_change
 from reviewed_source_integrity import normalized, verify as verify_sources
 from manuscript_withdrawal_integrity import historical_page, verify_search_derivatives
 from edition_dates import expected_articles, expected_record, review_event
+from arabic_corrections import corrected_text, corrected_schema, corrected_feed
 from arabic_publications import READINGS, feed_bytes, verify_readings
 from arabic_reader19 import verify_19, expected_19
 from talisman_edition import revise_paper, paper_feed, verify_counts, paper_schema
@@ -180,6 +181,7 @@ def units(soup):
 
 def compare(base, candidate, rel):
     a = expected_page(rel, historical_page(base, rel))
+    corrected_text(rel, a)
     b = annotations(parse(candidate / rel))
     verify_19(rel, a, b, candidate)
     revise_paper(rel, a, b, candidate)
@@ -207,6 +209,7 @@ def compare(base, candidate, rel):
         new = [x.get('content') for x in b.select(f'meta[name="{key}"]')]
         assert old == new, (rel,'metadata changed',key)
     expected = paper_schema(rel, expected_articles(rel, article_schema(a)))
+    expected = corrected_schema(rel, expected)
     assert expected == article_schema(b), (rel, 'complete Article structured data changed')
     # A moved author/review/date/section note must still be represented in the
     # actual main document (including its openable notes dialog), not JSON-LD.
@@ -238,7 +241,7 @@ def verify(base, candidate=ROOT):
         expected = expected_23(rel, expected_22(rel, expected_kitab_additions(rel, expected_additions(rel, expected_publication(rel, expected_record(rel, p.read_bytes()))))))
         assert (candidate/rel).is_file(), str(rel)
         record = feed_bytes(rel, expected_19(rel, expected))
-        verify_publication(rel, paper_feed(rel, record), (candidate/rel).read_bytes())
+        verify_publication(rel, corrected_feed(rel, paper_feed(rel, record)), (candidate/rel).read_bytes())
     paths=sorted(str(p.relative_to(base)) for p in base.rglob('*.html') if p.name not in {'404.html','google904951439b331720.html'})
     count=0
     for rel in paths:
