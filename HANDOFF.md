@@ -1,3 +1,16 @@
+# 2027-01-01 — S01 | Three Arabic articles for Qul Sirou fi al-Ard
+
+Base 928f9533504a0471774b30c3179501690d8febd7. Only the Arabic tree, DNA and early development pages change. Titles, reading paths, original publication dates, Quranic citations, edition references, translations and V43 stay in place.
+
+* R13-01. In Ya Sin 80, al-Tabari cites Qatadah on resurrection. Al-Baghawi attributes the two trees to Ibn Abbas. Retain Ibn Kathir and al-Qurtubi. Pair the second reference with https://tafsir.app/baghawi/36/80 without renumbering.
+* R13-02. Light supplies energy to build organic matter. Distinguish the energy needed to break bonds from the larger amount released by product bond formation during combustion. Pair NASA with https://openstax.org/books/chemistry-atoms-first-2e/pages/9-4-strengths-of-ionic-and-covalent-bonds and keep the equation.
+* R05-03. Distinguish sequence storage from codon assignments including termination in the short answer, conclusion, first FAQ and corresponding structured text. https://www.ncbi.nlm.nih.gov/datasets/docs/v2/data-processing/taxonomy-processing/genetic-codes/
+* R02-02. Opening only. Fertilization usually occurs in a fallopian tube. Early divisions precede implantation in the uterine lining. https://www.msdmanuals.com/home/women-s-health-issues/normal-pregnancy/stages-of-fetal-development
+
+Replayed the three readings and feed records from the archive. Checked 178 search entries (11 revised), 174 internal anchors including 65 fragments, 9 reciprocal translations and 26 unchanged HTML controls. DNA and embryology retain their original selective citation lists. Two added links in the tree references also appear in structured data. Chromium ran 18 cases on each side including 320 px large type and 390 px without scripts. Tested 71 contents jumps and 6 shortcuts per version. Combined local checks rejected 59 synthetic changes, including date and search comparisons outside the historical text check.
+
+After deployment compare all three live readings and unchanged controls. No claim about Google indexing or ranking. If necessary revert the S01 merge alone by reviewed PR, rerun the gates and compare the restored pages with this base. Stop after S01.
+
 # 2026-12-31 — V43 | Four Arabic evidence corrections for Umm Abbas
 
 Base d2255d7633137e528b69a4b851a32e8d0b823298. Keep V42 intact. No changes to translations, other books, literary passages, page titles, publishing dates, paths or safety text.
