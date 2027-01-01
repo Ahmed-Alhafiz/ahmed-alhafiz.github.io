@@ -1,3 +1,15 @@
+# 2027-01-02 (Vienna) — S02 | Three Arabic tafsir passages in Qul Sirou fi al-Ard
+
+Base ace00a4cc04d2917c72797a9566e6f067d1913ea. One text replacement in each article. Preserve every heading, link, verse, edition reference and original publication date. No edits to S01, the medical and spirit sections, combustion chemistry, translations or other books. Revision timestamps use UTC.
+
+* R07-03. Distinguish the opinions on the day from the reason for mentioning it. Al-Tabari reads respite in context and specifies a day at the Resurrection as a thousand years by human reckoning. https://quran.ksu.edu.sa/tafseer/tabary/sura22-aya47.html
+* R08-03. Al-Qurtubi locates reason in the heart and doubts the attribution of the alternative view to Abu Hanifa. Distinguish the historical discussion from contemporary neuroscience. https://tafsir.app/qurtubi/22/46
+* R14-07. Separate the three reported readings of al-muqwin from al-Tabari's preference for a traveler with neither provisions nor possessions. The existing 71–73 link starts at 71. Direct evidence for 73 is at https://quran.ksu.edu.sa/tafseer/tabary/sura56-aya73.html
+
+Historical replay passed for the three readings, feeds and research index. Reviewed 3 of 149 search units changed, 181 internal links including 75 fragments, 9 reciprocal translations, canonical URLs, crawl directives, sitemap, and 26 unchanged HTML controls. Chromium ran 18 layouts on each version, 43 contents jumps, six shortcuts and the first footnote per version. The three top-of-page screenshots at 390 px matched pixel for pixel. Combined local checks rejected 42 intentional variants. Six unrelated external destinations could not be verified by the web reader.
+
+Before merging confirm the exact diff, reverse and reapply it in an isolated index, then check CI. After deployment verify the three articles and S01 controls on the live site. If needed, revert only the S02 merge by reviewed PR and repeat the checks. No ranking or Google indexing claim. Stop after S02.
+
 # 2027-01-01 — S01 | Three Arabic articles for Qul Sirou fi al-Ard
 
 Base 928f9533504a0471774b30c3179501690d8febd7. Only the Arabic tree, DNA and early development pages change. Titles, reading paths, original publication dates, Quranic citations, edition references, translations and V43 stay in place.
