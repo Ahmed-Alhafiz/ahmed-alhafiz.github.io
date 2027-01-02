@@ -1,3 +1,16 @@
+# 2027-01-02 (Vienna) — S03a | Adam and the origin of language, Arabic
+
+Base f968b42c31abe85f443ac1347ff2268ecbb539fd. Change one sentence and reference 9 on the Arabic Adam page. Retain the other readings, conclusion, Quranic text, FAQ, discussion of the computational model, book citations, title, URL, original publication date and all translations. Update only the matching search text, article citations and revision times in the site data. Replay the two changes on the archived text.
+
+* R14-01. Al-Tabari preferred Adam's descendants and the angels based on the plural pronoun. He also allowed the broader reading linguistically. See the passage following report 660 at https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya31.html and https://tafsir.app/tabari/2/31 .
+* R14-02. Simon Kirby and Monica Tamariz, 377(1843), 20200319, DOI 10.1098/rstb.2020.0319. Issue dated 31 January 2022, online 13 December 2021. Retain the publisher link on the complete article title and add https://pubmed.ncbi.nlm.nih.gov/34894728/ . Checked the published paper at https://pure.hw.ac.uk/ws/portalfiles/portal/52576675/rstb.2020.0319.pdf .
+
+Historical replay, feeds, research index and exact reversal of the article edits passed. Verified 55 internal links including 17 fragments, reciprocal alternates, canonical, robots, sitemap and 18 unchanged HTML controls including three translations. One of 49 search entries changed. All eleven original external URLs retained. Four inherited destinations could not be read directly by the web reader, including the publisher link. The indexed KSU passage and PubMed were verified. Local checks rejected 22 intentional variants.
+
+Chromium exercised six layouts per version and all 13 contents jumps. Verified the reference destinations with isolated navigation. The initial viewport at 390 px matched at 2x and 3x. A small raster difference at 1x disappeared in a length-matched control. All 53 visible element bounds clipped to the viewport and their text styles matched. No CSS change.
+
+Verify the reverse patch in an isolated index and the repository checks before merging. Compare the live article and controls after deployment. For rollback, revert only the S03a merge through a reviewed PR and recheck. No claims about search indexing or ranking. Stop after S03a.
+
 # 2027-01-02 (Vienna) — R11-04 / S02-link | Two Arabic references
 
 Base 31fe06615010737429038d07ab0763c79dfb50ad, including S02. Preserve every existing link, verse, ruling, author passage, note, translation and original publication date. One addition to a study summary and two appended sources. Modification timestamps in UTC.
