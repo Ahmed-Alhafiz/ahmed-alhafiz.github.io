@@ -1,3 +1,14 @@
+# 2027-01-02 (Vienna) — R11-04 / S02-link | Two Arabic references
+
+Base 31fe06615010737429038d07ab0763c79dfb50ad, including S02. Preserve every existing link, verse, ruling, author passage, note, translation and original publication date. One addition to a study summary and two appended sources. Modification timestamps in UTC.
+
+* R11-04. Read the 2008 paper (10.1126/science.1159845) and the publisher's indexed correction (10.1126/science.aeo7900, 10 December 2026). In experiment 4, including the participant who did not complete recall removed significance for the mean visual count. The binary outcome and the conspiracy measure remained significant. The authors retained their main conclusion. Append the qualification before the existing note and the DOI and record to reference 4. https://pubmed.ncbi.nlm.nih.gov/43165693/
+* S02-link. Keep the 71 link and the complete annotation in the fire article. Append https://quran.ksu.edu.sa/tafseer/tabary/sura56-aya73.html in the same list item. No body edits.
+
+Historical replay matched both articles, the feeds and research index. One of 104 search units changed. Checked 117 internal links including 46 fragments, both new destinations, alternate languages, canonicals, crawl directives, sitemap, and 29 unchanged HTML controls including six translations. The reader could not verify an inherited Harvard DASH destination. Chromium exercised 12 layouts per version, 26 contents jumps, three shortcuts and 12 note jumps per version. The 390 px opening screenshots were unchanged. Combined local checks rejected 26 intentional variants.
+
+Check the reverse patch in an isolated index and CI before merge. Compare both live articles and unchanged controls after deployment. If needed, revert only this merge through a reviewed PR and repeat the checks. No change to publishing policy or assertions about Google indexing or ranking. Stop after these two references.
+
 # 2027-01-02 (Vienna) — S02 | Three Arabic tafsir passages in Qul Sirou fi al-Ard
 
 Base ace00a4cc04d2917c72797a9566e6f067d1913ea. One text replacement in each article. Preserve every heading, link, verse, edition reference and original publication date. No edits to S01, the medical and spirit sections, combustion chemistry, translations or other books. Revision timestamps use UTC.
