@@ -87,6 +87,14 @@ def verify(root=ROOT, manifest=MANIFEST):
             assert old in expected and new not in expected and old not in actual, rel
             expected = (expected - {old}) | {new}
             assert len(expected) == len(indices)
+        # S04a. Require Francaviglia's publisher record for Arabic Ma'rib
+        # only. Reject the old DOI even if the correct link is also present.
+        if rel == 'articles/marib-dam-sayl-al-arim/index.html':
+            old = fingerprint('https://doi.org/10.1006/jasc.2000.0518')
+            new = fingerprint('https://www.sciencedirect.com/science/article/pii/S0305440399905186')
+            assert old in expected and new not in expected and old not in actual, rel
+            expected = (expected - {old}) | {new}
+            assert len(expected) == len(indices)
         missing = expected - actual
         assert not missing, f'{rel}: {len(missing)} approved source destinations missing: {sorted(missing)}'
     return len(pages), data['protected_link_occurrences']

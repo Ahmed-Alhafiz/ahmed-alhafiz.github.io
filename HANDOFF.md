@@ -1,3 +1,15 @@
+# 2027-01-02 (Vienna) — S04a | Ma'rib dam, Arabic
+
+Base addd5b653306b1fdf31ff994fbeb1191dd38a314 (S03b). Only articles/marib-dam-sayl-al-arim/index.html has editorial changes. Preserve all other HTML, religious text and interpretation, pp. 91–94, the FAQ, title, route, publication date, alternate pages and 11 other references. No new SEO work.
+
+* R08-04. Reference 10 is Vincenzo M. Francaviglia (2000), Journal of Archaeological Science 27(7), 645–653, DOI 10.1006/jasc.1999.0518. Use the verified record https://www.sciencedirect.com/science/article/pii/S0305440399905186 in the link, Article citations and matching research index entry. The DOI resolver was unavailable in the web reader. Require the exact new source and reject the previous DOI only on this Arabic page, keeping the historical manifest intact.
+* R08-05. Distinguish the abstract's interpretation of silt deposits from the calibrated range for charcoal AA27396 near the southern sluice (AD 255–406, pp. 651–652). No date of final operation or flood inferred. Attribute possible erosion and the proposed role of silting and caravan trade to the author (pp. 652–653). Compare with the northern works in AD 548, https://publications.dainst.org/journals/zaak/article/view/4186 .
+* R08-06. Remove only the obsolete forthcoming qualifier. The book page confirms publication. Keep the two matching internal search units and revision timestamps synchronized.
+
+Historical replay passed before and after. The inverse restored all six public files byte for byte. Checked 56 internal links including 19 fragments, all 15 contents jumps and 15 isolated external activations per version, reciprocal alternates, canonical, robots, sitemap, 16 unchanged HTML controls including all translations and two recent articles. Six Chromium configurations per version, identical 390 px opening, 47 negative cases rejected. Reference 11 was identified at ASCE without testing its full redirect. Reference 12 required JavaScript in the web reader.
+
+Before merging, test the full reverse patch in an isolated index, confirm the policy, CI and exact remote scope. After deployment verify the public text, links, sitemap and comparison pages. For rollback revert only S04a via a reviewed PR and recheck all surfaces. No claim about indexing or rank. Stop at this page.
+
 # 2027-01-02 (Vienna) — S03b | Rivers, water and the state, Arabic
 
 Base d603e28e3e9a4d3be87c24e2e999e1afaaca939b (S03a). Only articles/river-civilizations-water-state/index.html has editorial changes. Preserve all existing destinations, including the ten source URLs, the Mesopotamia discussion, scripture and book references, headings, FAQ, publication date, alternate pages and related work. Two matching search records and the revision times in the article, feeds and sitemap follow the corrections. No new SEO work.
