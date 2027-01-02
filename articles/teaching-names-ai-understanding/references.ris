@@ -64,11 +64,31 @@ PY  - 2018
 UR  - https://proceedings.mlr.press/v80/lake18a.html
 ER  -
 
-TY  - RPRT
+TY  - CONF
 AU  - Li, Kenneth
+AU  - Hopkins, Aspen K.
+AU  - Bau, David
+AU  - Viégas, Fernanda
+AU  - Pfister, Hanspeter
+AU  - Wattenberg, Martin
 TI  - Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task
-PY  - 2022
+T2  - The Eleventh International Conference on Learning Representations
+PY  - 2023
 UR  - https://arxiv.org/abs/2210.13382
+ER  -
+
+TY  - CONF
+AU  - Nanda, Neel
+AU  - Lee, Andrew
+AU  - Wattenberg, Martin
+TI  - Emergent Linear Representations in World Models of Self-Supervised Sequence Models
+T2  - Proceedings of the 6th BlackboxNLP Workshop: Analyzing and Interpreting Neural Networks for NLP
+PB  - Association for Computational Linguistics
+PY  - 2023
+SP  - 16
+EP  - 30
+DO  - 10.18653/v1/2023.blackboxnlp-1.2
+UR  - https://aclanthology.org/2023.blackboxnlp-1.2/
 ER  -
 
 TY  - CONF

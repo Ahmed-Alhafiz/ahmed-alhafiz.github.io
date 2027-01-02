@@ -1,3 +1,15 @@
+# 2027-01-02 (Vienna) — S06 | Othello, PaLM-E and the Water Convention, Arabic
+
+Base 06ea05f85adf27df236ff59def242ec5be2fcc22 (S05). R18, R16-01 to R16-03 only. Two Arabic articles and their matching source entries. No changes to headings, URLs, other editions, quotations, book references, claim IDs or claim associations.
+
+* In teaching-names-ai-understanding, distinguish the original probe results from the later current-player/opponent encoding. Preserve the causal intervention and the limits of a closed game. Reference 16 (A10) combines Li et al., ICLR 2023 (https://arxiv.org/abs/2210.13382, https://openreview.net/forum?id=DeG07_TcZvT) and Nanda et al., BlackboxNLP 2023 (https://aclanthology.org/2023.blackboxnlp-1.2/). The authors link to the forum from arXiv. Automated access to the forum may require human verification. Keep the existing Li citation key in both pairs of BibTeX/RIS downloads.
+* Reference 18 (A12) points to the published PaLM-E paper (https://proceedings.mlr.press/v202/driess23a.html) and retains the arXiv link. The verified source register updates A10 and A12 only.
+* In water-civilization-power distinguish riparian Parties from non-Parties under Article 9 without ruling out other obligations. Keep C08. Synchronize only the Arabic note on reference 10 in the article, its evidence page and its JSON. See https://treaties.un.org/doc/treaties/1992/03/19920317%2005-46%20am/ch_xxvii_05p.pdf#page=15 and https://unece.org/sites/default/files/2021-09/ECE_MP.WAT_67_WatConv_2nd_report_on_implementation_0.pdf#page=38.
+
+Three of 163 search units, the AI citation list and the relevant modification dates follow the text. Archived replay covered both articles, the Arabic annex and 16 protected files. All 79 intentional faults were rejected. Verified 289 internal links including 176 fragments, 38 contents jumps, isolated activation of 50 distinct external links, reciprocal alternates, canonical, robots, sitemap and 34 unchanged HTML controls. Chromium ran six configurations per page and version. Local clicks alone cannot establish third-party availability.
+
+Check full patch reversal in isolation, exact remote scope, policy and CI before merge. Confirm text, references, sitemap and controls after deployment. For rollback, revert only S06 through a reviewed PR and repeat the checks. No traffic or indexing claim. Stop after S06.
+
 # 2027-01-02 (Vienna) — S05 | Justice and civilizations, Arabic
 
 Base e3161e773943a49b914536ee907554ad5934e160 (S04b). R18 only. The two paragraphs in articles/injustice-fall-of-states-quran-history/index.html and the first reference in articles/civilization-knowledge-justice-collapse/index.html are the entire editorial change. Leave the irrigation paragraph, quoted scripture, books, headings, addresses, translations and all other pages intact.
