@@ -1,3 +1,15 @@
+# 2027-01-02 (Vienna) — S05 | Justice and civilizations, Arabic
+
+Base e3161e773943a49b914536ee907554ad5934e160 (S04b). R18 only. The two paragraphs in articles/injustice-fall-of-states-quran-history/index.html and the first reference in articles/civilization-knowledge-justice-collapse/index.html are the entire editorial change. Leave the irrigation paragraph, quoted scripture, books, headings, addresses, translations and all other pages intact.
+
+* R15-02. Link the warning about luxury to wrongdoing. https://quran.ksu.edu.sa/tafseer/tabary/sura17-aya16.html
+* R15-03. Keep the inference about reform separate from the grammatical form. مصلحون is an active participle. https://quran.ksu.edu.sa/tafseer/tabary/sura11-aya117.html and https://corpus.quran.com/wordmorphology.jsp?location=(11:117:8)
+* R15-01. Use the printed title and byline on p. 611 of https://www.persee.fr/doc/ahess_0395-2649_2002_num_57_3_280067 for J. G. Manning (2002), pp. 611–623. Keep the Cambridge destination on the matching DOI 10.3406/ahess.2002.280067 even though the catalogue orders the words differently. Add the direct Persée link to the title. No original link removed.
+
+Two of 127 search units and the modification dates in both feeds and the sitemap follow the corrections. Both archived pages, feeds and research index passed replay. All 37 intentional mutations were rejected. Reversing the approved hunks restored the six public files exactly. Verified 117 internal links including 44 fragments, 30 contents jumps, isolated activation of 24 external links, reciprocal alternates, canonical, robots, sitemap and 20 unchanged HTML controls. Six Chromium configurations per page and version. External activation alone does not establish third-party availability.
+
+Check full patch reversal in isolation, exact remote scope, policy and CI before merge. Confirm text, references, sitemap and comparison pages after deployment. For rollback, revert only S05 through a reviewed PR and repeat the checks. No traffic or indexing claim. Stop after S05.
+
 # 2027-01-02 (Vienna) — S04b | Nile and ancient Egypt, Arabic
 
 Base 6db3b78809a1042f627e9a27df4f9fd05fe13fca (S04a). R18, R13-03 only. The only edited HTML file is articles/nile-ancient-egypt-flood-calendar-state/index.html. The opening and section four now refer to several letters and accounts. Keep the museum's account of low inundation, the following poor harvest and reduced barley payments. Reference 7 now covers all three letters. Reference 8 still covers the separate inventory. Keep all original destinations, scripture, book references, headings, route, publication date, alternate pages and all other articles.
