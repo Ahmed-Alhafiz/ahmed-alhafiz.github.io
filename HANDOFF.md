@@ -1,3 +1,16 @@
+# 2027-01-02 (Vienna) — S03b | Rivers, water and the state, Arabic
+
+Base d603e28e3e9a4d3be87c24e2e999e1afaaca939b (S03a). Only articles/river-civilizations-water-state/index.html has editorial changes. Preserve all existing destinations, including the ten source URLs, the Mesopotamia discussion, scripture and book references, headings, FAQ, publication date, alternate pages and related work. Two matching search records and the revision times in the article, feeds and sitemap follow the corrections. No new SEO work.
+
+* R14-03. Singh et al., Nature Communications (2017), p. 12, https://doi.org/10.1038/s41467-017-01643-9 . Distinguish the valley left by the Sutlej and its seasonal runoff from Rakhigarhi, at least 50 km away. The proposed Drishadvati connection needs local evidence of flow and its timing.
+* R14-04. Reference 4 belongs to Stephanie Rost, WIREs Water 4(5), e1230 (2017). https://doi.org/10.1002/wat2.1230
+* R14-05. Reference 5 is Ingo Schrakamp's chapter in J. Berking (ed.), Water Management in Ancient Civilizations (2018), pp. 117–195. https://doi.org/10.17171/3-53-7
+* R14-06. Give the five authors of the 27 November 2025 paper in reference 10, https://doi.org/10.1038/s43247-025-02901-1 . The study combines paleoclimate records and simulations. Attribute the coincidence of reduced rainfall and river flow during prolonged droughts and possible dispersal to the authors. Keep the existing rejection of a single cause.
+
+Local historical replay and inverse comparison passed. Two of 48 search units changed. Checked 53 internal links including 16 fragments, reciprocal alternates, canonical, robots, sitemap, and 19 unchanged HTML controls including Adam and three translations. The web reader did not directly render four original destinations (2, 3, 5, 10). Checked both Nature PDFs, the chapter's title page and publisher record, and the indexed PMC record. All ten source destinations remain unchanged.
+
+Six Chromium layouts per version, 12 contents jumps and 18 isolated citation activations per version. The 390 px opening screenshots matched. Local negative checks rejected 31 variants. Verify the reverse patch in an isolated index, repository policy and CI before merge. Check the public article, sitemap and unaffected samples after deployment. If needed, revert only S03b via reviewed PR and recheck. No claims about ranking or search engine indexing. Stop after this batch.
+
 # 2027-01-02 (Vienna) — S03a | Adam and the origin of language, Arabic
 
 Base f968b42c31abe85f443ac1347ff2268ecbb539fd. Change one sentence and reference 9 on the Arabic Adam page. Retain the other readings, conclusion, Quranic text, FAQ, discussion of the computational model, book citations, title, URL, original publication date and all translations. Update only the matching search text, article citations and revision times in the site data. Replay the two changes on the archived text.
