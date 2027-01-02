@@ -1,4 +1,4 @@
-"""V38 through V43, S01–S04b and reference notes. Reproduce the dated Arabic corrections on pinned editions.
+"""V38 through V43, S01–S05 and reference notes. Reproduce the dated Arabic corrections on pinned editions.
 
 The later first-aid article is already pinned in arabic-publications.json.
 Apply the archived corrections in order, preserving each batch separately.
@@ -18,6 +18,7 @@ import arabic_sirou_s03a
 import arabic_sirou_s03b
 import arabic_sirou_s04a
 import arabic_sirou_s04b
+import arabic_sirou_s05
 import arabic_sleep_safety
 
 ORIGIN = "https://ahmedalhafiz.com/"
@@ -68,6 +69,7 @@ def corrected_text(rel, original):
     arabic_sirou_s03b.revise(rel, original)
     arabic_sirou_s04a.revise(rel, original)
     arabic_sirou_s04b.revise(rel, original)
+    arabic_sirou_s05.revise(rel, original)
 
 
 def corrected_schema(rel, records):
@@ -87,11 +89,12 @@ def corrected_schema(rel, records):
     records = arabic_sirou_s03a.schema(rel, records)
     records = arabic_sirou_s03b.schema(rel, records)
     records = arabic_sirou_s04a.schema(rel, records)
-    return arabic_sirou_s04b.schema(rel, records)
+    records = arabic_sirou_s04b.schema(rel, records)
+    return arabic_sirou_s05.schema(rel, records)
 
 
 def corrected_feed(path, raw):
-    """Apply V38 through V43, S01–S04b and reference notes to the historical feed, never to the candidate."""
+    """Apply V38 through V43, S01–S05 and reference notes to the historical feed, never to the candidate."""
     raw = update_batch(path, raw, DATES, STAMP)
     raw = update_batch(path, raw, arabic_safety.DATES, arabic_safety.STAMP)
     raw = update_batch(path, raw, arabic_sleep_safety.DATES, arabic_sleep_safety.STAMP)
@@ -105,7 +108,8 @@ def corrected_feed(path, raw):
     raw = update_batch(path, raw, arabic_sirou_s03b.DATES, arabic_sirou_s03b.STAMP)
     raw = arabic_sirou_s04a.research_index(path, raw)
     raw = update_batch(path, raw, arabic_sirou_s04a.DATES, arabic_sirou_s04a.STAMP)
-    return update_batch(path, raw, arabic_sirou_s04b.DATES, arabic_sirou_s04b.STAMP)
+    raw = update_batch(path, raw, arabic_sirou_s04b.DATES, arabic_sirou_s04b.STAMP)
+    return update_batch(path, raw, arabic_sirou_s05.DATES, arabic_sirou_s05.STAMP)
 
 
 def update_batch(path, raw, changes, stamp):
