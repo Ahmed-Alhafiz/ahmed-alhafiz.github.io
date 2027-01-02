@@ -1,3 +1,16 @@
+# 2027-01-02 (Vienna) — S04b | Nile and ancient Egypt, Arabic
+
+Base 6db3b78809a1042f627e9a27df4f9fd05fe13fca (S04a). R18, R13-03 only. The only edited HTML file is articles/nile-ancient-egypt-flood-calendar-state/index.html. The opening and section four now refer to several letters and accounts. Keep the museum's account of low inundation, the following poor harvest and reduced barley payments. Reference 7 now covers all three letters. Reference 8 still covers the separate inventory. Keep all original destinations, scripture, book references, headings, route, publication date, alternate pages and all other articles.
+
+* https://www.metmuseum.org/art/collection/search/545445 — Letter I, leasing. Its audio transcript describes the group, including the material attributed to II and III below.
+* https://www.metmuseum.org/art/collection/search/545446 — Letter II, household allowances and distribution, also leasing.
+* https://www.metmuseum.org/art/collection/search/545447 — Letter III, assistance with collecting grain owed. Do not infer the addressee from the record's inconsistent labels.
+* https://www.metmuseum.org/art/collection/search/545451 — Account VII, emmer stored at several locations and flax.
+
+The two new links also appear in Article citations. Three of 54 Arabic search passages and the modification dates in both feeds and the sitemap follow this page. Historical replay passed before and after. Reversing the approved hunks restored all five public files byte for byte. Checked 88 internal links including 47 fragment targets, 14 contents jumps, external link activation in isolation, reciprocal alternates, canonical, robots, sitemap and 22 unchanged HTML controls. Six Chromium configurations per version. Historical and separate structured data checks rejected 47 deliberate mutations. The web reader could not display four pre-existing resources in references 2, 5, 11 and 14. They are unchanged. All four Met records above were read.
+
+Check the full reverse patch in an isolated index, the exact remote scope, policy and CI before merge. Confirm text, references, sitemap and comparison pages on the deployed site. Roll back only S04b through a reviewed revert and repeat checks if needed. No claim about indexing or rank. Stop at this page.
+
 # 2027-01-02 (Vienna) — S04a | Ma'rib dam, Arabic
 
 Base addd5b653306b1fdf31ff994fbeb1191dd38a314 (S03b). Only articles/marib-dam-sayl-al-arim/index.html has editorial changes. Preserve all other HTML, religious text and interpretation, pp. 91–94, the FAQ, title, route, publication date, alternate pages and 11 other references. No new SEO work.
