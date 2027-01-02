@@ -1,3 +1,15 @@
+# 2027-01-02 (Vienna) — S07 | Writing, water and iron, Arabic
+
+Base 4cdce820e3e3ebc3570d0be52fcfbbda8dc895cf (S06). R18, three editorial locations only.
+
+* R13-04. Reference 9 in writing-changed-human-history now gives the complete Hohol, Wołoszyn and Brożek publication. Keep the existing PMC link and add https://doi.org/10.3389/fnint.2021.734930 to the same entry. The body and its citation are unchanged.
+* R06-03. In water-life-molecular-properties change only the linked phrase to identify a molecular simulation of one specific membrane transporter. See the authors’ paper on BtuCD-F at https://pmc.ncbi.nlm.nih.gov/articles/PMC6202651/ (10.1021/acscentsci.8b00369). Preserve the water and energy qualifications and existing PubMed target.
+* R02-03. In anzalna-iron-meteorites remove only المقبل from the book status sentence. https://ahmedalhafiz.com/books/sirou-fi-alard/ confirms publication.
+
+Only two of 170 Arabic search units changed. Publication dates, reader-facing citation blocks, S06, titles, canonical URLs, alternates, translations and all other pages stay unchanged. Update the three machine modification times, feeds and sitemap. Replay the approved differences against the archive. Local checks covered 53 unchanged HTML controls, 174 internal links including 59 fragments, 44 contents jumps, 53 distinct external destinations in isolation, six Chromium configurations per article and version, and rejection of 76 deliberate faults. Live access to the two existing British Museum links remained at a verification screen.
+
+Check reversal in isolation, PR policy, remote scope, integrity and visual review before merge. Verify all three live texts against the captured baseline after deployment. For rollback, revert only S07 in a reviewed PR and repeat the checks. No traffic or indexing claim. Stop after S07.
+
 # 2027-01-02 (Vienna) — S06 | Othello, PaLM-E and the Water Convention, Arabic
 
 Base 06ea05f85adf27df236ff59def242ec5be2fcc22 (S05). R18, R16-01 to R16-03 only. Two Arabic articles and their matching source entries. No changes to headings, URLs, other editions, quotations, book references, claim IDs or claim associations.
